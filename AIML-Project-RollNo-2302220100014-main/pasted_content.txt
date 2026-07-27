@@ -1,0 +1,96 @@
+Project 4: Salary Prediction
+Difficulty Level	Intermediate
+Model	Linear Regression
+Dataset Name	Salary Prediction Dataset
+Dataset Source	Kaggle (rkiattisak)
+Dataset Link	https://www.kaggle.com/datasets/rkiattisak/salary-prediction-for-beginer
+Required Libraries	pandas, numpy, matplotlib, seaborn, scikit-learn
+
+ADDITIONAL REQUIREMENT:  Create at least two new engineered features and show that they improve model performance.
+
+Problem Statement
+An HR analytics team wants to estimate a fair salary for a candidate based on age, education level, job title, and years of experience.
+Business Objective
+Predict salary from candidate attributes to support consistent, bias-aware compensation decisions during hiring.
+Why This Project Matters
+Salary prediction combines numeric features (age, experience) with high-cardinality categorical features (job title), making feature engineering essential - exactly the kind of practical challenge you will face in real HR and workforce-analytics projects.
+Project Workflow Diagram
+Data
+Collection	→	Data
+Cleaning	→	EDA	→	Feature
+Engineering	→	Model
+Building	→	Evaluation	→	GitHub
+Docs
+
+Step-by-Step Instructions
+41.	Download and load the dataset into a pandas DataFrame.
+42.	Inspect columns: Age, Gender, Education Level, Job Title, Years of Experience, Salary.
+43.	Check for missing values and duplicates.
+44.	Group rare job titles into an 'Other' category.
+45.	Engineer at least two new features (e.g., experience_level bucket, age_experience_ratio).
+46.	Encode categorical columns.
+47.	Split data into train and test sets.
+48.	Train a Linear Regression model on Salary.
+49.	Evaluate using R2, MAE, and RMSE, comparing before and after feature engineering.
+50.	Summarize which engineered feature helped the most.
+Data Cleaning Tasks
+•	Drop or impute rows with missing Salary or Years of Experience.
+•	Remove duplicate rows.
+•	Standardize Education Level text categories (e.g., "Bachelor's" vs "Bachelor's Degree").
+•	Group job titles that appear fewer than a set number of times into 'Other'.
+EDA Tasks
+•	Plot the distribution of Salary.
+•	Compare average salary by Education Level and Gender.
+•	Scatter-plot Years of Experience vs Salary.
+•	Identify the highest-paying job titles in the dataset.
+Feature Engineering Tasks
+•	Create an 'experience_level' bucket (Entry / Mid / Senior) from Years of Experience.
+•	Create an 'age_experience_ratio' feature.
+•	One-hot encode Gender, Education Level, and the cleaned Job Title.
+•	Compare model R2 with and without the engineered features and report the difference.
+Model Building Tasks
+•	Separate features (X) and target (y = Salary).
+•	Split into training and test sets (80/20).
+•	Train a baseline LinearRegression model without engineered features.
+•	Train a second model including the engineered features and compare.
+Evaluation Tasks
+•	Report R2, MAE, and RMSE for both the baseline and the feature-engineered model.
+•	Plot predicted vs actual salary for the better-performing model.
+•	Clearly state in your README which engineered feature(s) improved performance and by how much.
+Expected Outputs
+•	A cleaned dataset with grouped job titles.
+•	At least 4 EDA visualizations.
+•	Two trained models (baseline vs feature-engineered) with a metrics comparison table.
+•	A short write-up on the impact of feature engineering.
+Common Mistakes
+•	One-hot encoding Job Title without first grouping rare categories, creating too many sparse columns.
+•	Comparing baseline and engineered models on different train/test splits, making the comparison unfair.
+•	Not explaining what the engineered features represent in the README.
+Helpful Hints
+•	Keep the same random_state for both model runs so the comparison is fair.
+•	A simple bar chart of R2 before/after is a great way to visually prove your feature engineering worked.
+Submission Checklist
+☐  Dataset downloaded and loaded successfully into the notebook
+☐  All Data Cleaning Tasks completed
+☐  At least 4 EDA visualizations created and explained
+☐  Feature engineering steps applied as described
+☐  Linear Regression model trained successfully
+☐  Evaluation metrics calculated, printed, and interpreted
+☐  Additional requirement completed: Create at least two new engineered features and show that they improve model performance.
+☐  Notebook uploaded to GitHub with all cells run and outputs visible
+☐  README.md completed using the template in Section 6
+GitHub Folder Structure
+AIML-Project-RollNo-XXXXX/
+├── Dataset/
+│   └── <dataset_file>.csv
+├── Notebook/
+│   └── <project_name>.ipynb
+├── Images/
+│   └── (EDA charts, evaluation plots, screenshots)
+└── README.md
+README Requirements
+•	Use the master README template in Section 6 as your starting point.
+•	Clearly state the problem statement and business objective for Salary Prediction.
+•	Explicitly address the additional requirement: Create at least two new engineered features and show that they improve model performance.
+•	Include at least 2 screenshots of your visualizations in the Images section.
+•	Report your final evaluation metrics in the Results section.

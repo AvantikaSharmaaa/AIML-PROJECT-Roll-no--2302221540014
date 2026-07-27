@@ -1,0 +1,12 @@
+Kaggle Dataset: Salary Prediction dataset
+Source: https://www.kaggle.com/datasets/rkiattisak/salaly-prediction-for-beginer
+Author: Kiattisak Rattanaporn
+File: Salary Data.csv (19.36 kB)
+
+Columns:
+1. Age - numeric, age in years
+2. Gender - categorical, male/female
+3. Education Level - categorical (high school, bachelor's degree, master's degree, PhD)
+4. Job Title - categorical (manager, analyst, engineer, administrator, etc.)
+5. Years of Experience - numeric
+6. Salary - numeric, annual salary in USD

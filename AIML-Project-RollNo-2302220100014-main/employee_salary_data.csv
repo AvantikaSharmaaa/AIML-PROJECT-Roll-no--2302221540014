@@ -1,0 +1,3001 @@
+Age,Gender,Education Level,Job Title,Years of Experience,Location,Company Size,Salary
+60,Male,High School,DevOps Engineer,5.2,Seattle,Small,38964.13
+50,Male,Bachelor,Cloud Architect,22.5,Denver,Enterprise,117756.65
+36,Male,Bachelor,Business Analyst,13.1,Seattle,Enterprise,74368.79
+64,Male,Bachelor,Business Analyst,2.9,Remote,Medium,29963.75
+29,Male,Bachelor,Frontend Developer,10.0,Atlanta,Large,46157.68
+42,Male,Bachelor,Frontend Developer,5.2,Austin,Enterprise,48400.01
+60,Female,PhD,Cloud Architect,5.0,Austin,Medium,64983.14
+40,Male,PhD,Business Analyst,12.7,Denver,Enterprise,69104.57
+44,Male,High School,Cloud Architect,16.8,Atlanta,Startup,46267.06
+32,Male,Bachelor,Engineering Manager,22.8,Remote,Medium,86776.89
+32,Male,Bachelor,Cloud Architect,12.6,New York,Small,78687.04
+45,Other,Bachelor,DevOps Engineer,24.1,Atlanta,Enterprise,86642.93
+57,Male,Master,Engineering Manager,23.5,San Francisco,Small,139010.36
+61,Female,Master,Data Scientist,21.6,Austin,Medium,86399.92
+45,Other,Master,Software Engineer,12.5,San Francisco,Enterprise,93694.02
+24,Female,Master,Senior Software Engineer,3.5,Austin,Small,53822.34
+43,Female,Bachelor,UX Designer,5.4,Remote,Large,40214.31
+23,Female,Master,Frontend Developer,16.2,Los Angeles,Large,69904.46
+45,Other,Bachelor,Technical Lead,10.5,Boston,Startup,66181.18
+65,Female,Master,UX Designer,3.7,Atlanta,Medium,35789.08
+51,Female,Bachelor,Technical Lead,12.0,Atlanta,Small,57699.22
+59,Female,Bachelor,Backend Developer,0.4,Los Angeles,Startup,25715.24
+23,Female,Bachelor,Software Engineer,18.3,New York,Medium,71452.04
+42,Female,Bachelor,Cloud Architect,1.8,Austin,Large,54928.84
+54,Male,PhD,Software Engineer,15.7,New York,Small,80221.82
+33,Male,Bachelor,Data Analyst,19.8,Atlanta,Enterprise,65149.99
+43,Male,Bachelor,QA Engineer,3.3,Denver,Large,34249.21
+65,Male,Bachelor,Senior Software Engineer,13.0,Denver,Enterprise,97257.36
+46,Male,Master,Machine Learning Engineer,19.5,Chicago,Enterprise,131406.23
+48,Male,Bachelor,Technical Lead,6.5,Seattle,Small,63675.22
+63,,,Cloud Architect,4.1,,Small,54408.03
+49,Male,Master,Product Manager,8.4,Denver,Enterprise,82324.0
+37,Female,Master,Machine Learning Engineer,13.9,Austin,Startup,74702.43
+36,Male,Master,Business Analyst,14.4,Chicago,Enterprise,70450.68
+65,Male,High School,Cloud Architect,3.3,Austin,Enterprise,53109.0
+24,Female,Bachelor,UX Designer,11.4,Atlanta,Small,36109.31
+58,Female,Master,Frontend Developer,6.7,San Francisco,Medium,56507.16
+28,Male,High School,Full Stack Developer,21.1,New York,Large,64883.86
+42,Female,Bachelor,Full Stack Developer,7.8,Atlanta,Small,34264.01
+30,Female,Master,Software Engineer,21.0,San Francisco,Startup,80798.46
+60,Male,Bachelor,Cloud Architect,10.7,Remote,Large,67742.4
+39,Male,PhD,Product Manager,18.2,Remote,Small,74425.06
+25,Other,Bachelor,Technical Lead,12.8,Austin,Small,61477.23
+46,Female,Master,Cloud Architect,15.5,Boston,Medium,88762.39
+35,Female,Bachelor,Data Scientist,9.9,Boston,Startup,51921.19
+30,Female,Master,Technical Lead,19.2,San Francisco,Startup,97855.6
+47,Male,Bachelor,Data Analyst,10.6,Denver,Small,35613.33
+23,Male,Bachelor,Full Stack Developer,11.4,Austin,Medium,51485.0
+41,Male,Master,UX Designer,12.9,San Francisco,Small,61075.2
+49,Female,Bachelor,Technical Lead,20.8,Austin,Enterprise,110398.2
+28,Female,Bachelor,Frontend Developer,16.5,San Francisco,Enterprise,77216.23
+65,Female,Bachelor,Technical Lead,8.7,Remote,Medium,54818.71
+29,Male,Master,Frontend Developer,16.8,Chicago,Small,54778.79
+56,Male,Bachelor,DevOps Engineer,16.1,Austin,Medium,71580.86
+35,Male,PhD,Senior Software Engineer,23.3,Chicago,Small,94661.16
+38,Female,Bachelor,Machine Learning Engineer,21.0,Remote,Small,65148.13
+57,Female,Bachelor,Frontend Developer,16.2,Boston,Enterprise,69706.44
+61,Male,,Data Scientist,8.5,,Large,80740.69
+25,Female,Master,Data Analyst,19.5,New York,Startup,58039.11
+23,Male,Master,Software Engineer,14.4,Atlanta,Startup,51968.03
+27,Other,PhD,Technical Lead,24.6,New York,Medium,144405.4
+63,Male,Bachelor,Data Scientist,6.2,New York,Startup,52770.83
+25,Female,Bachelor,QA Engineer,2.0,Atlanta,Enterprise,32764.94
+50,Male,High School,Technical Lead,1.7,Remote,Large,41014.32
+39,Other,Master,Engineering Manager,16.0,Remote,Small,79169.26
+47,Male,Master,Engineering Manager,23.5,Boston,Small,119970.1
+65,Male,Bachelor,Data Analyst,0.0,Los Angeles,Enterprise,40299.15
+55,Male,Bachelor,DevOps Engineer,18.1,Seattle,Startup,64093.85
+31,Male,High School,Engineering Manager,16.4,New York,Small,64868.89
+57,Male,Master,DevOps Engineer,18.3,Denver,Startup,65248.76
+35,,,Product Manager,8.9,,Enterprise,82826.85
+52,Male,Bachelor,Data Analyst,20.5,Seattle,Small,51392.06
+36,Female,Bachelor,Business Analyst,1.1,Austin,Medium,28270.87
+29,Female,Master,UX Designer,18.9,Boston,Large,73987.87
+35,Female,Master,Machine Learning Engineer,6.7,Chicago,Startup,55938.47
+44,Male,Master,QA Engineer,11.9,Chicago,Startup,44382.43
+61,Male,Bachelor,Frontend Developer,20.6,Seattle,Startup,56709.48
+42,Female,Bachelor,Frontend Developer,6.8,New York,Startup,34504.15
+37,Other,Master,Cloud Architect,4.6,Chicago,Enterprise,77261.75
+39,Male,PhD,Backend Developer,17.0,Seattle,Enterprise,95615.1
+45,Male,Bachelor,Cloud Architect,13.3,Atlanta,Enterprise,83580.63
+47,Male,High School,Cloud Architect,12.9,Remote,Enterprise,59130.07
+46,Other,High School,UX Designer,6.4,San Francisco,Small,33067.61
+62,Male,Bachelor,Engineering Manager,0.9,Remote,Enterprise,66688.47
+50,Male,Master,Backend Developer,10.3,New York,Small,57261.36
+36,Female,High School,UX Designer,2.7,Seattle,Medium,27582.48
+22,Male,Bachelor,Backend Developer,22.6,Austin,Enterprise,83767.64
+46,Male,Bachelor,Product Manager,1.0,Chicago,Medium,43048.81
+28,Female,High School,DevOps Engineer,10.8,Chicago,Enterprise,52361.82
+30,Other,Bachelor,Senior Software Engineer,1.3,Chicago,Medium,41208.74
+45,Male,Bachelor,Data Scientist,2.4,Seattle,Large,55860.09
+22,Male,Bachelor,Software Engineer,16.5,Remote,Medium,49497.65
+65,Male,Master,Senior Software Engineer,16.2,Austin,Small,81281.3
+29,Male,Bachelor,Senior Software Engineer,0.8,Seattle,Startup,45380.42
+45,Female,Bachelor,Business Analyst,0.0,New York,Medium,34132.53
+32,Male,PhD,Business Analyst,2.0,Boston,Startup,37688.99
+38,Male,Master,Senior Software Engineer,19.1,New York,Large,122816.21
+29,Male,Master,Frontend Developer,14.6,San Francisco,Large,72533.59
+56,Female,High School,Backend Developer,1.0,Boston,Small,23242.1
+56,Female,High School,DevOps Engineer,12.2,New York,Small,43511.48
+54,Female,High School,Data Analyst,17.8,Austin,Medium,33555.88
+26,Male,Bachelor,UX Designer,21.7,Los Angeles,Enterprise,89708.29
+63,Female,Bachelor,Data Scientist,23.4,Los Angeles,Large,83017.4
+60,Female,PhD,UX Designer,8.2,Los Angeles,Startup,48166.31
+62,Male,Bachelor,UX Designer,3.4,San Francisco,Enterprise,65385.05
+49,Male,Bachelor,UX Designer,5.9,San Francisco,Large,52528.59
+28,Male,Master,Data Scientist,19.4,Los Angeles,Medium,86895.17
+30,Male,Bachelor,Data Analyst,24.3,Atlanta,Large,59117.93
+29,Male,Master,Data Scientist,11.7,Chicago,Small,49979.67
+33,Male,Master,Product Manager,7.6,Boston,Startup,54739.07
+55,Male,Master,Machine Learning Engineer,10.7,Boston,Startup,78786.96
+54,Female,,Full Stack Developer,7.6,Chicago,Small,49406.16
+44,Male,Bachelor,Full Stack Developer,6.4,Remote,Enterprise,51066.85
+45,Female,Bachelor,Full Stack Developer,14.8,Atlanta,Small,42311.65
+58,Female,PhD,Backend Developer,0.4,Los Angeles,Startup,34375.6
+56,Female,Master,Senior Software Engineer,6.5,Chicago,Medium,65758.25
+65,Female,Bachelor,Technical Lead,16.5,Seattle,Enterprise,123891.75
+61,Male,PhD,Product Manager,0.8,Boston,Large,66652.66
+43,Female,High School,Product Manager,2.1,Seattle,Medium,31159.1
+48,Male,PhD,Software Engineer,7.3,Chicago,Enterprise,65773.5
+56,Male,,Cloud Architect,21.9,Chicago,Startup,58012.28
+22,Other,Bachelor,Technical Lead,19.1,New York,Startup,84292.39
+56,Male,Master,Cloud Architect,0.6,New York,Medium,67589.64
+58,Male,Bachelor,Business Analyst,12.5,Austin,Enterprise,55459.42
+35,Female,Bachelor,Software Engineer,6.9,Austin,Large,47744.4
+24,Female,Bachelor,Business Analyst,16.2,San Francisco,Large,66436.85
+22,Female,PhD,Machine Learning Engineer,18.0,San Francisco,Small,110485.13
+26,Male,Master,QA Engineer,21.6,Los Angeles,Medium,64707.07
+47,Female,Master,Business Analyst,11.9,New York,Enterprise,71578.39
+35,Male,Master,Cloud Architect,24.9,Los Angeles,Medium,110378.03
+60,Female,Master,UX Designer,24.5,Chicago,Large,80470.29
+48,Other,Bachelor,Business Analyst,22.1,Los Angeles,Enterprise,74640.56
+30,Female,Bachelor,Backend Developer,14.4,Chicago,Startup,40009.85
+36,Female,Master,Data Analyst,10.0,Boston,Startup,38718.41
+36,Male,Bachelor,Engineering Manager,9.1,New York,Enterprise,99179.98
+47,Female,High School,Technical Lead,0.3,Austin,Medium,34986.84
+63,Female,High School,Full Stack Developer,6.2,Los Angeles,Medium,30130.81
+34,Male,Bachelor,Cloud Architect,18.0,New York,Startup,84602.29
+53,Female,Master,Data Analyst,15.1,Boston,Startup,54078.49
+60,Male,Bachelor,Full Stack Developer,22.9,Seattle,Large,87180.98
+53,Female,Master,Data Scientist,1.3,Austin,Enterprise,66493.33
+25,Female,Bachelor,Data Analyst,3.9,Atlanta,Medium,29094.15
+51,Female,Bachelor,Technical Lead,19.7,Denver,Large,89774.18
+58,Male,Bachelor,Machine Learning Engineer,9.0,New York,Medium,81722.32
+44,Female,Master,Full Stack Developer,3.0,Remote,Startup,32824.44
+60,Female,Master,Product Manager,24.9,New York,Enterprise,150758.04
+36,Other,PhD,UX Designer,19.7,Chicago,Small,56616.36
+64,Male,Master,Cloud Architect,10.2,Atlanta,Enterprise,92138.72
+50,Male,Master,QA Engineer,20.6,Remote,Small,44173.8
+57,Female,Master,Machine Learning Engineer,17.0,Los Angeles,Large,110620.44
+34,Male,PhD,Product Manager,19.7,Boston,Small,100338.74
+53,Female,Master,DevOps Engineer,20.4,Remote,Small,60035.85
+28,Female,High School,Technical Lead,2.1,Los Angeles,Large,44815.23
+43,Female,Bachelor,Backend Developer,15.6,Los Angeles,Enterprise,68512.69
+49,Female,Master,Engineering Manager,0.2,Los Angeles,Large,72304.9
+23,Female,Master,Machine Learning Engineer,1.1,Chicago,Startup,44541.55
+63,Male,Bachelor,Frontend Developer,22.6,Remote,Startup,43719.87
+27,Male,Master,Technical Lead,13.2,San Francisco,Small,99864.77
+49,Male,PhD,Frontend Developer,18.4,Boston,Large,89628.89
+49,Male,Bachelor,QA Engineer,21.0,Seattle,Large,70643.35
+65,Female,Master,Product Manager,23.7,New York,Large,113385.63
+65,Female,High School,Cloud Architect,21.7,Chicago,Enterprise,72387.27
+41,Female,High School,Technical Lead,12.1,Austin,Medium,52012.68
+51,Female,Bachelor,Data Scientist,8.4,Seattle,Medium,56424.2
+32,Other,High School,Business Analyst,3.9,Boston,Medium,27491.28
+49,Female,Master,Data Analyst,10.0,Chicago,Enterprise,52181.89
+46,Female,High School,Software Engineer,9.2,Seattle,Large,44263.01
+60,Female,Bachelor,QA Engineer,14.0,New York,Medium,49401.14
+54,Male,Bachelor,Frontend Developer,16.6,Los Angeles,Large,65379.48
+22,Male,Bachelor,Software Engineer,24.5,Atlanta,Small,60238.21
+48,Male,High School,Senior Software Engineer,18.2,Los Angeles,Medium,63842.28
+34,Other,Master,Frontend Developer,16.1,Boston,Small,54176.79
+62,Female,Bachelor,Business Analyst,8.4,New York,Enterprise,63327.3
+24,Male,Master,QA Engineer,0.9,Seattle,Startup,31679.88
+60,Male,Master,Machine Learning Engineer,7.2,Denver,Enterprise,92814.45
+27,Female,High School,Cloud Architect,19.2,Atlanta,Enterprise,68308.85
+29,Male,Master,Data Scientist,5.1,Los Angeles,Enterprise,77856.58
+48,Male,High School,Machine Learning Engineer,17.8,San Francisco,Medium,76288.43
+30,Female,,DevOps Engineer,14.5,Seattle,Small,58241.87
+58,Male,High School,Senior Software Engineer,4.3,Los Angeles,Medium,46430.83
+54,Male,Bachelor,Data Scientist,6.5,Seattle,Startup,45196.95
+63,Female,Bachelor,Engineering Manager,12.4,Atlanta,Enterprise,83305.53
+65,Female,Master,Frontend Developer,10.5,Boston,Large,55292.56
+45,Female,Bachelor,Full Stack Developer,19.5,Austin,Startup,45752.28
+36,Male,Master,Frontend Developer,18.4,Los Angeles,Small,60549.19
+53,Male,Bachelor,Technical Lead,14.4,Seattle,Startup,70180.29
+53,Male,Master,Technical Lead,20.6,Austin,Medium,106314.05
+45,Female,Bachelor,Frontend Developer,14.1,Austin,Large,53287.01
+62,Female,Bachelor,Full Stack Developer,24.1,San Francisco,Medium,79729.49
+33,Male,Bachelor,Data Analyst,5.4,Austin,Enterprise,45579.57
+60,Female,Bachelor,UX Designer,17.9,Atlanta,Enterprise,62002.44
+23,Male,Bachelor,Technical Lead,9.2,New York,Startup,71603.05
+24,Male,Master,Product Manager,7.0,Austin,Enterprise,79966.76
+58,Male,High School,Senior Software Engineer,4.5,Denver,Enterprise,51795.91
+38,Male,Master,Product Manager,13.8,Seattle,Small,82663.02
+23,Female,Master,Full Stack Developer,5.4,Austin,Small,42060.11
+23,Female,Master,Business Analyst,5.0,Remote,Medium,38209.85
+49,Male,Bachelor,UX Designer,24.8,New York,Medium,76486.03
+44,Female,Bachelor,UX Designer,20.0,Chicago,Small,46748.15
+58,Male,PhD,Frontend Developer,18.7,New York,Startup,64466.22
+53,Female,Master,Full Stack Developer,19.9,Boston,Small,62744.95
+54,Other,Bachelor,Full Stack Developer,24.2,Chicago,Medium,65925.99
+22,Male,Bachelor,Technical Lead,14.3,San Francisco,Large,112151.07
+40,Female,Bachelor,Data Scientist,5.5,New York,Enterprise,76958.76
+23,Male,Master,Frontend Developer,21.6,Boston,Large,79095.43
+65,Male,Master,Business Analyst,18.6,New York,Large,81252.9
+47,Male,Bachelor,DevOps Engineer,10.4,Austin,Enterprise,73144.72
+53,Female,Master,Senior Software Engineer,11.8,Los Angeles,Small,69928.39
+27,Female,Master,Senior Software Engineer,10.3,Los Angeles,Startup,66487.37
+53,Male,Bachelor,QA Engineer,23.2,Boston,Large,73002.95
+25,Female,Master,Frontend Developer,8.6,New York,Startup,44011.41
+32,Female,Master,Machine Learning Engineer,24.1,Boston,Medium,112155.92
+38,Female,Bachelor,Technical Lead,22.8,San Francisco,Large,126802.78
+59,Female,Master,QA Engineer,15.8,Los Angeles,Medium,50748.89
+45,Female,Bachelor,Backend Developer,14.5,Remote,Small,35441.94
+26,Male,Bachelor,Cloud Architect,9.3,Chicago,Large,75479.48
+55,Male,Bachelor,DevOps Engineer,0.5,Atlanta,Medium,33896.38
+27,Other,Bachelor,Data Analyst,3.2,Austin,Medium,32977.44
+43,Male,Bachelor,UX Designer,18.9,Remote,Small,44035.96
+32,Other,Bachelor,Full Stack Developer,11.8,Remote,Startup,33116.27
+37,Female,Master,Software Engineer,3.7,Seattle,Startup,43090.95
+54,Male,Bachelor,Full Stack Developer,6.6,Remote,Large,46729.25
+30,Male,Master,DevOps Engineer,23.7,Chicago,Small,81960.63
+27,Male,High School,DevOps Engineer,9.2,Chicago,Large,46566.01
+37,Other,PhD,Data Scientist,22.7,Austin,Startup,79492.68
+50,Male,Master,Data Scientist,7.6,Boston,Small,54626.82
+24,Male,High School,Cloud Architect,13.6,Denver,Enterprise,66708.54
+41,Male,Master,Data Analyst,0.5,Denver,Small,28212.91
+57,Male,Bachelor,Data Scientist,13.0,New York,Small,69866.2
+40,Male,Master,Data Scientist,15.9,New York,Enterprise,115448.22
+47,Male,Bachelor,Machine Learning Engineer,5.9,Atlanta,Medium,57826.15
+24,Female,Master,Technical Lead,14.5,Chicago,Medium,84104.97
+40,Male,Master,Engineering Manager,16.2,New York,Medium,119010.14
+41,Male,,Senior Software Engineer,17.2,,Startup,72872.59
+53,Male,High School,Technical Lead,19.4,New York,Small,78176.53
+28,Male,Master,Frontend Developer,7.8,San Francisco,Enterprise,72917.34
+62,Other,Bachelor,Technical Lead,14.2,San Francisco,Startup,78595.07
+54,Female,Bachelor,Senior Software Engineer,24.5,Seattle,Enterprise,119061.56
+61,Male,High School,Data Scientist,22.5,Remote,Startup,41310.99
+60,Female,Bachelor,Technical Lead,23.8,San Francisco,Startup,97011.33
+39,Male,PhD,Full Stack Developer,9.7,Denver,Startup,47116.03
+61,Male,Bachelor,Machine Learning Engineer,19.7,Denver,Enterprise,104553.71
+22,Other,Bachelor,Data Scientist,15.5,San Francisco,Large,87011.58
+32,Female,Master,Machine Learning Engineer,2.1,New York,Startup,55144.7
+49,Other,Master,QA Engineer,20.6,Atlanta,Medium,49251.81
+46,Male,Bachelor,Engineering Manager,16.9,Atlanta,Small,71699.13
+44,Female,Bachelor,Technical Lead,5.0,Denver,Large,61968.07
+52,Male,PhD,Full Stack Developer,2.0,San Francisco,Large,70273.25
+51,Male,Master,Data Analyst,20.9,Remote,Enterprise,74379.75
+63,Female,Bachelor,Engineering Manager,2.0,Austin,Large,60701.82
+56,Male,High School,Product Manager,2.3,New York,Enterprise,59327.08
+28,Female,Bachelor,Machine Learning Engineer,10.7,New York,Enterprise,95804.8
+37,Female,Bachelor,QA Engineer,3.4,Atlanta,Medium,29306.33
+47,Male,Bachelor,Backend Developer,22.8,San Francisco,Startup,64150.43
+23,Female,Master,Business Analyst,11.8,Boston,Large,58605.74
+22,Female,High School,Business Analyst,14.2,Los Angeles,Startup,28974.29
+33,Male,Master,QA Engineer,23.2,San Francisco,Startup,68420.27
+26,Female,Bachelor,Backend Developer,13.3,Seattle,Startup,44656.91
+58,Female,Master,UX Designer,8.8,San Francisco,Enterprise,78698.66
+53,Male,Master,Backend Developer,19.9,New York,Startup,65863.64
+30,Female,High School,UX Designer,11.1,Austin,Large,36022.5
+62,Other,Bachelor,Data Scientist,8.0,Seattle,Enterprise,66694.28
+56,Male,Bachelor,UX Designer,18.1,Atlanta,Large,58998.98
+40,Female,Master,Cloud Architect,20.0,Chicago,Enterprise,111461.61
+37,Male,Master,Business Analyst,19.8,Chicago,Small,52556.48
+24,Female,Bachelor,Full Stack Developer,24.4,Boston,Small,63404.78
+41,Female,Bachelor,UX Designer,19.7,Atlanta,Small,49314.8
+45,Male,Bachelor,Product Manager,19.2,Remote,Small,56186.6
+54,Male,Master,Business Analyst,21.4,Denver,Enterprise,80758.65
+45,Female,Bachelor,Machine Learning Engineer,0.0,Boston,Startup,43680.98
+32,Male,Bachelor,Data Analyst,9.1,Chicago,Medium,37124.88
+29,Female,Bachelor,Backend Developer,18.4,Denver,Medium,51992.04
+57,Male,High School,Backend Developer,15.0,Remote,Small,29517.98
+59,Female,Master,DevOps Engineer,4.4,Atlanta,Startup,42224.27
+61,Female,High School,UX Designer,7.6,Denver,Large,33155.68
+41,Other,Master,Backend Developer,8.4,Atlanta,Startup,34839.22
+56,Male,Bachelor,UX Designer,14.2,Remote,Large,49616.0
+46,Female,Bachelor,Frontend Developer,20.8,Los Angeles,Medium,53739.07
+56,Female,Master,Technical Lead,23.3,Seattle,Startup,104625.14
+46,Male,PhD,Senior Software Engineer,18.8,Denver,Startup,79325.2
+50,Male,Master,Frontend Developer,21.1,Denver,Medium,60980.9
+39,Male,Bachelor,Data Analyst,11.8,Atlanta,Startup,32347.26
+39,Female,Bachelor,Product Manager,9.7,Atlanta,Large,56107.88
+23,Female,Master,Business Analyst,9.8,Denver,Startup,36736.98
+56,Male,Bachelor,Business Analyst,15.4,Atlanta,Large,48606.84
+37,Female,Bachelor,Engineering Manager,3.1,Austin,Small,50277.68
+62,Male,Master,Software Engineer,14.5,Austin,Startup,56476.02
+57,Male,Master,Senior Software Engineer,16.6,Los Angeles,Large,106683.03
+54,Other,PhD,UX Designer,11.0,Los Angeles,Medium,59350.77
+25,Other,PhD,QA Engineer,23.8,Los Angeles,Small,65086.4
+54,Female,Master,Technical Lead,15.2,Chicago,Startup,70579.93
+35,Male,High School,Engineering Manager,5.5,Chicago,Large,55879.92
+42,Female,Bachelor,Cloud Architect,12.0,San Francisco,Startup,61060.78
+41,Male,Master,Full Stack Developer,16.9,Boston,Large,82969.3
+29,Male,Bachelor,Frontend Developer,8.1,Seattle,Startup,40437.17
+28,Male,Bachelor,Engineering Manager,2.0,Austin,Small,52447.08
+24,Female,Bachelor,Cloud Architect,14.6,Remote,Small,51728.21
+38,Female,Bachelor,Machine Learning Engineer,23.7,Seattle,Startup,92200.97
+54,Male,Master,Technical Lead,12.1,Seattle,Startup,89176.61
+33,Female,High School,UX Designer,22.7,Remote,Enterprise,49654.69
+43,Other,Bachelor,Software Engineer,20.9,New York,Startup,66391.14
+43,Male,Bachelor,Data Analyst,3.7,Denver,Startup,24281.51
+51,Female,Master,Cloud Architect,17.7,Boston,Small,81748.16
+59,Female,Bachelor,Data Analyst,10.9,San Francisco,Startup,39914.97
+59,Male,Bachelor,DevOps Engineer,6.3,Los Angeles,Medium,52396.59
+29,Male,Master,Full Stack Developer,17.2,Remote,Startup,48167.25
+48,Female,Bachelor,Business Analyst,18.6,Chicago,Enterprise,54141.39
+48,Female,High School,Machine Learning Engineer,4.5,Los Angeles,Large,49605.06
+55,Female,Bachelor,Senior Software Engineer,22.9,Atlanta,Small,70438.25
+42,Male,Bachelor,Full Stack Developer,18.8,Remote,Medium,56627.87
+51,Other,PhD,UX Designer,23.3,Los Angeles,Large,85043.6
+54,Male,Bachelor,Backend Developer,7.9,Denver,Medium,39650.41
+49,Male,Master,Cloud Architect,23.5,Denver,Small,79117.35
+54,Female,High School,Engineering Manager,9.2,Denver,Enterprise,63476.92
+26,Male,Bachelor,Product Manager,1.3,Los Angeles,Small,43808.28
+40,Male,Master,QA Engineer,19.1,Denver,Medium,55063.35
+25,Male,Bachelor,Technical Lead,17.6,Austin,Medium,97066.68
+56,Male,Bachelor,Cloud Architect,14.9,Chicago,Small,64517.7
+38,Male,Bachelor,Software Engineer,12.2,San Francisco,Startup,57971.36
+65,Other,Bachelor,Full Stack Developer,0.8,Remote,Small,23828.01
+49,Male,Master,Cloud Architect,15.6,Seattle,Enterprise,128863.23
+51,Female,Bachelor,DevOps Engineer,10.4,Los Angeles,Small,44739.2
+50,Female,Master,Data Scientist,14.0,Los Angeles,Large,83170.56
+27,Other,Master,Engineering Manager,10.7,Chicago,Startup,69862.59
+56,Male,Bachelor,QA Engineer,24.2,New York,Large,84595.61
+62,Female,High School,UX Designer,15.1,Boston,Small,34242.96
+58,Female,Bachelor,Frontend Developer,18.7,Atlanta,Startup,38943.18
+45,Female,Master,DevOps Engineer,23.4,Remote,Large,83920.07
+50,Female,Bachelor,Engineering Manager,14.8,New York,Large,112978.92
+52,Female,Master,QA Engineer,0.3,Atlanta,Startup,23161.06
+56,Male,Bachelor,QA Engineer,0.9,Boston,Startup,24964.05
+54,Female,Master,Cloud Architect,17.6,Seattle,Medium,95969.68
+42,,High School,Business Analyst,7.0,,Startup,24379.99
+53,Female,Master,QA Engineer,14.5,Denver,Small,40931.77
+44,Other,Bachelor,Cloud Architect,5.1,Chicago,Enterprise,68021.93
+54,,Bachelor,Product Manager,6.8,Remote,Medium,45974.71
+24,Other,Bachelor,Cloud Architect,12.6,Chicago,Startup,49984.07
+39,Male,Bachelor,DevOps Engineer,24.4,San Francisco,Enterprise,116152.25
+46,Male,PhD,UX Designer,15.4,Seattle,Medium,69043.93
+63,Male,Bachelor,UX Designer,23.4,San Francisco,Small,79888.5
+52,Male,Bachelor,Product Manager,24.0,Boston,Enterprise,122202.78
+24,Female,Master,Senior Software Engineer,5.2,Boston,Startup,57379.56
+61,Male,Bachelor,Full Stack Developer,7.8,Austin,Startup,38580.78
+45,Male,Bachelor,DevOps Engineer,19.2,Boston,Small,69578.93
+53,Other,Master,QA Engineer,21.7,New York,Medium,73208.91
+43,Female,Bachelor,Full Stack Developer,13.0,New York,Enterprise,73703.9
+44,Female,PhD,Software Engineer,24.8,Denver,Small,74241.73
+23,Female,Bachelor,Backend Developer,0.3,Los Angeles,Medium,31698.51
+48,Female,Bachelor,Machine Learning Engineer,7.5,Chicago,Large,71291.96
+63,Male,Master,DevOps Engineer,15.6,Los Angeles,Large,94332.6
+23,Male,Master,Data Scientist,11.7,Los Angeles,Medium,75947.84
+47,Female,Bachelor,Software Engineer,2.9,New York,Startup,37065.48
+38,Male,Master,Frontend Developer,9.2,Chicago,Startup,41887.05
+61,Female,Bachelor,Product Manager,0.6,Denver,Large,42925.01
+54,Male,Bachelor,Data Analyst,16.1,Seattle,Startup,45243.84
+30,Male,Master,Backend Developer,22.3,Austin,Startup,66170.68
+64,Female,Bachelor,QA Engineer,22.1,New York,Medium,57501.81
+60,Female,Bachelor,Data Analyst,17.5,San Francisco,Medium,57508.14
+50,Female,Master,Senior Software Engineer,11.6,Austin,Startup,64276.89
+63,Female,PhD,Data Scientist,12.8,Seattle,Medium,78987.01
+47,Male,Bachelor,Senior Software Engineer,3.4,Boston,Enterprise,75531.87
+56,Male,Bachelor,Backend Developer,8.5,Los Angeles,Large,58965.52
+46,Female,Master,Senior Software Engineer,4.7,Remote,Enterprise,62579.01
+45,Female,PhD,Technical Lead,20.5,Denver,Enterprise,143049.33
+34,Male,Master,Engineering Manager,22.9,Los Angeles,Startup,114730.44
+28,Female,Bachelor,Engineering Manager,13.4,Boston,Startup,79412.13
+57,Male,Bachelor,Business Analyst,18.2,Seattle,Enterprise,70751.8
+41,Male,Bachelor,Data Scientist,3.0,San Francisco,Enterprise,69707.09
+22,Male,Master,Machine Learning Engineer,15.2,Denver,Small,84503.34
+29,Female,Master,Business Analyst,17.6,Denver,Small,43740.52
+37,Female,Master,Data Scientist,11.3,Seattle,Large,71935.63
+35,Male,PhD,Senior Software Engineer,6.1,Austin,Enterprise,94219.19
+33,Female,High School,Frontend Developer,21.9,Atlanta,Medium,36935.31
+44,Male,Bachelor,Frontend Developer,18.6,Los Angeles,Small,55454.4
+36,Male,Bachelor,Business Analyst,22.5,Austin,Startup,49981.24
+49,Male,Bachelor,Data Scientist,20.5,New York,Enterprise,110400.93
+55,Male,High School,Machine Learning Engineer,24.8,Seattle,Medium,82444.16
+23,Male,High School,Full Stack Developer,4.8,New York,Medium,38029.31
+53,Female,Master,Software Engineer,2.2,San Francisco,Medium,53530.73
+44,Female,Master,Backend Developer,8.4,Austin,Startup,39384.8
+43,Female,Bachelor,Data Analyst,3.2,Remote,Small,21235.61
+46,Male,Bachelor,Full Stack Developer,13.1,Atlanta,Medium,45930.68
+43,Male,Bachelor,DevOps Engineer,15.8,Seattle,Small,69649.21
+43,Male,Master,Full Stack Developer,14.5,Seattle,Large,80646.5
+63,Male,Master,Full Stack Developer,6.5,Atlanta,Startup,38277.36
+27,,,Cloud Architect,22.7,,Small,87285.92
+36,Male,Bachelor,Frontend Developer,0.5,Boston,Small,29632.39
+64,Female,High School,QA Engineer,8.7,San Francisco,Medium,33474.89
+58,Female,High School,Full Stack Developer,18.0,Austin,Medium,41719.55
+54,Male,Master,Data Scientist,19.2,Seattle,Startup,74828.3
+29,Female,Master,Backend Developer,10.4,Seattle,Small,49088.79
+65,Female,Master,Machine Learning Engineer,0.4,Atlanta,Enterprise,62137.41
+65,Female,Bachelor,Frontend Developer,15.5,Remote,Medium,37113.39
+26,Female,Master,DevOps Engineer,1.6,Atlanta,Medium,41546.52
+60,Male,PhD,Business Analyst,2.7,Atlanta,Large,42025.3
+25,Male,Bachelor,Data Scientist,16.3,Los Angeles,Startup,59960.31
+27,Male,Bachelor,Data Scientist,7.8,Austin,Small,51013.48
+53,Male,PhD,Product Manager,8.7,Denver,Small,60181.45
+51,Female,Bachelor,Data Scientist,12.2,Atlanta,Small,42423.23
+56,Male,PhD,QA Engineer,24.5,Remote,Medium,61973.99
+61,Other,PhD,Cloud Architect,24.1,Denver,Startup,83717.66
+37,Female,Master,Engineering Manager,10.4,Chicago,Small,72890.71
+34,Male,Master,Product Manager,6.6,Austin,Enterprise,79271.66
+63,Male,Master,DevOps Engineer,7.6,Seattle,Large,82881.37
+51,Female,Master,Business Analyst,6.7,Chicago,Large,48566.49
+40,Female,Bachelor,Engineering Manager,13.3,Denver,Small,66086.31
+38,Female,High School,Frontend Developer,15.2,Denver,Medium,34189.27
+40,Male,Bachelor,Business Analyst,12.2,Austin,Large,52402.61
+49,Male,Master,Cloud Architect,10.2,Boston,Large,97598.76
+47,Male,Bachelor,Data Analyst,5.3,Los Angeles,Large,42153.24
+58,,High School,UX Designer,12.1,,Large,48143.07
+47,Female,Bachelor,UX Designer,8.5,Chicago,Small,37454.02
+44,Female,Master,DevOps Engineer,13.5,Atlanta,Startup,52676.24
+30,Female,PhD,Technical Lead,16.9,San Francisco,Startup,109169.7
+33,Female,PhD,Machine Learning Engineer,15.8,Boston,Medium,106687.2
+22,Female,Bachelor,Frontend Developer,11.6,Seattle,Enterprise,61555.3
+22,Male,Master,Frontend Developer,13.9,San Francisco,Startup,55473.4
+55,Male,Master,Technical Lead,7.1,Los Angeles,Enterprise,112264.94
+53,Other,Bachelor,Backend Developer,0.6,San Francisco,Startup,35749.91
+46,Male,Master,Machine Learning Engineer,15.6,Atlanta,Startup,70423.83
+61,Other,Bachelor,Frontend Developer,6.3,San Francisco,Medium,43721.73
+22,Female,PhD,Product Manager,16.7,Boston,Large,105233.56
+37,Male,Bachelor,DevOps Engineer,18.7,New York,Medium,86439.29
+60,Female,Bachelor,Machine Learning Engineer,22.9,Boston,Startup,80592.46
+26,Female,Master,UX Designer,24.0,Atlanta,Large,66902.82
+43,Female,Bachelor,UX Designer,0.3,Chicago,Large,34242.44
+50,Other,Bachelor,Senior Software Engineer,24.8,New York,Large,123171.04
+24,Other,Master,Machine Learning Engineer,17.1,Los Angeles,Enterprise,124751.95
+33,Male,High School,Full Stack Developer,16.1,Boston,Startup,40774.7
+47,Male,Master,DevOps Engineer,0.4,New York,Small,49920.32
+37,Other,Bachelor,Engineering Manager,21.5,Denver,Medium,94302.96
+58,Female,Master,Software Engineer,3.6,Boston,Enterprise,63540.18
+43,Male,Master,Product Manager,20.9,New York,Medium,103760.38
+50,Male,Bachelor,Data Scientist,0.4,Austin,Small,36630.73
+35,Female,Master,Full Stack Developer,16.1,Chicago,Large,60702.39
+49,Other,Master,Data Analyst,10.9,Seattle,Small,43627.77
+26,Female,Master,Data Scientist,5.0,San Francisco,Medium,65730.76
+51,Female,Master,Machine Learning Engineer,2.7,New York,Small,63371.81
+26,Male,Master,Engineering Manager,11.0,Seattle,Startup,91445.44
+33,Male,Bachelor,Full Stack Developer,3.1,Boston,Small,38172.45
+37,Female,Bachelor,Technical Lead,12.2,Seattle,Startup,67167.41
+47,Male,PhD,Product Manager,15.6,Denver,Small,76451.53
+47,Male,Bachelor,Data Analyst,20.7,Remote,Startup,43742.58
+42,Male,Bachelor,Full Stack Developer,17.0,Remote,Startup,43042.21
+60,Female,Bachelor,Business Analyst,1.6,Chicago,Small,24841.13
+57,Other,Bachelor,Cloud Architect,7.7,New York,Enterprise,92745.59
+54,Male,Bachelor,Engineering Manager,7.2,Denver,Large,85017.23
+51,Male,PhD,Cloud Architect,22.9,San Francisco,Large,160286.5
+58,Female,Bachelor,QA Engineer,21.7,Los Angeles,Large,63431.29
+44,Other,,Data Scientist,9.3,,Startup,41652.32
+31,Male,PhD,Cloud Architect,1.8,Chicago,Large,73681.1
+26,Male,PhD,UX Designer,22.4,Atlanta,Startup,60662.37
+57,Male,Bachelor,Product Manager,22.2,Remote,Enterprise,85805.55
+55,Female,Bachelor,Backend Developer,21.4,Austin,Small,50622.04
+52,Male,Master,Full Stack Developer,21.1,Los Angeles,Small,71405.48
+31,Male,Master,Cloud Architect,12.0,Los Angeles,Startup,75695.43
+40,Female,Master,Technical Lead,4.4,Atlanta,Startup,50052.21
+53,Female,Master,Data Analyst,11.9,Austin,Enterprise,58550.92
+22,Male,Master,DevOps Engineer,12.4,Boston,Large,90028.78
+26,Female,Bachelor,Engineering Manager,12.2,Seattle,Enterprise,112066.89
+25,Male,Master,Technical Lead,13.5,Chicago,Small,79583.5
+37,Female,Bachelor,Product Manager,6.4,Denver,Small,40108.63
+45,Male,Master,Business Analyst,9.2,Los Angeles,Large,58668.4
+37,Female,Master,Data Scientist,10.9,Atlanta,Small,52381.24
+23,Male,High School,Engineering Manager,3.3,Seattle,Startup,40556.74
+49,Female,Bachelor,UX Designer,11.4,Remote,Small,30600.84
+53,Female,Bachelor,Frontend Developer,20.3,Denver,Medium,53334.07
+48,Female,Bachelor,Cloud Architect,20.7,Atlanta,Large,85735.86
+41,Female,Master,Cloud Architect,10.3,Chicago,Large,80539.46
+45,Female,Bachelor,Software Engineer,13.0,San Francisco,Large,69231.68
+33,Male,Master,Frontend Developer,0.8,Los Angeles,Medium,40270.24
+56,Male,High School,Data Analyst,16.9,Remote,Enterprise,41746.05
+54,Other,Master,DevOps Engineer,10.1,Chicago,Startup,44759.99
+54,Male,Master,Engineering Manager,11.1,New York,Large,134248.21
+64,Female,Master,UX Designer,21.8,Remote,Small,50935.34
+58,Other,Bachelor,Business Analyst,11.5,Denver,Startup,33293.5
+33,Male,PhD,QA Engineer,0.5,New York,Small,39403.45
+24,Female,Bachelor,Business Analyst,5.7,Remote,Startup,23121.16
+22,Male,High School,Cloud Architect,11.9,Atlanta,Startup,41879.19
+54,Female,Bachelor,Business Analyst,10.6,San Francisco,Small,46197.65
+61,Male,High School,Full Stack Developer,21.5,Seattle,Small,47541.32
+31,Male,PhD,Backend Developer,13.6,San Francisco,Startup,71472.81
+64,Female,Bachelor,Frontend Developer,17.2,San Francisco,Large,64290.69
+65,Female,Master,Data Scientist,11.7,Atlanta,Small,49600.1
+50,Female,Master,Product Manager,11.0,Austin,Medium,61651.26
+34,Female,Bachelor,Cloud Architect,11.2,Remote,Medium,53791.51
+33,,,Data Analyst,10.3,Seattle,Startup,44593.34
+52,Female,High School,Engineering Manager,13.5,Boston,Enterprise,85193.99
+23,Male,Bachelor,Product Manager,6.3,Atlanta,Startup,39986.39
+56,Other,High School,Data Analyst,22.3,Austin,Startup,31192.8
+44,Female,PhD,Data Analyst,8.3,Atlanta,Large,50807.89
+38,Female,PhD,Backend Developer,3.7,Austin,Large,56270.54
+47,Other,Bachelor,Engineering Manager,2.4,San Francisco,Enterprise,90104.14
+29,Male,Bachelor,UX Designer,0.3,Los Angeles,Enterprise,43860.63
+50,Female,Master,Frontend Developer,10.6,Los Angeles,Enterprise,68822.59
+47,Male,Bachelor,QA Engineer,4.7,New York,Enterprise,50143.85
+31,Other,Master,Full Stack Developer,0.5,Boston,Enterprise,52745.77
+47,Male,Master,QA Engineer,13.0,Seattle,Startup,46177.55
+55,Female,Bachelor,Technical Lead,17.0,Austin,Startup,63674.13
+62,Female,Master,Frontend Developer,2.1,Remote,Medium,30277.56
+28,Male,Bachelor,Full Stack Developer,11.5,San Francisco,Medium,60381.67
+25,Male,PhD,Backend Developer,18.6,Denver,Small,61842.1
+32,Female,PhD,Software Engineer,24.6,Remote,Startup,61172.85
+50,Male,Bachelor,Backend Developer,16.7,Remote,Enterprise,59564.35
+57,Male,High School,Backend Developer,6.1,Austin,Small,27258.56
+46,Male,PhD,Business Analyst,17.9,Seattle,Large,83419.57
+42,Male,PhD,Cloud Architect,14.9,San Francisco,Startup,104365.14
+57,Female,High School,Backend Developer,5.3,San Francisco,Medium,33991.51
+31,Female,Master,Software Engineer,21.3,Seattle,Startup,69800.78
+58,Male,Bachelor,Cloud Architect,10.7,Los Angeles,Startup,62530.12
+30,Male,Bachelor,Senior Software Engineer,24.0,Chicago,Startup,77969.19
+45,Male,Master,Machine Learning Engineer,18.1,New York,Startup,106439.52
+56,Male,Bachelor,Data Analyst,16.1,Atlanta,Large,47475.25
+56,Male,PhD,Business Analyst,18.2,New York,Medium,78424.58
+57,Male,Bachelor,Software Engineer,12.0,Los Angeles,Startup,52703.09
+39,Male,Master,Data Analyst,12.6,Austin,Large,57725.41
+60,Female,Bachelor,Data Scientist,21.3,Austin,Small,53264.49
+53,Male,Bachelor,Machine Learning Engineer,17.0,Boston,Startup,76806.49
+45,Female,Master,Frontend Developer,22.4,New York,Large,86365.27
+44,Female,Bachelor,QA Engineer,22.3,New York,Enterprise,68835.47
+53,Female,Bachelor,Business Analyst,24.4,Atlanta,Small,49325.2
+58,Female,Bachelor,Business Analyst,17.5,Austin,Medium,47112.01
+33,Female,High School,Data Analyst,12.6,Remote,Startup,22594.0
+34,Female,Master,QA Engineer,4.2,New York,Startup,36347.99
+44,Female,Bachelor,Technical Lead,17.6,Atlanta,Large,78515.79
+46,Female,Master,Data Scientist,7.3,Seattle,Medium,57281.68
+56,Female,Bachelor,Business Analyst,7.1,Denver,Enterprise,43549.99
+62,Female,Bachelor,Software Engineer,6.0,Seattle,Small,43568.78
+51,Male,Bachelor,Cloud Architect,21.9,Atlanta,Medium,80491.91
+38,Male,Bachelor,Business Analyst,21.7,Remote,Startup,41404.03
+41,Male,Bachelor,Frontend Developer,15.8,Boston,Large,61209.46
+46,Female,Master,Machine Learning Engineer,11.8,Austin,Enterprise,106452.27
+43,Female,Master,Frontend Developer,16.8,Boston,Large,74694.62
+34,Other,Bachelor,Data Analyst,15.2,Boston,Small,45411.46
+40,Female,High School,Business Analyst,10.4,Atlanta,Medium,28293.49
+57,Male,Bachelor,Software Engineer,9.5,Austin,Large,59167.43
+33,Male,Bachelor,DevOps Engineer,9.6,San Francisco,Large,74816.53
+62,Female,Bachelor,Machine Learning Engineer,14.7,Denver,Startup,57954.62
+40,Female,Bachelor,Backend Developer,16.2,New York,Large,66306.15
+33,Other,Bachelor,Engineering Manager,11.3,Boston,Enterprise,95276.79
+30,Male,Bachelor,UX Designer,24.2,Seattle,Medium,75058.67
+28,Female,High School,Backend Developer,2.1,San Francisco,Small,26607.0
+49,Female,High School,UX Designer,8.7,San Francisco,Large,46420.89
+35,Female,Bachelor,Machine Learning Engineer,10.5,Remote,Enterprise,75405.09
+52,Female,Bachelor,Data Analyst,0.4,Boston,Small,27842.21
+40,Female,Bachelor,Engineering Manager,9.1,Boston,Enterprise,101510.61
+37,,,Data Analyst,6.8,,Large,39698.29
+26,Female,Bachelor,Cloud Architect,12.7,Atlanta,Large,75370.16
+56,Female,Bachelor,Data Scientist,8.4,Remote,Medium,42680.84
+33,Female,Bachelor,DevOps Engineer,18.2,San Francisco,Startup,68653.38
+46,Female,Bachelor,Machine Learning Engineer,12.7,San Francisco,Enterprise,107188.8
+42,Male,High School,Software Engineer,3.2,Chicago,Startup,23996.7
+57,Male,Bachelor,Full Stack Developer,18.8,New York,Startup,63371.98
+44,Other,Master,Senior Software Engineer,2.5,Los Angeles,Small,52993.51
+37,Female,Bachelor,Cloud Architect,21.0,Seattle,Small,76571.9
+60,Other,Bachelor,Full Stack Developer,23.3,Los Angeles,Enterprise,78434.55
+63,Male,Master,Product Manager,8.1,Boston,Startup,56101.96
+60,Female,Bachelor,Frontend Developer,23.2,Austin,Medium,58721.59
+35,Female,Bachelor,Cloud Architect,19.8,Remote,Startup,55625.46
+52,Other,Master,Business Analyst,23.1,Boston,Small,61616.31
+26,Male,Master,Engineering Manager,16.7,New York,Startup,114758.88
+56,Female,Bachelor,Frontend Developer,5.9,Los Angeles,Large,40393.02
+44,Female,Bachelor,Backend Developer,22.4,Boston,Large,70024.79
+50,Male,Bachelor,Technical Lead,4.6,Seattle,Medium,64153.86
+64,Female,High School,DevOps Engineer,5.3,San Francisco,Enterprise,58814.72
+32,Female,Master,Software Engineer,6.8,Atlanta,Startup,41825.91
+39,Other,High School,Technical Lead,7.6,Denver,Large,52606.74
+33,Male,Bachelor,UX Designer,12.9,Boston,Enterprise,74188.61
+30,Male,PhD,Machine Learning Engineer,17.8,New York,Large,141135.0
+31,Male,PhD,Data Analyst,23.2,Remote,Enterprise,86638.83
+65,Male,Bachelor,Frontend Developer,2.2,Austin,Enterprise,44773.69
+38,Male,Master,DevOps Engineer,23.9,Seattle,Large,119416.39
+59,Female,Bachelor,Frontend Developer,23.0,Chicago,Small,47045.82
+28,Male,Master,Frontend Developer,1.3,New York,Enterprise,57702.46
+34,Other,Bachelor,Full Stack Developer,9.0,Los Angeles,Startup,42132.72
+61,Other,High School,QA Engineer,20.3,Atlanta,Large,39278.18
+63,Female,Bachelor,Business Analyst,15.3,Los Angeles,Small,46848.98
+30,Other,Bachelor,Data Analyst,19.5,San Francisco,Large,69425.07
+48,Female,Bachelor,Product Manager,18.0,Atlanta,Medium,57940.41
+23,Female,Master,Frontend Developer,12.4,Los Angeles,Startup,42742.54
+26,Male,Master,Engineering Manager,1.0,Remote,Medium,56801.93
+50,Male,Bachelor,Full Stack Developer,14.6,Los Angeles,Enterprise,72955.99
+58,Female,Bachelor,UX Designer,1.2,Seattle,Enterprise,42890.51
+59,Female,High School,Machine Learning Engineer,15.1,Seattle,Medium,63751.15
+40,Male,Master,Business Analyst,20.0,Denver,Medium,59904.78
+29,Female,PhD,UX Designer,14.6,Los Angeles,Enterprise,82620.94
+22,Female,PhD,QA Engineer,24.9,Remote,Small,52830.5
+43,Male,Master,Backend Developer,11.4,Remote,Startup,39162.29
+38,Other,Bachelor,Technical Lead,18.7,Boston,Large,111772.38
+28,Female,High School,Full Stack Developer,16.7,Austin,Medium,37937.07
+46,Male,Master,Product Manager,24.8,Atlanta,Startup,75429.26
+25,Female,PhD,Product Manager,17.8,New York,Large,115315.34
+57,Male,Bachelor,Frontend Developer,4.1,Chicago,Large,39715.32
+27,Female,High School,Business Analyst,23.9,Atlanta,Medium,35670.72
+52,Male,Master,Software Engineer,16.7,Atlanta,Small,59901.47
+40,Male,High School,Business Analyst,1.5,San Francisco,Small,28700.68
+65,Other,Bachelor,UX Designer,16.4,Atlanta,Startup,37443.63
+60,Female,Master,Frontend Developer,22.1,San Francisco,Startup,67844.28
+48,Male,Bachelor,Backend Developer,14.4,Boston,Enterprise,75609.02
+31,Male,High School,Engineering Manager,8.9,Austin,Small,47225.19
+47,Other,Master,Software Engineer,20.5,Remote,Startup,49355.57
+40,Male,Master,Product Manager,19.6,Denver,Enterprise,113459.69
+60,Male,PhD,Senior Software Engineer,13.6,Remote,Large,92294.64
+24,Male,Bachelor,Product Manager,3.9,Los Angeles,Startup,42277.13
+34,Male,High School,Business Analyst,6.3,Chicago,Enterprise,34757.01
+49,Female,Master,UX Designer,18.5,Austin,Small,53387.42
+41,Female,Bachelor,Software Engineer,20.2,Austin,Large,68735.46
+49,Male,Bachelor,Machine Learning Engineer,7.0,Boston,Startup,56618.57
+29,Female,Master,Software Engineer,9.2,Chicago,Small,41620.87
+62,Male,Bachelor,QA Engineer,1.9,Los Angeles,Large,40284.32
+60,Other,Bachelor,Data Scientist,17.8,Los Angeles,Medium,69940.15
+22,Other,High School,Full Stack Developer,0.1,Denver,Small,20000.0
+24,Male,Bachelor,Data Scientist,1.2,New York,Medium,50778.74
+34,Female,Bachelor,Data Analyst,0.1,Remote,Startup,20000.0
+49,Female,Bachelor,Data Analyst,16.1,Atlanta,Enterprise,51617.54
+46,Male,Master,DevOps Engineer,10.4,Chicago,Startup,52370.77
+54,Male,PhD,Cloud Architect,7.4,Los Angeles,Small,71411.88
+59,Male,Bachelor,Technical Lead,22.8,Los Angeles,Medium,113377.67
+27,Female,High School,DevOps Engineer,4.8,New York,Medium,38710.4
+65,Other,High School,Frontend Developer,9.7,Austin,Large,33013.91
+53,Female,Bachelor,Engineering Manager,23.5,Los Angeles,Startup,84270.83
+42,Female,Master,Engineering Manager,10.7,Denver,Startup,70939.12
+37,Female,Master,DevOps Engineer,13.9,Los Angeles,Small,57563.54
+42,Female,Master,Frontend Developer,2.0,Los Angeles,Medium,35967.06
+32,Female,Bachelor,Software Engineer,19.8,New York,Small,69611.24
+58,Male,Bachelor,UX Designer,10.6,Denver,Small,40862.89
+57,Female,Bachelor,Full Stack Developer,20.0,Seattle,Medium,63928.94
+56,Female,High School,DevOps Engineer,6.3,San Francisco,Small,43061.94
+40,Male,Master,Business Analyst,10.6,New York,Medium,61648.36
+41,Female,PhD,Frontend Developer,19.7,Austin,Small,55760.57
+39,Male,Bachelor,Software Engineer,24.3,Austin,Enterprise,92883.54
+62,Female,Master,UX Designer,1.5,Chicago,Small,29988.96
+35,Female,Bachelor,Data Scientist,20.3,New York,Small,76737.83
+36,Male,Bachelor,Senior Software Engineer,7.5,Boston,Enterprise,90969.65
+52,Male,Master,Engineering Manager,13.8,New York,Startup,105155.62
+22,,,Business Analyst,7.3,Seattle,Medium,46883.4
+24,Female,High School,Machine Learning Engineer,15.3,Los Angeles,Large,65105.48
+37,Male,Master,Technical Lead,8.8,New York,Enterprise,117952.88
+44,Other,Master,Machine Learning Engineer,8.3,Boston,Startup,64920.83
+32,Male,Bachelor,UX Designer,0.9,Atlanta,Small,26684.48
+33,,,Full Stack Developer,3.7,,Startup,34610.31
+31,Other,Master,Cloud Architect,22.9,Austin,Enterprise,133026.39
+53,Male,Master,Frontend Developer,25.0,Seattle,Small,70224.49
+37,Female,Master,QA Engineer,19.5,Los Angeles,Startup,49672.99
+29,Male,Bachelor,UX Designer,7.2,Boston,Large,53404.7
+59,Female,PhD,Senior Software Engineer,10.1,Seattle,Medium,87874.82
+33,,Bachelor,Data Scientist,18.5,Atlanta,Medium,61515.6
+45,Male,Master,Product Manager,24.2,Denver,Enterprise,105416.57
+49,Male,High School,Data Analyst,11.4,Denver,Small,28166.28
+29,Male,Master,UX Designer,20.7,Denver,Small,62540.99
+49,Male,Bachelor,Frontend Developer,24.4,Atlanta,Medium,57093.13
+57,Female,Bachelor,Data Scientist,21.8,Los Angeles,Startup,60011.74
+47,Other,Bachelor,Full Stack Developer,5.7,San Francisco,Small,41456.27
+29,Male,Bachelor,Backend Developer,0.2,San Francisco,Large,48642.91
+49,Female,Master,Machine Learning Engineer,12.3,Seattle,Large,99337.53
+49,Male,Master,UX Designer,13.3,Denver,Small,49632.88
+58,Female,PhD,UX Designer,5.0,Austin,Small,44822.41
+62,Other,Bachelor,DevOps Engineer,7.1,Los Angeles,Medium,47658.92
+57,Female,Master,Machine Learning Engineer,19.1,San Francisco,Enterprise,162256.34
+48,Other,Master,Technical Lead,11.8,New York,Medium,95540.87
+38,Male,Bachelor,Technical Lead,7.9,Chicago,Enterprise,76135.48
+30,Female,High School,Cloud Architect,15.6,Remote,Large,52297.15
+54,Female,Master,Business Analyst,16.3,Atlanta,Enterprise,67297.74
+41,Male,PhD,QA Engineer,19.2,Atlanta,Medium,57712.99
+34,Other,Master,Engineering Manager,3.9,San Francisco,Small,69586.03
+49,Male,Bachelor,Product Manager,18.5,Atlanta,Enterprise,85781.76
+50,Female,Bachelor,UX Designer,15.0,Denver,Medium,44380.73
+34,Male,Bachelor,Data Analyst,1.4,Remote,Large,31355.43
+56,Male,Master,UX Designer,19.4,Austin,Enterprise,91214.02
+27,Female,Master,Business Analyst,9.6,New York,Large,59313.3
+39,Female,Bachelor,QA Engineer,8.3,Seattle,Large,43776.64
+26,Male,Master,Machine Learning Engineer,11.2,Remote,Startup,62467.88
+46,Male,Bachelor,Data Analyst,8.7,Austin,Enterprise,49308.15
+23,Female,PhD,UX Designer,8.5,Atlanta,Medium,43619.27
+31,Male,Bachelor,Data Scientist,20.2,San Francisco,Enterprise,110704.6
+51,Male,Bachelor,Software Engineer,3.1,Boston,Enterprise,59848.53
+26,Other,Bachelor,Engineering Manager,24.3,Seattle,Large,127912.1
+54,Female,Bachelor,QA Engineer,13.9,Los Angeles,Large,48970.23
+22,Male,High School,UX Designer,4.6,Chicago,Large,32175.98
+39,Female,Master,QA Engineer,3.3,San Francisco,Large,53961.93
+53,Female,Master,Technical Lead,14.8,Atlanta,Medium,74587.24
+32,Female,Master,Data Analyst,15.8,San Francisco,Small,51045.21
+42,Female,High School,Full Stack Developer,1.3,Denver,Startup,20981.98
+47,Male,Bachelor,Frontend Developer,6.1,Atlanta,Large,40209.14
+46,Male,High School,Backend Developer,19.9,San Francisco,Large,61181.63
+43,Male,Master,Product Manager,1.2,Remote,Startup,38319.54
+48,Female,High School,UX Designer,21.4,Remote,Large,43504.03
+34,Male,PhD,Product Manager,16.5,New York,Small,83584.26
+54,Female,Master,Senior Software Engineer,10.9,New York,Enterprise,108666.96
+55,Male,Bachelor,Full Stack Developer,8.7,Seattle,Startup,48889.34
+62,Male,Bachelor,Software Engineer,0.5,San Francisco,Medium,47763.79
+56,Female,Bachelor,Business Analyst,20.6,New York,Startup,54836.19
+22,Male,Bachelor,Product Manager,3.6,Denver,Small,43871.72
+42,Male,Master,UX Designer,7.7,Austin,Medium,49793.87
+27,Female,PhD,DevOps Engineer,14.2,New York,Enterprise,117306.5
+49,Male,High School,Backend Developer,6.1,San Francisco,Large,45514.79
+38,Female,Master,Business Analyst,12.4,Remote,Startup,36992.68
+26,Female,Master,Engineering Manager,20.2,Chicago,Medium,98808.45
+52,Male,Master,Business Analyst,11.8,Boston,Startup,49651.19
+26,Female,High School,Machine Learning Engineer,23.7,Los Angeles,Enterprise,88147.11
+59,Female,Bachelor,Product Manager,21.2,New York,Startup,72754.99
+24,Male,Bachelor,DevOps Engineer,8.3,Los Angeles,Medium,53114.46
+44,Male,Master,Cloud Architect,10.0,Boston,Small,72821.71
+58,Male,Bachelor,Product Manager,10.6,Seattle,Medium,64982.99
+58,Other,Bachelor,Data Analyst,15.7,Remote,Startup,30568.22
+31,Male,PhD,Backend Developer,7.2,Remote,Enterprise,57838.25
+31,Female,Master,Machine Learning Engineer,24.2,Boston,Large,129042.86
+40,Female,Master,Full Stack Developer,15.2,San Francisco,Large,86268.63
+38,Female,Bachelor,Frontend Developer,10.0,Los Angeles,Enterprise,57395.46
+42,Male,Bachelor,Full Stack Developer,16.1,Los Angeles,Startup,49924.71
+35,Male,PhD,Cloud Architect,9.9,Boston,Enterprise,126623.06
+30,Female,Bachelor,Data Analyst,20.4,Los Angeles,Startup,45792.17
+22,Male,Bachelor,Frontend Developer,14.2,San Francisco,Medium,62170.87
+34,Male,Bachelor,Frontend Developer,1.0,Remote,Small,25253.93
+25,Male,High School,Engineering Manager,4.4,Seattle,Startup,45985.36
+22,Male,Bachelor,Backend Developer,21.6,Denver,Large,71531.09
+61,Female,Master,Software Engineer,14.1,Remote,Large,63609.13
+53,Male,PhD,UX Designer,23.8,Austin,Small,77480.74
+55,Male,PhD,Data Analyst,1.8,Austin,Startup,33555.79
+49,Male,Bachelor,Backend Developer,7.4,Remote,Small,33985.01
+52,Female,Bachelor,Technical Lead,4.8,San Francisco,Medium,74548.71
+29,Female,High School,Full Stack Developer,13.8,Denver,Small,31046.7
+60,Male,Master,Cloud Architect,9.6,Seattle,Medium,81954.57
+47,Female,Bachelor,Data Analyst,3.9,Los Angeles,Large,37700.08
+55,Female,Master,Technical Lead,16.1,Austin,Medium,93514.9
+24,Female,Master,Data Analyst,13.4,Austin,Startup,42469.25
+33,Female,Bachelor,Product Manager,6.9,Austin,Startup,41684.09
+22,Male,Bachelor,Engineering Manager,12.0,Atlanta,Startup,58010.03
+65,Male,PhD,Machine Learning Engineer,18.6,San Francisco,Startup,115221.56
+26,Male,PhD,Frontend Developer,5.1,Remote,Enterprise,49979.97
+51,Male,Bachelor,QA Engineer,7.3,Denver,Medium,33481.0
+51,Other,Bachelor,UX Designer,8.7,Remote,Startup,27996.23
+38,Male,PhD,Product Manager,18.7,Atlanta,Small,76421.14
+44,Male,High School,Data Analyst,21.2,Austin,Small,39169.26
+36,Female,Bachelor,QA Engineer,9.4,Boston,Enterprise,53094.46
+58,Female,Bachelor,UX Designer,7.4,Atlanta,Medium,36057.28
+42,Male,Bachelor,QA Engineer,22.2,San Francisco,Medium,72787.82
+35,Male,High School,Business Analyst,25.0,Seattle,Medium,47355.78
+23,Male,Bachelor,Product Manager,16.8,Los Angeles,Enterprise,98739.13
+32,Female,Bachelor,Engineering Manager,24.7,Chicago,Medium,95964.76
+60,Male,Bachelor,Engineering Manager,16.5,Denver,Medium,89616.6
+59,Male,PhD,Machine Learning Engineer,18.3,Atlanta,Startup,80607.33
+55,Female,Master,UX Designer,9.7,Seattle,Medium,51020.98
+59,Male,Master,Technical Lead,10.8,Chicago,Startup,69071.09
+55,Female,Master,Product Manager,3.6,Seattle,Startup,51547.31
+39,Male,High School,UX Designer,20.6,Remote,Medium,40452.23
+51,Male,Bachelor,UX Designer,23.3,Remote,Small,48043.64
+36,Other,PhD,Engineering Manager,15.6,Austin,Large,110456.0
+48,Female,Bachelor,Data Analyst,8.6,New York,Small,35673.37
+55,Male,Bachelor,QA Engineer,3.9,Los Angeles,Medium,37947.77
+59,Female,Master,Full Stack Developer,6.6,San Francisco,Medium,55044.87
+54,Female,Bachelor,Cloud Architect,6.4,San Francisco,Small,60512.92
+45,Female,Bachelor,QA Engineer,15.3,Austin,Medium,46481.71
+36,Male,PhD,DevOps Engineer,23.6,Remote,Startup,65794.26
+51,Other,Master,Backend Developer,1.2,Austin,Enterprise,51232.12
+63,Male,Bachelor,Product Manager,0.0,Boston,Medium,45700.48
+38,Male,PhD,Data Analyst,15.0,Atlanta,Medium,50144.77
+26,Male,Master,Senior Software Engineer,7.1,Atlanta,Small,56733.0
+50,Male,Master,Backend Developer,22.0,Denver,Startup,55796.08
+25,Female,High School,Data Scientist,8.2,Remote,Small,29205.27
+31,Male,Bachelor,Senior Software Engineer,7.2,New York,Small,63792.95
+38,Male,Master,UX Designer,6.7,Boston,Medium,47774.33
+31,Female,Master,DevOps Engineer,3.6,Boston,Startup,45047.75
+38,Male,Master,Engineering Manager,14.5,Remote,Medium,80030.06
+41,Male,Bachelor,UX Designer,4.2,Atlanta,Medium,35309.47
+45,Male,Bachelor,Senior Software Engineer,10.6,Chicago,Medium,60946.17
+26,Male,Master,Full Stack Developer,11.5,Atlanta,Medium,51741.31
+55,Male,Bachelor,UX Designer,0.5,Denver,Enterprise,42150.33
+27,Female,Bachelor,QA Engineer,0.4,Denver,Large,29778.26
+23,Male,High School,Product Manager,13.0,Remote,Startup,35541.56
+34,Male,High School,Full Stack Developer,17.4,Los Angeles,Enterprise,62537.62
+64,Female,Master,Technical Lead,23.6,Los Angeles,Large,120106.65
+64,Female,Master,Senior Software Engineer,4.5,New York,Large,81392.86
+32,Male,Bachelor,Data Scientist,2.6,Los Angeles,Large,44816.6
+44,Female,Bachelor,Data Scientist,1.3,Seattle,Enterprise,56395.35
+37,Male,Master,QA Engineer,10.9,Seattle,Startup,44519.0
+52,Male,Bachelor,Product Manager,15.6,San Francisco,Small,72717.6
+32,Female,Bachelor,Cloud Architect,21.0,Seattle,Large,103470.12
+37,Male,PhD,Data Analyst,17.1,Chicago,Small,56156.35
+29,Other,Bachelor,Software Engineer,5.2,Chicago,Small,34174.62
+25,Male,PhD,Software Engineer,11.5,Chicago,Medium,60857.5
+61,Female,Bachelor,Data Analyst,22.8,Seattle,Small,51397.6
+25,Male,Master,Machine Learning Engineer,8.2,New York,Medium,84176.65
+46,Female,Bachelor,Machine Learning Engineer,12.5,Atlanta,Startup,50914.48
+24,Female,PhD,Senior Software Engineer,24.0,Remote,Startup,83251.35
+53,Female,,QA Engineer,18.4,Austin,Medium,47101.31
+24,Male,Bachelor,QA Engineer,18.7,San Francisco,Startup,49000.75
+48,Female,PhD,UX Designer,6.3,Denver,Large,47470.49
+50,Female,Bachelor,Data Analyst,10.4,Boston,Startup,35944.41
+53,Female,Bachelor,Data Analyst,2.1,Denver,Medium,29127.9
+40,Female,Bachelor,Data Scientist,15.2,San Francisco,Large,78261.38
+42,Female,Master,Data Scientist,2.6,Denver,Small,41382.35
+26,Male,High School,Full Stack Developer,20.9,Atlanta,Small,41750.3
+39,Male,High School,Data Scientist,20.4,Denver,Small,51648.01
+49,Male,Master,DevOps Engineer,13.3,Denver,Medium,68952.63
+63,Male,Bachelor,Product Manager,3.5,Atlanta,Small,40225.81
+43,Other,PhD,Business Analyst,0.6,Atlanta,Startup,25272.28
+42,Female,PhD,Data Analyst,19.9,Seattle,Small,66139.36
+27,Other,Master,Frontend Developer,15.0,Atlanta,Enterprise,60405.94
+22,Male,Master,Engineering Manager,17.8,Austin,Enterprise,134504.0
+26,Female,Master,Frontend Developer,7.6,Los Angeles,Small,40115.11
+62,Female,Bachelor,Engineering Manager,12.7,Austin,Small,74032.85
+33,Female,Master,Engineering Manager,18.7,Denver,Enterprise,140155.49
+47,Female,Bachelor,UX Designer,11.6,Austin,Small,40344.65
+55,Male,Bachelor,Software Engineer,15.0,San Francisco,Large,87897.98
+35,Female,Master,QA Engineer,19.7,Remote,Enterprise,62106.1
+47,Female,Bachelor,Software Engineer,5.4,Los Angeles,Medium,40835.79
+48,Male,Master,DevOps Engineer,1.6,Remote,Enterprise,59186.75
+30,Male,Bachelor,Software Engineer,13.3,Boston,Startup,50783.15
+47,Other,Master,Data Scientist,1.6,Austin,Large,56350.89
+43,Female,High School,Data Analyst,19.2,Remote,Medium,32737.97
+51,Other,Master,Technical Lead,18.0,Atlanta,Small,78579.52
+64,Female,Master,UX Designer,22.0,New York,Startup,72658.49
+38,Male,Master,Data Analyst,16.0,New York,Startup,62371.18
+47,Male,Bachelor,Technical Lead,1.7,Atlanta,Large,56671.75
+57,Male,High School,Machine Learning Engineer,6.3,Remote,Medium,38316.18
+22,Male,Bachelor,Backend Developer,20.2,Denver,Startup,43896.81
+29,Male,Master,Technical Lead,4.2,Atlanta,Medium,69543.51
+56,Male,PhD,Business Analyst,17.5,Los Angeles,Medium,68011.84
+36,Male,Bachelor,Full Stack Developer,19.5,Chicago,Startup,53162.28
+43,Other,Master,QA Engineer,8.3,San Francisco,Medium,49395.71
+35,Male,Master,Cloud Architect,8.1,Denver,Large,85797.73
+47,Female,Bachelor,DevOps Engineer,13.9,Los Angeles,Startup,49727.25
+49,Female,Master,Data Analyst,21.5,Remote,Large,53631.03
+44,Male,Master,Engineering Manager,5.6,Denver,Large,84097.87
+35,Male,Bachelor,QA Engineer,23.5,Denver,Medium,52875.7
+45,Male,Bachelor,Business Analyst,15.0,Remote,Medium,44117.27
+23,Male,High School,QA Engineer,24.8,Atlanta,Startup,33692.54
+47,Female,PhD,Technical Lead,2.2,Remote,Small,51218.72
+35,Male,PhD,Product Manager,3.2,Austin,Startup,49914.57
+28,Male,Master,QA Engineer,20.7,Austin,Large,68711.74
+24,Male,High School,Data Analyst,21.6,San Francisco,Medium,49402.41
+44,Other,Bachelor,Machine Learning Engineer,11.1,New York,Large,99458.89
+64,,,UX Designer,17.9,Seattle,Enterprise,75182.9
+39,Female,High School,UX Designer,21.7,San Francisco,Enterprise,61809.8
+59,Male,Master,Software Engineer,1.1,San Francisco,Large,61187.38
+56,Female,PhD,Senior Software Engineer,14.3,Chicago,Small,74387.96
+36,Female,PhD,Technical Lead,21.3,Seattle,Small,117979.15
+46,Female,Master,Data Scientist,10.0,New York,Startup,63706.8
+58,Other,High School,Backend Developer,7.6,Denver,Startup,22980.82
+49,Male,Bachelor,Backend Developer,19.9,Seattle,Startup,61987.97
+31,Other,Bachelor,Business Analyst,8.4,Chicago,Medium,36509.35
+60,Other,Master,DevOps Engineer,0.1,Boston,Small,44964.98
+38,Male,Master,Full Stack Developer,24.0,San Francisco,Large,105572.96
+60,Male,Bachelor,Technical Lead,14.8,Remote,Enterprise,80325.42
+43,Other,Bachelor,Engineering Manager,20.5,San Francisco,Small,95607.16
+47,Male,High School,Frontend Developer,20.6,Atlanta,Small,29141.73
+65,Female,Bachelor,Data Analyst,1.7,Chicago,Small,27375.33
+46,Other,Bachelor,Backend Developer,4.3,San Francisco,Startup,37933.42
+38,Female,Bachelor,UX Designer,7.8,San Francisco,Medium,47143.11
+34,Male,Bachelor,Frontend Developer,8.0,Seattle,Large,53109.92
+41,Female,Master,Software Engineer,16.5,Seattle,Startup,60655.55
+46,Male,Master,Full Stack Developer,15.6,Remote,Medium,57623.06
+25,,,Engineering Manager,12.4,Los Angeles,Small,56895.28
+31,Male,Bachelor,Full Stack Developer,5.3,Atlanta,Medium,37729.08
+24,Female,Bachelor,QA Engineer,9.5,Remote,Startup,25998.48
+62,Female,Bachelor,Data Scientist,13.6,Boston,Small,58945.29
+39,Female,Bachelor,Data Scientist,11.7,Atlanta,Startup,43671.61
+57,Female,Bachelor,Senior Software Engineer,3.2,Seattle,Large,62760.44
+43,Female,Master,Product Manager,16.2,San Francisco,Small,91049.65
+55,Female,Master,Full Stack Developer,1.8,Denver,Medium,36885.81
+29,Male,Bachelor,Senior Software Engineer,9.5,San Francisco,Startup,66261.21
+61,Female,Master,Cloud Architect,17.8,New York,Enterprise,136722.29
+65,Male,Bachelor,Frontend Developer,0.5,Remote,Medium,26388.86
+40,Other,High School,QA Engineer,14.2,Atlanta,Medium,29492.1
+63,Male,Master,Full Stack Developer,8.4,Denver,Small,44061.82
+62,Male,Master,Technical Lead,0.2,New York,Medium,69580.12
+58,Female,PhD,Machine Learning Engineer,4.8,Boston,Startup,69298.7
+27,Male,Master,Business Analyst,23.5,San Francisco,Enterprise,109894.38
+47,Male,PhD,Data Scientist,13.0,Los Angeles,Large,88838.67
+55,Female,PhD,DevOps Engineer,24.9,Chicago,Enterprise,121609.43
+27,Female,Master,Data Analyst,13.1,New York,Startup,45447.81
+58,Female,Bachelor,Technical Lead,13.6,San Francisco,Small,78614.59
+54,Male,Master,DevOps Engineer,9.8,San Francisco,Startup,70065.28
+43,Female,PhD,Frontend Developer,7.8,Atlanta,Medium,44643.27
+42,Male,Master,Software Engineer,6.3,Atlanta,Small,45715.29
+27,Female,Bachelor,DevOps Engineer,8.6,Los Angeles,Large,57969.79
+27,Female,Master,Cloud Architect,11.5,New York,Large,104042.52
+25,Female,Bachelor,Frontend Developer,4.8,Seattle,Startup,31147.74
+51,Male,Bachelor,Backend Developer,5.6,Atlanta,Medium,35519.0
+32,Male,Bachelor,Data Scientist,6.8,Chicago,Large,59705.91
+51,Male,Master,Engineering Manager,11.2,San Francisco,Enterprise,143685.18
+52,Male,Master,Cloud Architect,16.3,San Francisco,Small,102542.68
+45,Male,Bachelor,Data Scientist,21.4,Boston,Enterprise,107657.72
+30,Female,High School,Data Scientist,7.2,Boston,Large,42827.69
+24,Male,Bachelor,Technical Lead,4.6,Los Angeles,Large,76935.33
+52,Other,Master,Engineering Manager,9.5,New York,Startup,83724.4
+61,Male,Bachelor,Data Analyst,22.4,Austin,Startup,42675.41
+58,Female,Bachelor,Engineering Manager,0.2,Denver,Small,44425.56
+57,Female,Bachelor,Data Analyst,16.9,Atlanta,Startup,33515.41
+45,Male,Bachelor,Technical Lead,11.9,New York,Medium,95364.05
+52,Male,Bachelor,Engineering Manager,4.0,San Francisco,Small,66103.55
+27,Female,Master,Business Analyst,8.0,Remote,Medium,36726.41
+23,Male,High School,Frontend Developer,5.6,Boston,Startup,27179.24
+41,Other,Master,Cloud Architect,21.9,Denver,Small,81498.72
+49,Female,Bachelor,UX Designer,12.0,Atlanta,Large,48645.29
+32,Other,Bachelor,Product Manager,14.1,Seattle,Enterprise,80009.34
+25,Male,Bachelor,Frontend Developer,14.8,Seattle,Large,67809.73
+36,Female,Master,QA Engineer,16.0,Boston,Medium,57337.88
+27,Female,PhD,QA Engineer,12.4,New York,Large,73953.86
+51,Female,PhD,Software Engineer,0.4,Atlanta,Large,46629.6
+59,Male,Master,Senior Software Engineer,8.4,Denver,Enterprise,90825.3
+23,Female,Bachelor,Business Analyst,4.6,San Francisco,Enterprise,51249.74
+36,Male,Master,UX Designer,17.0,New York,Large,85018.3
+32,Female,Master,Cloud Architect,1.4,Boston,Enterprise,82038.18
+29,Male,Bachelor,Machine Learning Engineer,14.1,Los Angeles,Large,99957.93
+47,Female,Master,Software Engineer,5.3,Austin,Small,41098.02
+65,Male,Bachelor,Full Stack Developer,23.7,New York,Large,79987.93
+26,Female,Bachelor,Technical Lead,8.4,Chicago,Startup,50648.44
+27,Female,Bachelor,Full Stack Developer,8.1,Atlanta,Enterprise,49299.4
+47,Female,Bachelor,UX Designer,23.1,Seattle,Enterprise,82316.47
+25,Female,Bachelor,Engineering Manager,10.4,Chicago,Medium,70200.21
+40,Male,Bachelor,Full Stack Developer,24.1,New York,Medium,85204.96
+41,Other,Bachelor,Data Scientist,0.6,New York,Startup,40445.12
+54,Male,Bachelor,Technical Lead,7.7,Chicago,Enterprise,85176.42
+41,Female,Master,Full Stack Developer,16.7,Los Angeles,Enterprise,76354.11
+33,Female,Master,Full Stack Developer,22.3,Chicago,Medium,65422.25
+22,Female,Bachelor,Backend Developer,6.4,San Francisco,Medium,52769.85
+47,Male,High School,Senior Software Engineer,23.3,Denver,Large,77237.56
+35,Female,Bachelor,Senior Software Engineer,14.9,Chicago,Enterprise,88448.41
+59,Female,PhD,QA Engineer,20.0,Chicago,Enterprise,76702.33
+58,Male,Bachelor,Frontend Developer,9.9,Atlanta,Large,46314.96
+32,Other,Bachelor,Product Manager,5.3,Denver,Enterprise,51392.4
+57,Male,High School,Cloud Architect,22.8,Austin,Startup,57535.54
+34,Male,Master,Product Manager,23.3,Chicago,Medium,89258.02
+64,Male,Bachelor,Machine Learning Engineer,12.4,Chicago,Medium,75215.19
+24,Male,Bachelor,Technical Lead,0.2,San Francisco,Medium,64362.65
+54,Other,Bachelor,Cloud Architect,2.7,Seattle,Small,44052.24
+27,Male,Bachelor,Technical Lead,14.3,San Francisco,Startup,86946.31
+31,Male,Master,Frontend Developer,0.6,Chicago,Startup,28581.72
+26,Male,Master,Senior Software Engineer,9.9,Atlanta,Large,74947.3
+44,Female,Master,Data Scientist,7.6,San Francisco,Small,59553.56
+31,Female,Master,Data Scientist,17.9,Atlanta,Enterprise,88665.37
+65,Male,Bachelor,DevOps Engineer,1.4,Denver,Startup,36732.59
+23,Male,Master,Data Scientist,12.2,Atlanta,Small,57688.56
+34,Female,Master,Engineering Manager,14.5,Los Angeles,Small,89629.11
+61,Male,Bachelor,UX Designer,15.4,Remote,Startup,39862.62
+23,Male,Master,Product Manager,10.1,Denver,Large,75114.44
+41,Male,Bachelor,Data Scientist,7.6,Remote,Small,42082.28
+22,Female,Bachelor,Business Analyst,17.1,Chicago,Medium,40516.88
+58,Male,Master,Backend Developer,21.2,Chicago,Small,60584.07
+30,Female,Master,Technical Lead,17.3,Los Angeles,Enterprise,118881.33
+38,Male,Master,Data Scientist,23.3,New York,Startup,96170.06
+30,Other,Bachelor,DevOps Engineer,17.9,Remote,Enterprise,70590.21
+32,Male,Master,Frontend Developer,19.1,San Francisco,Large,90364.13
+36,Female,Bachelor,Data Analyst,4.2,Los Angeles,Medium,30605.82
+45,Male,Bachelor,Machine Learning Engineer,10.5,Denver,Startup,59930.28
+59,Male,PhD,Machine Learning Engineer,12.1,Austin,Small,85426.09
+56,Female,Master,Senior Software Engineer,6.4,San Francisco,Medium,80790.2
+51,Male,Bachelor,Backend Developer,13.2,Atlanta,Small,39479.95
+52,Female,Master,Data Scientist,7.3,Chicago,Large,58180.02
+26,Other,High School,Full Stack Developer,17.2,Denver,Startup,33285.92
+65,Female,High School,Technical Lead,11.8,Los Angeles,Large,60770.75
+35,Male,Bachelor,Technical Lead,11.5,Remote,Large,75653.96
+32,Female,PhD,Data Analyst,24.6,Remote,Large,58976.71
+30,Male,Bachelor,Product Manager,9.8,Boston,Large,72290.75
+55,Female,Master,Machine Learning Engineer,9.1,Chicago,Small,66881.53
+33,Female,Bachelor,Senior Software Engineer,8.0,San Francisco,Enterprise,95433.28
+56,Female,Master,Data Scientist,22.4,Atlanta,Small,66582.13
+56,Male,Bachelor,Machine Learning Engineer,12.4,Atlanta,Medium,73817.27
+22,Female,Master,Machine Learning Engineer,15.0,Chicago,Large,81239.17
+61,Male,Bachelor,Cloud Architect,4.5,Boston,Medium,59226.49
+43,Female,Master,Data Analyst,13.5,Boston,Small,46270.57
+50,Male,PhD,Technical Lead,6.9,San Francisco,Large,121856.29
+29,Female,Master,Data Scientist,18.3,Boston,Small,76215.76
+32,Female,Bachelor,Full Stack Developer,20.8,Los Angeles,Large,67822.08
+62,Female,PhD,Software Engineer,17.9,Boston,Small,75053.42
+58,Male,High School,Full Stack Developer,18.3,Remote,Startup,32375.38
+35,Female,Master,Data Scientist,12.8,Seattle,Enterprise,97652.56
+51,Male,Master,UX Designer,17.8,New York,Enterprise,95574.57
+56,Male,High School,Machine Learning Engineer,10.6,Remote,Large,51907.18
+42,Male,Bachelor,Product Manager,16.3,Remote,Startup,49620.47
+58,Male,Bachelor,Frontend Developer,6.5,Austin,Medium,41437.48
+26,Male,Master,Frontend Developer,1.7,Austin,Startup,31758.59
+40,Female,Master,Engineering Manager,10.3,Chicago,Large,90002.54
+35,Male,Bachelor,Engineering Manager,11.5,Austin,Startup,70143.68
+47,Male,Bachelor,Cloud Architect,6.4,Chicago,Medium,58706.02
+25,Other,Bachelor,Data Analyst,18.2,Remote,Large,48114.4
+46,Male,Bachelor,Software Engineer,1.8,New York,Enterprise,61613.61
+63,Female,Bachelor,DevOps Engineer,5.6,San Francisco,Startup,46904.42
+46,Female,Master,Senior Software Engineer,18.7,San Francisco,Enterprise,139721.88
+39,Other,High School,Full Stack Developer,10.9,Seattle,Enterprise,49316.64
+61,Female,Master,Data Scientist,17.6,Denver,Small,63247.71
+29,Female,Master,Product Manager,14.2,San Francisco,Medium,86165.49
+60,Female,Bachelor,DevOps Engineer,23.8,Denver,Startup,58825.29
+61,Male,Master,DevOps Engineer,14.9,Boston,Enterprise,97626.82
+35,Female,Bachelor,Machine Learning Engineer,0.4,Atlanta,Enterprise,56364.44
+53,Male,Bachelor,UX Designer,8.8,Remote,Medium,38676.29
+59,Other,Bachelor,Machine Learning Engineer,3.6,New York,Enterprise,84858.82
+54,Male,Bachelor,Senior Software Engineer,23.1,Chicago,Enterprise,113805.51
+44,Female,Bachelor,Software Engineer,2.6,Denver,Enterprise,42196.57
+36,Male,High School,Full Stack Developer,9.7,Seattle,Enterprise,50819.39
+54,Female,Bachelor,Technical Lead,5.7,San Francisco,Small,64121.68
+46,Male,High School,Business Analyst,21.2,Los Angeles,Small,42337.47
+38,Female,Bachelor,Software Engineer,7.7,San Francisco,Large,56447.99
+54,Female,High School,Full Stack Developer,24.8,Austin,Startup,40872.54
+23,Male,Bachelor,Senior Software Engineer,1.0,Remote,Medium,43681.82
+35,Female,Bachelor,Engineering Manager,3.2,Austin,Large,63611.62
+61,Female,PhD,Full Stack Developer,5.6,San Francisco,Small,54963.49
+61,Female,High School,Technical Lead,20.3,Los Angeles,Small,58749.56
+60,Male,Master,DevOps Engineer,22.0,Austin,Small,75789.59
+27,Male,Bachelor,Software Engineer,1.8,New York,Large,52833.59
+27,Male,PhD,Technical Lead,0.8,Austin,Small,57610.85
+24,Male,High School,Data Scientist,18.6,Los Angeles,Large,65880.29
+28,Other,PhD,Machine Learning Engineer,3.3,Austin,Small,55990.97
+29,Male,Master,Full Stack Developer,3.3,Denver,Enterprise,53729.95
+63,Female,High School,Business Analyst,0.6,Boston,Enterprise,34203.01
+36,Male,Master,Product Manager,1.2,Chicago,Startup,43213.61
+50,Female,Bachelor,Full Stack Developer,6.6,San Francisco,Small,41028.29
+54,Female,Bachelor,Data Scientist,1.6,Denver,Startup,30808.92
+51,Female,Master,Software Engineer,9.2,Chicago,Large,58961.84
+60,Male,PhD,Full Stack Developer,20.8,Boston,Startup,75634.14
+48,Male,Bachelor,QA Engineer,8.2,Denver,Small,30971.59
+57,Male,Bachelor,Technical Lead,18.2,Seattle,Large,118465.45
+50,Male,Master,DevOps Engineer,2.3,Denver,Large,57894.69
+59,Male,Master,Cloud Architect,16.5,New York,Enterprise,144547.63
+54,Male,Master,DevOps Engineer,7.9,Los Angeles,Large,78706.34
+58,Male,Master,QA Engineer,18.7,San Francisco,Large,86049.91
+48,Female,Bachelor,Software Engineer,3.4,Remote,Startup,28610.72
+54,Male,PhD,DevOps Engineer,22.4,Chicago,Large,113104.25
+25,Male,Bachelor,Full Stack Developer,6.1,Austin,Medium,45822.51
+43,Male,Bachelor,UX Designer,8.8,San Francisco,Enterprise,68945.4
+23,Female,Bachelor,Frontend Developer,23.8,Remote,Enterprise,64487.71
+31,Female,Master,Engineering Manager,14.5,Boston,Large,112209.17
+26,Female,High School,Cloud Architect,9.1,Denver,Startup,37316.91
+31,Female,Master,Data Analyst,23.7,Remote,Enterprise,69126.83
+54,Male,Bachelor,DevOps Engineer,8.2,Seattle,Enterprise,71149.0
+59,Female,Bachelor,Backend Developer,2.4,San Francisco,Medium,41039.15
+34,Male,Master,Engineering Manager,24.9,San Francisco,Large,182549.65
+52,Male,Bachelor,Business Analyst,6.7,San Francisco,Enterprise,62361.15
+57,Female,High School,UX Designer,21.3,Los Angeles,Enterprise,58467.87
+45,Female,Bachelor,Senior Software Engineer,4.1,Boston,Enterprise,75779.17
+36,Male,PhD,Full Stack Developer,18.3,Los Angeles,Enterprise,102782.87
+50,Female,High School,Full Stack Developer,13.1,San Francisco,Startup,39069.51
+29,Female,Bachelor,Senior Software Engineer,24.5,Seattle,Small,91717.46
+26,Male,Bachelor,Technical Lead,13.8,Austin,Medium,81739.65
+50,Male,Bachelor,Cloud Architect,0.6,Seattle,Startup,46000.99
+25,Male,High School,UX Designer,15.1,Chicago,Medium,36079.2
+33,,,Data Scientist,3.6,Boston,Enterprise,68054.99
+23,Male,Bachelor,Technical Lead,20.0,Denver,Medium,89655.96
+48,Male,PhD,Data Scientist,21.4,San Francisco,Large,142104.5
+52,Male,Bachelor,Business Analyst,12.1,Remote,Large,45801.32
+57,Female,Bachelor,Machine Learning Engineer,19.6,Austin,Small,66629.93
+57,Female,Bachelor,Software Engineer,3.6,Denver,Small,30334.9
+47,Other,Bachelor,Full Stack Developer,12.3,Atlanta,Medium,44953.16
+64,Male,Master,Frontend Developer,9.8,Seattle,Startup,45225.07
+48,Female,Bachelor,Full Stack Developer,15.3,Austin,Startup,44971.25
+26,Female,Bachelor,UX Designer,1.1,Atlanta,Enterprise,37578.49
+41,Female,Master,Cloud Architect,18.8,Los Angeles,Startup,78199.63
+32,Male,Bachelor,QA Engineer,2.0,Atlanta,Small,25730.63
+31,Female,Bachelor,Product Manager,16.4,Denver,Startup,49868.07
+61,Male,Bachelor,Software Engineer,0.5,Boston,Enterprise,53329.4
+59,Male,Bachelor,Business Analyst,20.8,Seattle,Large,69972.41
+27,Female,High School,UX Designer,4.4,Austin,Startup,22388.01
+29,Female,High School,Senior Software Engineer,12.9,Atlanta,Startup,37810.88
+44,Male,Master,Data Analyst,6.5,Seattle,Small,41516.05
+47,Other,Master,Full Stack Developer,18.1,Austin,Medium,66616.33
+64,Female,Bachelor,Software Engineer,8.0,Austin,Large,50990.51
+33,Male,Bachelor,Backend Developer,18.1,Denver,Medium,57085.66
+47,Other,Bachelor,Full Stack Developer,7.1,Seattle,Enterprise,63235.09
+34,Male,Bachelor,Full Stack Developer,18.8,Denver,Enterprise,78967.46
+61,Other,High School,Full Stack Developer,0.8,Atlanta,Medium,23093.91
+39,Female,PhD,Data Scientist,7.1,Chicago,Small,52000.3
+46,Male,Master,QA Engineer,12.5,Boston,Small,52153.49
+54,Female,PhD,Software Engineer,1.1,Chicago,Small,37987.88
+61,Female,Master,Product Manager,4.7,New York,Large,76303.76
+64,Female,Bachelor,Business Analyst,23.4,San Francisco,Enterprise,92299.93
+33,Other,Bachelor,Business Analyst,24.4,Chicago,Enterprise,69043.07
+65,Female,Bachelor,Technical Lead,18.5,Los Angeles,Enterprise,117192.35
+57,Female,Bachelor,Full Stack Developer,6.3,Boston,Large,50881.68
+25,Female,PhD,Engineering Manager,6.5,San Francisco,Enterprise,127880.3
+26,Female,High School,Frontend Developer,16.1,Atlanta,Medium,31296.51
+58,Male,Master,Engineering Manager,2.9,Denver,Startup,57747.13
+29,Female,Bachelor,Business Analyst,23.7,Los Angeles,Large,70806.06
+63,Male,Master,Technical Lead,5.6,San Francisco,Startup,79602.01
+49,Female,PhD,Cloud Architect,25.0,San Francisco,Medium,138448.87
+52,Female,Master,Business Analyst,12.4,Austin,Small,45831.68
+30,Female,Master,Cloud Architect,19.3,New York,Small,102067.02
+50,Female,Bachelor,Product Manager,0.1,Denver,Small,33209.41
+35,Female,Master,Business Analyst,22.2,Atlanta,Large,61301.83
+61,Male,PhD,QA Engineer,6.8,Seattle,Small,49075.89
+62,Female,Master,Machine Learning Engineer,16.7,Chicago,Large,93351.71
+43,Male,Master,Backend Developer,20.2,Boston,Large,83627.13
+32,Male,Master,Full Stack Developer,4.1,New York,Startup,43043.1
+44,Male,Master,Senior Software Engineer,11.1,Austin,Small,73441.18
+22,Female,Bachelor,QA Engineer,12.3,Austin,Enterprise,48209.04
+58,Female,Master,Engineering Manager,7.8,San Francisco,Small,82065.3
+42,Female,Bachelor,Business Analyst,12.0,Remote,Small,33776.19
+47,Male,High School,Frontend Developer,7.9,Chicago,Small,27380.83
+57,Male,Bachelor,UX Designer,9.0,New York,Enterprise,67346.58
+44,Male,Bachelor,Data Analyst,16.7,San Francisco,Enterprise,78400.33
+22,Male,Bachelor,Full Stack Developer,15.8,New York,Large,74601.19
+61,Female,Bachelor,Data Scientist,5.8,Los Angeles,Enterprise,60690.5
+36,Male,Bachelor,Machine Learning Engineer,22.4,Denver,Large,104395.23
+42,Male,High School,Backend Developer,21.6,Boston,Startup,41966.47
+30,Male,Bachelor,Backend Developer,12.7,Chicago,Large,53960.26
+30,Male,Master,Data Analyst,10.8,Austin,Small,40383.15
+31,Male,PhD,Senior Software Engineer,9.4,Remote,Medium,74423.93
+47,Male,Master,Frontend Developer,17.7,Atlanta,Medium,56928.97
+62,Female,PhD,Data Scientist,16.8,Seattle,Small,79656.34
+56,Female,Master,Full Stack Developer,4.9,Denver,Large,51506.34
+46,Female,Bachelor,Cloud Architect,16.8,Chicago,Small,60391.88
+47,Other,Master,QA Engineer,6.3,Los Angeles,Enterprise,52087.21
+32,Male,Master,Product Manager,0.5,Chicago,Large,49151.21
+59,Female,Bachelor,Product Manager,17.5,Atlanta,Small,62274.47
+23,Other,High School,Data Scientist,16.1,Boston,Enterprise,64802.6
+28,Male,Master,UX Designer,10.3,Boston,Enterprise,80440.32
+39,Other,High School,Data Scientist,13.1,New York,Large,54594.39
+48,Male,Master,QA Engineer,23.7,San Francisco,Startup,72764.86
+55,Male,Bachelor,Data Analyst,14.9,Boston,Startup,47739.73
+48,Male,Master,Data Scientist,16.4,Remote,Enterprise,85525.14
+38,Female,Bachelor,Senior Software Engineer,1.6,Seattle,Startup,41336.38
+64,Female,,Full Stack Developer,4.1,Los Angeles,Enterprise,37923.23
+65,Female,Bachelor,UX Designer,7.5,Atlanta,Startup,27034.66
+45,Male,Master,Cloud Architect,13.5,Austin,Enterprise,109784.02
+46,,Master,DevOps Engineer,19.4,,Enterprise,122380.9
+28,Male,Master,Software Engineer,8.0,Austin,Enterprise,72392.79
+27,Male,Bachelor,Backend Developer,8.9,Boston,Enterprise,62950.21
+45,Other,Master,Full Stack Developer,6.4,Remote,Medium,40814.73
+54,Male,Bachelor,Engineering Manager,6.4,Austin,Startup,60628.84
+50,Female,Bachelor,DevOps Engineer,23.7,San Francisco,Enterprise,106929.07
+64,Female,Bachelor,Technical Lead,15.9,Los Angeles,Small,73337.63
+43,Male,Master,Data Scientist,3.9,Seattle,Large,75932.42
+47,Female,Bachelor,Product Manager,18.1,Remote,Small,48258.48
+49,Male,High School,DevOps Engineer,18.1,San Francisco,Small,57994.43
+42,Male,Master,Business Analyst,16.7,Seattle,Medium,71997.91
+28,Male,Master,Data Analyst,3.4,San Francisco,Startup,42651.55
+38,Female,Bachelor,QA Engineer,10.2,San Francisco,Medium,45940.74
+41,Male,High School,DevOps Engineer,2.7,San Francisco,Startup,35717.19
+62,Female,Bachelor,Cloud Architect,20.4,New York,Enterprise,123515.82
+41,Female,Bachelor,Machine Learning Engineer,16.4,Seattle,Medium,79687.84
+43,Male,Master,Data Analyst,12.7,San Francisco,Large,72324.1
+49,Female,Bachelor,Backend Developer,8.6,Denver,Startup,32643.31
+61,Female,Master,UX Designer,4.6,Denver,Medium,39681.62
+28,Male,Master,Backend Developer,2.7,Boston,Large,51095.31
+22,Male,Bachelor,Full Stack Developer,24.2,Los Angeles,Small,60646.57
+53,Female,PhD,Data Analyst,5.0,Austin,Enterprise,52634.74
+34,Male,Bachelor,QA Engineer,1.5,Boston,Enterprise,48176.73
+51,Female,Bachelor,Product Manager,24.0,New York,Small,81986.75
+44,Male,Bachelor,Technical Lead,13.7,Denver,Medium,74594.4
+40,Male,High School,Engineering Manager,19.9,Seattle,Small,75952.29
+53,Male,Bachelor,DevOps Engineer,1.1,Los Angeles,Large,50442.92
+51,Male,Bachelor,UX Designer,14.2,Los Angeles,Startup,50494.95
+50,Female,Master,Software Engineer,10.0,Austin,Medium,54423.45
+50,Male,PhD,UX Designer,19.3,Seattle,Startup,70591.41
+51,Female,Master,Frontend Developer,1.0,Atlanta,Small,26932.02
+37,Female,Bachelor,UX Designer,10.0,Austin,Enterprise,56773.85
+61,Female,Master,Backend Developer,20.0,Los Angeles,Startup,56860.83
+40,Female,Master,QA Engineer,13.1,New York,Startup,47833.14
+39,Male,Master,Software Engineer,13.8,Remote,Enterprise,71253.95
+22,Male,Master,Data Analyst,2.4,Remote,Startup,26136.5
+35,Female,Master,UX Designer,3.3,Denver,Startup,32519.95
+23,Male,Bachelor,Data Analyst,16.9,Los Angeles,Enterprise,69217.35
+49,Female,Master,Machine Learning Engineer,16.9,New York,Enterprise,135283.47
+51,Male,Bachelor,Engineering Manager,24.5,Austin,Small,99643.71
+59,Female,PhD,DevOps Engineer,17.8,New York,Small,85111.99
+25,Female,Bachelor,DevOps Engineer,12.3,Chicago,Startup,45140.93
+22,Female,High School,Full Stack Developer,21.4,Austin,Medium,44262.25
+29,Female,Bachelor,Cloud Architect,2.6,San Francisco,Small,54118.31
+50,Female,Master,Machine Learning Engineer,11.2,Austin,Small,77632.97
+60,Female,Bachelor,DevOps Engineer,7.2,Denver,Medium,46331.81
+24,Female,Bachelor,UX Designer,2.6,Remote,Medium,29723.58
+53,Male,PhD,Cloud Architect,19.1,Austin,Enterprise,139946.34
+31,Male,PhD,Technical Lead,12.8,San Francisco,Small,106929.84
+31,Male,Bachelor,UX Designer,13.9,Chicago,Large,60012.96
+40,Other,Bachelor,QA Engineer,10.3,New York,Large,51525.17
+55,Male,Master,Backend Developer,11.5,Seattle,Startup,54425.75
+54,Female,PhD,Business Analyst,2.9,Remote,Small,30409.93
+44,Female,Bachelor,Backend Developer,16.8,New York,Large,66310.16
+49,Female,Master,Full Stack Developer,10.8,Chicago,Small,46166.37
+53,Female,Bachelor,Data Analyst,20.4,Seattle,Small,45743.2
+28,Male,Master,Technical Lead,4.9,Los Angeles,Large,87537.45
+50,Female,Master,Backend Developer,5.1,Boston,Small,39050.43
+29,Female,Bachelor,Product Manager,16.1,Denver,Medium,59906.3
+22,Male,High School,Product Manager,21.2,New York,Startup,55030.0
+24,Male,PhD,Technical Lead,11.8,Atlanta,Enterprise,127070.81
+45,Female,Master,UX Designer,18.2,Seattle,Large,69863.12
+44,Female,Bachelor,Frontend Developer,25.0,Los Angeles,Enterprise,78316.61
+29,Male,Master,Frontend Developer,24.8,Atlanta,Startup,58178.1
+58,Female,Master,Data Scientist,18.6,Boston,Medium,85927.44
+24,Female,Bachelor,Data Analyst,18.5,Boston,Medium,53739.91
+54,Male,Master,Business Analyst,6.2,Remote,Medium,37817.97
+49,Other,Master,Machine Learning Engineer,20.8,Atlanta,Medium,92880.94
+29,Female,PhD,UX Designer,10.1,Remote,Large,55044.04
+55,Female,High School,Technical Lead,24.0,Remote,Large,69315.02
+56,Female,Bachelor,Data Scientist,2.0,Remote,Small,31358.14
+53,Male,Bachelor,Data Analyst,10.9,Remote,Small,32073.57
+45,Male,Master,UX Designer,13.9,Los Angeles,Startup,50305.27
+35,Male,Master,Data Scientist,10.1,Denver,Small,59406.57
+53,Male,Master,Cloud Architect,5.3,Austin,Startup,60314.06
+64,Male,Master,Technical Lead,14.8,Los Angeles,Startup,80170.23
+37,Female,Bachelor,UX Designer,18.9,Chicago,Startup,42922.94
+25,Female,PhD,Cloud Architect,16.1,Remote,Medium,76864.88
+58,Female,Bachelor,Software Engineer,5.9,Seattle,Enterprise,59402.65
+42,Female,Master,Cloud Architect,18.3,Seattle,Enterprise,125048.95
+35,Female,Bachelor,DevOps Engineer,6.4,Atlanta,Large,50903.61
+52,Male,Master,Technical Lead,4.4,Atlanta,Startup,51511.87
+39,Male,Master,Cloud Architect,17.3,Chicago,Medium,84787.38
+28,Female,Master,Cloud Architect,21.1,Los Angeles,Small,93314.38
+31,Female,Bachelor,Product Manager,12.0,Seattle,Small,55410.43
+28,Male,Bachelor,Product Manager,13.3,San Francisco,Large,86364.46
+54,Female,Master,Cloud Architect,7.6,San Francisco,Large,91569.64
+44,Male,Master,Business Analyst,12.4,Austin,Startup,44926.01
+42,Female,Bachelor,Senior Software Engineer,3.3,San Francisco,Startup,56431.97
+40,Female,PhD,Product Manager,23.9,New York,Small,106565.58
+40,Female,Bachelor,Data Analyst,20.0,Remote,Small,39713.01
+57,Other,Bachelor,Senior Software Engineer,16.7,Chicago,Small,65416.6
+50,Female,Master,Software Engineer,13.5,Atlanta,Small,51064.22
+39,Other,Master,Technical Lead,19.8,New York,Enterprise,145770.13
+23,,,Frontend Developer,12.4,,Startup,43072.61
+22,Female,Master,Frontend Developer,7.5,Remote,Startup,29753.05
+26,Female,Bachelor,Data Scientist,4.0,Seattle,Small,42077.7
+41,Male,High School,Full Stack Developer,16.2,Remote,Medium,38252.46
+32,Male,Bachelor,Business Analyst,23.2,Atlanta,Small,49371.1
+63,Female,Bachelor,DevOps Engineer,3.8,Boston,Large,57501.66
+23,Male,Master,Full Stack Developer,4.5,Boston,Medium,48926.98
+24,Male,Bachelor,Machine Learning Engineer,10.8,New York,Large,99696.89
+44,Other,Bachelor,Senior Software Engineer,20.2,Los Angeles,Medium,78055.03
+33,Female,Bachelor,DevOps Engineer,7.3,Seattle,Large,60806.07
+41,Female,Bachelor,Backend Developer,6.3,Atlanta,Small,32170.26
+26,Male,Bachelor,Business Analyst,15.5,Atlanta,Small,40764.78
+58,Male,Master,Business Analyst,13.4,Atlanta,Medium,51298.57
+59,Male,Master,Product Manager,1.5,San Francisco,Large,69831.9
+51,Male,Master,DevOps Engineer,2.0,Atlanta,Enterprise,54141.62
+30,Male,Master,Backend Developer,16.1,Boston,Medium,70394.45
+55,Male,Bachelor,UX Designer,11.6,Denver,Medium,50137.34
+65,Other,Master,QA Engineer,24.3,Chicago,Startup,47182.78
+56,Female,Bachelor,Business Analyst,17.0,Remote,Medium,43912.37
+43,Male,Bachelor,Senior Software Engineer,0.3,Chicago,Enterprise,59989.77
+65,Male,Master,Full Stack Developer,12.0,Boston,Small,54660.48
+45,Female,Bachelor,Cloud Architect,10.4,Boston,Large,73954.64
+38,Male,Master,Frontend Developer,2.7,Denver,Startup,32246.76
+31,Other,Bachelor,Machine Learning Engineer,23.1,Austin,Large,98948.46
+51,Male,Master,Cloud Architect,20.1,New York,Small,99222.44
+44,Male,Bachelor,Machine Learning Engineer,5.8,San Francisco,Medium,69265.73
+53,Male,Bachelor,Engineering Manager,6.4,Los Angeles,Enterprise,90302.16
+38,Male,Master,Backend Developer,0.8,Atlanta,Startup,30480.27
+38,Female,Bachelor,Backend Developer,7.4,Atlanta,Enterprise,46369.38
+35,Female,Bachelor,Full Stack Developer,14.6,Denver,Enterprise,61412.26
+30,Female,High School,Software Engineer,10.5,Austin,Enterprise,47282.46
+61,Male,Master,Software Engineer,24.2,Atlanta,Enterprise,102913.95
+23,Female,Master,Full Stack Developer,1.4,San Francisco,Small,44320.25
+46,Female,Bachelor,Product Manager,14.8,New York,Enterprise,95215.56
+60,Female,PhD,UX Designer,21.5,San Francisco,Enterprise,119153.63
+30,Male,Master,Data Analyst,12.0,Austin,Small,42873.58
+43,Male,Master,Product Manager,0.1,Boston,Large,60768.9
+64,Female,Master,Machine Learning Engineer,6.1,San Francisco,Small,72028.61
+25,Female,Bachelor,Cloud Architect,8.1,Chicago,Medium,51994.88
+47,Male,Master,Cloud Architect,24.1,San Francisco,Small,117712.36
+50,Male,Bachelor,Data Scientist,22.8,Boston,Large,87251.81
+55,Male,Bachelor,Machine Learning Engineer,23.7,Atlanta,Medium,95800.97
+44,Female,PhD,Frontend Developer,20.6,Remote,Medium,53530.83
+58,Male,Master,Business Analyst,8.8,Remote,Startup,38191.56
+32,Other,Bachelor,DevOps Engineer,22.6,Remote,Enterprise,79054.68
+27,Female,Bachelor,DevOps Engineer,24.5,Atlanta,Medium,68506.72
+39,Other,Master,Cloud Architect,8.8,Denver,Medium,63493.28
+42,Female,High School,Business Analyst,6.5,New York,Large,37566.98
+63,Male,High School,Business Analyst,13.7,New York,Medium,44578.92
+57,Female,High School,Machine Learning Engineer,4.7,Atlanta,Large,43720.47
+62,Male,Bachelor,DevOps Engineer,0.8,San Francisco,Enterprise,69748.27
+59,Other,Master,DevOps Engineer,23.6,Los Angeles,Startup,72674.4
+55,Female,High School,Technical Lead,23.1,New York,Startup,67456.06
+38,Male,Master,Cloud Architect,4.1,Chicago,Enterprise,72866.99
+58,Female,Bachelor,Engineering Manager,10.2,Chicago,Enterprise,90721.17
+46,Other,Master,Cloud Architect,20.8,Seattle,Small,96217.15
+59,Male,PhD,Frontend Developer,16.5,Chicago,Medium,66719.08
+33,Female,Master,Frontend Developer,9.9,New York,Medium,55762.82
+44,Female,Master,DevOps Engineer,18.6,Los Angeles,Medium,75147.47
+63,Female,PhD,Business Analyst,22.4,Boston,Large,78507.08
+43,Male,Bachelor,Software Engineer,23.2,Remote,Small,57505.61
+42,Male,Master,UX Designer,9.5,San Francisco,Medium,59150.86
+48,Male,Master,Cloud Architect,4.3,Boston,Large,79720.99
+52,Female,Bachelor,Data Scientist,22.8,Los Angeles,Large,84708.83
+27,Male,Bachelor,Full Stack Developer,2.3,Denver,Startup,30755.47
+48,Other,PhD,Business Analyst,18.0,Remote,Large,61014.12
+61,Male,Master,Engineering Manager,3.5,Seattle,Enterprise,103607.86
+55,Female,Bachelor,DevOps Engineer,9.7,Denver,Large,49709.49
+33,Male,Bachelor,Backend Developer,10.3,New York,Enterprise,72329.71
+28,Male,Master,Senior Software Engineer,4.0,Los Angeles,Enterprise,77120.72
+31,Male,Bachelor,Data Analyst,23.1,Remote,Startup,42720.89
+38,Male,Master,Frontend Developer,0.1,Seattle,Startup,32644.53
+47,Female,Master,Machine Learning Engineer,22.3,San Francisco,Large,126149.87
+42,Other,Master,Cloud Architect,22.1,San Francisco,Startup,96136.89
+49,Female,Bachelor,Machine Learning Engineer,7.9,Atlanta,Startup,44877.55
+23,Other,Master,Frontend Developer,17.6,New York,Medium,71034.21
+64,Female,Master,UX Designer,6.3,Chicago,Large,48455.99
+22,Female,Master,Business Analyst,19.0,Los Angeles,Large,71283.94
+57,Female,Bachelor,Backend Developer,14.0,Seattle,Large,63319.82
+47,Female,Bachelor,UX Designer,7.5,Seattle,Startup,36649.3
+50,Male,PhD,Software Engineer,10.0,Chicago,Startup,54025.75
+42,Female,Bachelor,QA Engineer,17.2,Chicago,Enterprise,58460.6
+32,Male,Bachelor,Product Manager,22.7,Denver,Small,64671.44
+61,Female,Bachelor,Frontend Developer,3.3,Remote,Small,26944.41
+32,Female,Master,Senior Software Engineer,14.3,Denver,Small,63270.43
+57,Male,Bachelor,Product Manager,6.3,Austin,Medium,55339.67
+60,Male,Bachelor,Backend Developer,20.0,Austin,Startup,46766.19
+61,Other,High School,Frontend Developer,1.8,New York,Enterprise,36833.88
+56,Female,Master,QA Engineer,17.2,Atlanta,Enterprise,67505.83
+55,Male,Bachelor,Senior Software Engineer,4.4,Los Angeles,Small,52408.81
+45,Female,Bachelor,Cloud Architect,14.9,Seattle,Medium,75845.06
+43,Female,Bachelor,Product Manager,20.9,Remote,Medium,63055.96
+26,Female,Master,Senior Software Engineer,18.9,San Francisco,Small,97273.63
+54,Other,Bachelor,UX Designer,18.8,San Francisco,Small,64805.05
+57,Female,Bachelor,Data Scientist,12.9,Boston,Startup,52992.94
+41,Male,Bachelor,Technical Lead,22.3,Chicago,Medium,91223.89
+40,Female,PhD,Senior Software Engineer,14.7,New York,Enterprise,131377.07
+56,Female,Master,Backend Developer,22.9,Boston,Small,63006.54
+64,Male,PhD,QA Engineer,13.7,Boston,Startup,51298.62
+38,Male,Master,Cloud Architect,12.6,Atlanta,Enterprise,95486.44
+64,Male,High School,UX Designer,5.6,Los Angeles,Medium,31033.14
+55,Female,Master,Technical Lead,13.6,Seattle,Small,80119.24
+30,Female,Bachelor,UX Designer,3.5,Remote,Small,29568.4
+47,Female,Master,Software Engineer,21.7,San Francisco,Startup,72498.33
+23,Other,Bachelor,DevOps Engineer,16.9,San Francisco,Startup,66078.07
+30,Female,Bachelor,Frontend Developer,24.8,San Francisco,Medium,72977.17
+30,Male,PhD,Machine Learning Engineer,2.3,Austin,Small,62869.18
+61,Male,Bachelor,Software Engineer,6.0,Los Angeles,Startup,40460.09
+38,Male,Master,QA Engineer,21.9,New York,Small,67140.22
+22,Male,High School,Business Analyst,9.9,San Francisco,Medium,41406.94
+46,Female,High School,Full Stack Developer,11.7,Atlanta,Small,29179.79
+64,Female,Master,Backend Developer,21.5,San Francisco,Enterprise,103403.66
+61,Male,Master,Backend Developer,13.0,New York,Small,57107.24
+63,Female,Master,Business Analyst,4.8,Austin,Large,44244.01
+46,,Bachelor,Machine Learning Engineer,22.3,,Large,84701.88
+60,Male,Bachelor,UX Designer,0.8,Boston,Medium,36137.14
+56,Male,Master,Data Scientist,22.4,New York,Medium,105106.06
+24,Male,Master,Data Analyst,1.3,Boston,Medium,39654.3
+58,Male,Bachelor,Full Stack Developer,16.6,Chicago,Enterprise,78329.48
+65,Other,PhD,Backend Developer,1.8,Denver,Enterprise,49126.66
+65,Male,Master,QA Engineer,17.7,San Francisco,Small,66839.44
+51,Male,PhD,Backend Developer,0.8,New York,Startup,43835.17
+59,Female,Master,Machine Learning Engineer,21.1,Denver,Large,112879.28
+55,Other,Master,Engineering Manager,11.6,Remote,Large,86588.89
+33,Male,High School,Technical Lead,2.3,Atlanta,Large,41632.37
+40,Male,Bachelor,Technical Lead,17.7,Los Angeles,Small,75716.92
+58,Male,Master,Business Analyst,12.2,Chicago,Small,46530.44
+65,Male,Bachelor,Backend Developer,4.8,Remote,Medium,32900.3
+38,Male,Bachelor,DevOps Engineer,0.4,Remote,Startup,28457.01
+31,Female,Bachelor,Full Stack Developer,10.4,Chicago,Medium,40570.16
+33,Male,Bachelor,Backend Developer,2.1,Boston,Small,35625.56
+37,Male,PhD,Engineering Manager,2.4,New York,Enterprise,125689.03
+45,Female,Master,Backend Developer,6.7,Seattle,Medium,47604.41
+40,Male,Bachelor,UX Designer,15.8,San Francisco,Small,61922.52
+29,Male,High School,Data Analyst,13.2,Atlanta,Small,27294.95
+52,Male,Master,Business Analyst,1.7,Austin,Enterprise,46660.23
+42,Other,Master,Data Scientist,24.2,New York,Enterprise,135050.11
+38,Male,PhD,Full Stack Developer,22.2,San Francisco,Enterprise,125355.71
+44,Female,Master,Frontend Developer,6.5,New York,Startup,42183.39
+58,Female,Bachelor,Frontend Developer,3.1,Remote,Small,24493.23
+37,Male,Bachelor,Machine Learning Engineer,23.6,Seattle,Enterprise,143453.68
+27,Other,PhD,Senior Software Engineer,11.5,Austin,Startup,64574.74
+29,Male,Master,Data Scientist,7.8,New York,Large,85134.58
+46,Male,Master,Data Analyst,12.3,San Francisco,Large,68807.53
+39,Female,Bachelor,Frontend Developer,19.3,Austin,Large,57066.71
+46,Female,Master,Full Stack Developer,4.2,Austin,Small,31771.13
+33,Female,Master,Data Analyst,19.2,Los Angeles,Startup,54093.43
+36,Male,Bachelor,Senior Software Engineer,18.7,Atlanta,Startup,65991.65
+47,Male,Bachelor,UX Designer,13.5,Remote,Large,48281.51
+62,Female,Bachelor,Machine Learning Engineer,21.6,Los Angeles,Medium,84118.81
+47,Male,Bachelor,Engineering Manager,3.3,San Francisco,Large,86645.98
+53,Male,High School,Technical Lead,14.9,San Francisco,Small,71083.77
+31,Male,Bachelor,Engineering Manager,11.2,Boston,Large,91025.27
+37,Male,Master,Engineering Manager,10.6,New York,Large,122712.72
+28,Female,High School,Engineering Manager,6.3,New York,Startup,52454.52
+38,Male,Bachelor,Data Analyst,9.3,Boston,Large,47924.64
+44,Other,Master,Technical Lead,2.7,Denver,Enterprise,74973.35
+47,Male,Master,Data Analyst,6.3,Chicago,Enterprise,58182.35
+42,Female,Master,Data Analyst,6.8,New York,Medium,48590.95
+43,Male,Bachelor,Data Analyst,18.0,Chicago,Small,43616.9
+28,Male,Master,Frontend Developer,1.2,New York,Small,41358.34
+35,Male,Bachelor,Backend Developer,16.3,Atlanta,Startup,41178.45
+36,Male,Master,Software Engineer,5.5,Denver,Small,47066.33
+28,Female,Bachelor,Frontend Developer,2.0,Seattle,Medium,33314.81
+30,Other,Master,Technical Lead,7.5,Denver,Enterprise,79030.49
+29,Female,Bachelor,QA Engineer,5.6,San Francisco,Startup,34159.25
+44,Male,Master,Software Engineer,13.8,Boston,Enterprise,88875.51
+50,Male,Bachelor,Software Engineer,8.9,San Francisco,Medium,60830.54
+39,Male,Bachelor,Backend Developer,24.1,Seattle,Startup,59690.62
+52,,Bachelor,Data Analyst,24.1,,Large,67831.43
+51,Female,Master,Cloud Architect,11.1,San Francisco,Small,84157.28
+60,Other,PhD,Full Stack Developer,19.9,San Francisco,Medium,90452.09
+56,Male,Master,Technical Lead,0.3,San Francisco,Startup,63004.67
+39,Female,High School,Business Analyst,13.7,Austin,Enterprise,41078.62
+63,Male,Bachelor,DevOps Engineer,18.6,Chicago,Startup,50848.15
+60,Female,PhD,DevOps Engineer,5.4,Denver,Large,62264.47
+38,Female,Bachelor,Full Stack Developer,1.5,Los Angeles,Medium,37085.1
+35,Female,Master,QA Engineer,3.9,Denver,Startup,28950.87
+52,Female,PhD,Data Analyst,11.0,Atlanta,Medium,42871.59
+45,Male,Master,Product Manager,12.7,Chicago,Medium,71422.7
+56,Female,Bachelor,Business Analyst,9.5,Los Angeles,Enterprise,53786.91
+65,Male,Bachelor,Cloud Architect,11.0,Atlanta,Small,60741.34
+55,Female,Bachelor,Product Manager,11.8,Remote,Large,59893.22
+24,Male,Master,Backend Developer,19.2,Austin,Startup,59903.19
+58,Female,Bachelor,Senior Software Engineer,2.6,San Francisco,Small,56118.25
+64,Other,Bachelor,Engineering Manager,19.2,Austin,Enterprise,109044.04
+61,Female,Bachelor,Data Analyst,17.2,Denver,Small,40431.89
+47,Female,Bachelor,Business Analyst,18.5,Los Angeles,Medium,53371.89
+44,Female,Master,Cloud Architect,18.4,Atlanta,Medium,81798.07
+65,Female,Master,Full Stack Developer,11.8,Seattle,Large,70169.45
+60,Female,Bachelor,Machine Learning Engineer,5.3,,Startup,43506.76
+36,Female,Bachelor,Product Manager,13.4,Austin,Startup,57618.98
+25,Male,PhD,QA Engineer,23.9,San Francisco,Enterprise,115256.68
+50,Other,High School,Data Analyst,14.7,Seattle,Large,42474.08
+43,Other,Master,QA Engineer,0.3,Denver,Startup,24882.46
+46,Female,PhD,Business Analyst,1.5,Seattle,Medium,43353.72
+34,Male,Bachelor,Backend Developer,24.8,Chicago,Large,75549.28
+39,Male,Master,Software Engineer,1.8,Remote,Small,35586.71
+54,Female,PhD,Machine Learning Engineer,1.2,San Francisco,Large,92239.29
+37,Male,Bachelor,UX Designer,8.8,Austin,Large,49151.31
+63,Female,Bachelor,Machine Learning Engineer,24.2,Los Angeles,Startup,78039.68
+65,Male,Bachelor,Full Stack Developer,8.0,Boston,Enterprise,66312.32
+23,Male,Bachelor,QA Engineer,10.2,Seattle,Enterprise,61534.57
+56,Other,Master,Senior Software Engineer,15.9,New York,Startup,84428.33
+63,Female,Master,Frontend Developer,0.6,Boston,Startup,33531.15
+55,Female,Master,Backend Developer,22.4,Denver,Startup,51932.83
+51,Female,Bachelor,Engineering Manager,13.0,New York,Enterprise,112497.39
+34,Male,High School,Product Manager,11.7,New York,Startup,47810.36
+34,Female,Master,Product Manager,21.5,New York,Small,88764.2
+39,Male,High School,Senior Software Engineer,23.8,Atlanta,Small,58499.15
+53,Other,Master,Data Scientist,10.6,Boston,Medium,66612.97
+53,Female,Bachelor,Cloud Architect,4.3,Denver,Small,43403.27
+56,Male,Master,Engineering Manager,20.4,Austin,Large,131895.45
+60,Female,Master,Backend Developer,10.1,Remote,Medium,42172.74
+50,Female,Bachelor,Backend Developer,23.4,Denver,Small,49724.75
+50,Male,,Frontend Developer,23.7,,Large,69267.51
+65,Other,Bachelor,Business Analyst,2.9,Austin,Small,28282.46
+37,Male,Bachelor,Full Stack Developer,23.9,New York,Large,97495.2
+65,Male,Master,QA Engineer,9.2,San Francisco,Startup,49147.0
+31,Female,Master,DevOps Engineer,16.2,Boston,Large,98794.12
+51,Female,Master,Technical Lead,0.9,Austin,Startup,48319.83
+46,,PhD,Senior Software Engineer,22.2,Boston,Large,127050.79
+60,Female,Bachelor,Senior Software Engineer,16.0,Chicago,Large,89490.18
+41,Female,High School,Machine Learning Engineer,16.1,Atlanta,Small,46774.48
+26,Female,Bachelor,Business Analyst,22.6,Remote,Large,56606.61
+22,Male,Master,Business Analyst,12.7,Chicago,Small,47807.87
+51,Male,Bachelor,Backend Developer,10.3,Austin,Large,55380.19
+24,,,DevOps Engineer,21.7,Denver,Enterprise,110397.02
+35,Male,Bachelor,Technical Lead,18.6,Boston,Medium,92859.07
+51,Female,PhD,Cloud Architect,23.7,Chicago,Small,93421.98
+25,Male,PhD,Business Analyst,23.5,Boston,Small,69722.49
+39,Male,High School,Backend Developer,9.6,Atlanta,Startup,26172.64
+58,Male,Bachelor,Data Analyst,11.2,Denver,Enterprise,50794.94
+46,Other,Master,Software Engineer,6.4,Chicago,Startup,40239.83
+22,Other,Bachelor,QA Engineer,16.5,Boston,Enterprise,64996.6
+36,Female,Bachelor,Frontend Developer,9.1,Denver,Enterprise,49700.04
+30,Other,Master,Cloud Architect,19.7,New York,Large,125506.61
+36,Female,Bachelor,Full Stack Developer,3.0,Seattle,Startup,32473.81
+45,Female,Master,Software Engineer,2.9,New York,Medium,50982.72
+25,Male,Master,Frontend Developer,5.1,Remote,Enterprise,50412.36
+33,Female,High School,Data Scientist,2.1,Austin,Enterprise,41405.89
+58,Female,Bachelor,Full Stack Developer,15.5,San Francisco,Small,54655.75
+58,Female,Bachelor,Cloud Architect,3.7,Seattle,Large,58688.35
+64,Female,Master,QA Engineer,4.0,Austin,Medium,34770.65
+27,,Bachelor,Data Analyst,0.4,,Enterprise,35801.91
+60,Female,Master,Engineering Manager,19.6,Remote,Small,85140.36
+45,Other,Bachelor,UX Designer,20.3,Atlanta,Startup,40442.71
+32,Male,Bachelor,QA Engineer,4.1,Remote,Enterprise,38718.57
+34,Female,Bachelor,Cloud Architect,18.5,Boston,Small,82300.17
+55,Male,Bachelor,QA Engineer,10.8,Remote,Startup,31310.39
+46,Female,Bachelor,DevOps Engineer,6.0,Chicago,Large,54098.85
+28,Female,Master,Engineering Manager,15.5,Atlanta,Startup,76289.62
+25,Male,Bachelor,Software Engineer,4.5,Atlanta,Enterprise,48684.24
+29,Female,Bachelor,Technical Lead,18.9,Los Angeles,Medium,86249.38
+41,Male,High School,Machine Learning Engineer,1.2,Remote,Startup,28460.32
+50,Female,Master,Backend Developer,24.0,New York,Medium,82076.28
+31,Male,Master,DevOps Engineer,1.8,Los Angeles,Medium,54601.11
+64,Female,Bachelor,QA Engineer,14.5,Los Angeles,Startup,38832.88
+55,Male,Master,Machine Learning Engineer,22.6,Chicago,Large,101510.31
+47,Female,Bachelor,Backend Developer,0.3,Seattle,Startup,26786.07
+62,Male,Master,Full Stack Developer,12.5,New York,Small,57468.66
+24,Female,Bachelor,Engineering Manager,8.8,Atlanta,Medium,62580.47
+27,Other,High School,Full Stack Developer,14.5,Remote,Enterprise,42921.48
+26,Other,PhD,Frontend Developer,5.6,Los Angeles,Medium,46716.03
+26,Female,Bachelor,Product Manager,1.6,Austin,Enterprise,51202.29
+44,Female,Master,Machine Learning Engineer,15.6,Austin,Small,79305.42
+30,Male,Bachelor,Senior Software Engineer,10.4,,Small,66068.01
+56,,,DevOps Engineer,15.6,Boston,Small,69748.83
+41,Male,Master,Data Analyst,5.3,Remote,Startup,27666.75
+63,Female,High School,DevOps Engineer,8.5,Chicago,Medium,35596.87
+56,Other,Master,Cloud Architect,14.0,Atlanta,Enterprise,101053.5
+39,Male,Master,Senior Software Engineer,14.8,Los Angeles,Small,89477.14
+38,Other,Master,Backend Developer,9.3,New York,Small,52889.31
+45,Female,Bachelor,Product Manager,7.0,Los Angeles,Enterprise,65305.76
+24,Female,Master,Business Analyst,6.8,Denver,Medium,41812.15
+53,Male,High School,Business Analyst,4.4,Atlanta,Medium,24363.63
+56,Male,Bachelor,Frontend Developer,8.1,Seattle,Enterprise,56626.76
+59,Female,Master,Business Analyst,5.0,Atlanta,Large,36840.91
+34,Female,Master,Business Analyst,15.8,New York,Medium,64538.72
+46,Male,High School,Software Engineer,14.2,Denver,Enterprise,51822.85
+30,Female,Bachelor,Senior Software Engineer,9.6,Seattle,Enterprise,87029.29
+25,Female,Bachelor,Full Stack Developer,8.1,San Francisco,Small,41938.45
+35,Female,Bachelor,Data Analyst,5.9,New York,Enterprise,52178.29
+58,Other,Bachelor,Product Manager,13.4,Austin,Startup,44593.05
+55,Male,,Full Stack Developer,23.0,,Small,80118.95
+32,Male,Bachelor,QA Engineer,17.1,Atlanta,Small,41366.96
+62,Female,Master,Data Scientist,18.6,San Francisco,Medium,91063.13
+24,Male,Master,Backend Developer,20.9,Denver,Large,78637.46
+49,Male,Bachelor,DevOps Engineer,8.8,San Francisco,Medium,64358.4
+50,Male,Bachelor,Machine Learning Engineer,1.6,Chicago,Startup,42887.54
+30,Male,Bachelor,Business Analyst,15.6,Remote,Small,40689.49
+24,Male,Bachelor,Frontend Developer,4.7,Atlanta,Small,25543.06
+46,Male,Master,Machine Learning Engineer,14.2,Remote,Enterprise,97456.32
+55,Male,Bachelor,Data Scientist,18.5,Austin,Large,80798.84
+33,Male,Master,DevOps Engineer,19.6,San Francisco,Large,116926.0
+63,Female,Bachelor,UX Designer,7.5,Denver,Enterprise,52544.37
+30,Female,Bachelor,Data Analyst,12.8,Austin,Startup,32808.63
+36,Female,High School,Frontend Developer,15.5,Remote,Large,33349.49
+61,Male,High School,Full Stack Developer,20.5,San Francisco,Small,48015.1
+46,Male,Bachelor,Technical Lead,19.0,Austin,Startup,82781.48
+26,Female,Bachelor,Product Manager,24.7,New York,Medium,90886.37
+32,Female,Master,Software Engineer,0.2,Los Angeles,Medium,40158.84
+55,Female,Master,Cloud Architect,10.9,Boston,Startup,67394.91
+45,Male,Bachelor,Backend Developer,6.4,Seattle,Small,42251.39
+36,Other,,Frontend Developer,3.0,,Medium,38983.51
+59,Male,Bachelor,Machine Learning Engineer,22.8,Austin,Small,96676.11
+29,Male,Bachelor,Business Analyst,24.9,Denver,Enterprise,78947.39
+26,Female,Bachelor,Senior Software Engineer,4.5,,Large,55482.63
+47,Female,Bachelor,Machine Learning Engineer,1.0,Los Angeles,Startup,41083.79
+39,Male,Bachelor,DevOps Engineer,6.9,Seattle,Large,63693.27
+27,Male,Bachelor,UX Designer,20.9,New York,Enterprise,86923.1
+58,Female,High School,Frontend Developer,7.3,Chicago,Medium,26574.39
+34,Male,Bachelor,Product Manager,1.4,Chicago,Small,39752.12
+49,Male,Master,Senior Software Engineer,1.3,Chicago,Small,48021.97
+26,Male,Bachelor,Technical Lead,10.7,Los Angeles,Enterprise,96020.64
+34,Female,Bachelor,DevOps Engineer,23.3,San Francisco,Startup,81348.28
+38,Male,Master,UX Designer,7.1,New York,Large,62093.4
+61,Other,Master,Cloud Architect,10.7,San Francisco,Medium,80125.69
+53,Female,Master,Senior Software Engineer,2.5,Atlanta,Startup,40294.59
+50,Other,Master,Technical Lead,12.3,Los Angeles,Enterprise,102088.81
+24,Other,High School,Machine Learning Engineer,17.4,Chicago,Enterprise,73270.13
+61,Male,Master,DevOps Engineer,6.8,Chicago,Small,49771.89
+55,Male,Master,Full Stack Developer,7.4,Los Angeles,Medium,53912.61
+61,,,Data Analyst,21.0,Atlanta,Startup,33000.48
+48,Male,Bachelor,Data Analyst,0.3,Boston,Small,28313.99
+34,Female,Master,Engineering Manager,15.9,Denver,Medium,94393.3
+54,Male,Bachelor,QA Engineer,9.8,Boston,Large,55440.87
+27,Male,High School,Engineering Manager,7.5,San Francisco,Large,74781.83
+45,,High School,Technical Lead,16.4,Los Angeles,Small,62469.68
+40,Other,Bachelor,UX Designer,20.9,Denver,Startup,44679.36
+37,Male,Bachelor,QA Engineer,14.0,Boston,Medium,52552.96
+61,Male,Master,QA Engineer,0.8,San Francisco,Large,45775.91
+49,Male,Master,Frontend Developer,11.5,Austin,Large,55352.48
+54,Other,Bachelor,Software Engineer,11.6,Remote,Startup,35357.2
+62,Female,Master,UX Designer,13.6,Denver,Small,44252.84
+34,Male,Bachelor,QA Engineer,16.8,Seattle,Enterprise,68181.7
+64,Male,Bachelor,Machine Learning Engineer,0.5,Denver,Medium,47666.0
+46,Male,Master,Cloud Architect,12.6,San Francisco,Large,121887.26
+63,Male,Master,DevOps Engineer,14.7,Chicago,Enterprise,89538.27
+57,Other,Master,DevOps Engineer,8.6,San Francisco,Startup,58001.48
+48,Female,Master,Engineering Manager,16.7,New York,Small,102398.28
+59,Male,Master,Machine Learning Engineer,5.7,Chicago,Medium,64160.33
+28,Female,Master,Software Engineer,7.9,San Francisco,Startup,51333.56
+26,Male,Bachelor,Product Manager,24.1,Boston,Small,75219.11
+64,Female,Master,Frontend Developer,8.7,Remote,Startup,32570.92
+52,Female,PhD,Data Analyst,8.7,San Francisco,Large,63046.17
+44,Male,Master,Software Engineer,14.9,Boston,Large,89060.64
+63,Female,Bachelor,DevOps Engineer,24.3,Seattle,Enterprise,96866.04
+31,Male,Bachelor,Backend Developer,24.6,New York,Startup,64602.23
+53,Male,Master,Frontend Developer,14.5,Austin,Large,71188.95
+64,Male,Bachelor,Product Manager,0.0,New York,Small,43153.92
+51,Male,PhD,Software Engineer,22.5,Chicago,Enterprise,106784.48
+60,Female,Bachelor,QA Engineer,14.3,Remote,Medium,34229.66
+52,Other,Bachelor,Full Stack Developer,9.1,New York,Startup,41343.6
+39,Female,PhD,Product Manager,20.7,Denver,Large,104833.68
+57,Female,Bachelor,Full Stack Developer,10.0,Austin,Small,40816.67
+23,Female,High School,DevOps Engineer,0.9,Chicago,Startup,23549.5
+35,Male,Master,Frontend Developer,20.5,Denver,Small,51286.99
+34,Male,Master,Machine Learning Engineer,13.6,Chicago,Enterprise,111022.56
+50,Male,High School,Business Analyst,8.5,Denver,Large,36373.38
+33,Female,PhD,Full Stack Developer,6.3,Atlanta,Large,55307.61
+60,Other,Bachelor,Frontend Developer,14.8,Remote,Enterprise,52684.05
+23,Male,Master,Engineering Manager,5.2,Boston,Small,71222.66
+53,Female,Bachelor,QA Engineer,8.1,New York,Startup,36805.23
+34,Female,Master,QA Engineer,15.9,Seattle,Small,51835.48
+48,Female,Bachelor,Business Analyst,22.0,Denver,Startup,39813.06
+62,Male,Bachelor,Cloud Architect,13.3,Atlanta,Enterprise,81260.54
+38,Male,Bachelor,Technical Lead,19.0,Remote,Medium,81062.76
+61,Male,Master,Engineering Manager,19.1,Seattle,Startup,108665.26
+52,Male,High School,Data Analyst,16.6,New York,Large,46342.58
+55,Male,Master,Cloud Architect,6.1,Atlanta,Large,73940.17
+45,Female,Master,Full Stack Developer,21.7,Seattle,Large,87320.14
+56,Male,Bachelor,Full Stack Developer,10.9,Austin,Small,46882.91
+27,Female,High School,Data Analyst,1.1,Los Angeles,Small,20000.0
+40,Female,Bachelor,Backend Developer,6.1,Chicago,Small,33492.69
+51,Female,Master,Data Scientist,19.1,Chicago,Large,86117.28
+28,Male,Bachelor,Full Stack Developer,1.7,San Francisco,Startup,38550.34
+31,Female,Bachelor,Cloud Architect,3.7,Austin,Large,58078.26
+62,Other,Master,Senior Software Engineer,17.4,Los Angeles,Startup,73861.59
+53,Male,Master,UX Designer,22.3,San Francisco,Small,86811.28
+55,Male,Bachelor,Software Engineer,15.8,Seattle,Medium,65292.98
+49,Female,Bachelor,Data Scientist,5.6,San Francisco,Small,48385.82
+36,Male,Master,Software Engineer,1.3,Denver,Enterprise,53075.74
+51,Male,PhD,Frontend Developer,15.4,Austin,Startup,53974.75
+58,Male,Master,Data Scientist,1.2,Atlanta,Medium,45740.54
+50,Male,Master,Cloud Architect,15.3,Atlanta,Small,67300.63
+43,Female,Bachelor,Frontend Developer,5.6,Los Angeles,Medium,40255.37
+25,Male,Bachelor,Product Manager,22.6,New York,Large,111864.5
+41,Female,Bachelor,Machine Learning Engineer,11.9,Atlanta,Startup,53018.96
+53,Female,Bachelor,Full Stack Developer,5.6,Austin,Enterprise,50860.19
+57,Female,Master,Cloud Architect,21.3,Remote,Large,92362.65
+25,Female,Bachelor,Data Analyst,6.4,Chicago,Medium,32114.68
+48,Female,Bachelor,Full Stack Developer,7.7,Remote,Small,34058.81
+38,Male,PhD,UX Designer,20.9,San Francisco,Startup,79851.54
+33,Female,Bachelor,UX Designer,7.7,Boston,Enterprise,58842.64
+43,Female,Bachelor,Frontend Developer,10.3,Denver,Small,34027.3
+38,Female,High School,Software Engineer,8.7,Boston,Enterprise,49144.61
+31,Female,Master,Business Analyst,2.9,Austin,Startup,30090.38
+22,Male,Master,Frontend Developer,1.0,Boston,Medium,43407.05
+43,Male,Bachelor,Product Manager,18.1,Remote,Enterprise,77802.98
+47,Female,Bachelor,Technical Lead,16.1,New York,Startup,77463.99
+39,Male,Master,Cloud Architect,7.1,Austin,Enterprise,90263.72
+35,Female,Master,UX Designer,7.4,Chicago,Small,38184.66
+50,Male,PhD,Senior Software Engineer,23.6,Los Angeles,Enterprise,163819.57
+33,Male,Master,Data Analyst,24.7,Austin,Small,59535.08
+57,Male,Master,Full Stack Developer,11.8,Seattle,Small,62315.79
+56,Male,Bachelor,Frontend Developer,20.1,Chicago,Startup,43751.76
+33,Female,High School,Software Engineer,18.4,Austin,Large,51052.44
+28,Male,High School,QA Engineer,7.4,Seattle,Enterprise,39109.66
+50,Other,Master,Data Analyst,1.5,Chicago,Medium,32062.4
+32,Female,Master,Senior Software Engineer,3.6,San Francisco,Small,64381.7
+54,Male,Bachelor,DevOps Engineer,21.0,Atlanta,Large,76792.67
+27,Female,High School,Software Engineer,18.3,Denver,Small,39882.03
+36,Female,Bachelor,Cloud Architect,16.6,Atlanta,Large,73608.42
+53,Female,PhD,Software Engineer,3.3,Remote,Large,48540.64
+32,Male,Master,QA Engineer,16.0,Los Angeles,Medium,55855.4
+44,Female,Master,Product Manager,19.3,Atlanta,Large,82904.25
+47,Female,Master,QA Engineer,21.5,Austin,Medium,54397.13
+55,Male,PhD,Engineering Manager,0.3,San Francisco,Startup,70954.84
+55,Male,Master,UX Designer,17.1,Boston,Small,62878.68
+50,Female,Master,Machine Learning Engineer,0.5,Remote,Medium,50055.11
+25,Male,Bachelor,Software Engineer,17.7,Atlanta,Small,51369.51
+38,Female,High School,DevOps Engineer,15.9,New York,Enterprise,76465.94
+56,Male,Bachelor,Business Analyst,3.7,Los Angeles,Startup,32284.83
+34,Other,Bachelor,Backend Developer,19.2,Boston,Enterprise,75116.27
+62,Female,PhD,Software Engineer,1.7,Denver,Enterprise,60184.3
+60,Male,Bachelor,QA Engineer,20.7,Austin,Large,63155.17
+36,Male,Master,Data Scientist,6.5,San Francisco,Large,80720.64
+50,Female,Bachelor,Software Engineer,17.2,Chicago,Enterprise,72322.2
+50,Female,Bachelor,Software Engineer,23.1,Atlanta,Large,66693.24
+32,Female,PhD,Frontend Developer,8.5,New York,Small,46446.09
+53,Male,Bachelor,Backend Developer,12.6,Los Angeles,Large,62735.31
+23,Male,Bachelor,Engineering Manager,11.6,Denver,Enterprise,105388.18
+35,Male,Bachelor,DevOps Engineer,3.9,Atlanta,Large,53091.1
+41,Female,Master,Engineering Manager,14.8,Denver,Large,103838.21
+43,Male,Bachelor,DevOps Engineer,18.6,Boston,Medium,76255.33
+32,Male,Master,Software Engineer,22.9,Boston,Medium,92389.48
+48,Female,Master,Backend Developer,21.3,Remote,Enterprise,75282.73
+24,Other,Master,Backend Developer,12.8,Atlanta,Small,46612.98
+38,Male,Master,Data Scientist,18.0,San Francisco,Startup,83961.3
+65,Male,Bachelor,Machine Learning Engineer,20.0,Los Angeles,Startup,78863.39
+49,Female,Bachelor,Technical Lead,12.3,Chicago,Enterprise,84308.91
+50,Female,Master,Data Scientist,2.9,Chicago,Small,42011.66
+42,Male,Bachelor,Data Scientist,10.9,Austin,Small,48200.8
+37,Other,Bachelor,Data Scientist,21.1,Austin,Small,64117.27
+58,Female,Bachelor,Full Stack Developer,14.9,Los Angeles,Medium,55282.25
+41,Male,Master,Machine Learning Engineer,18.1,Atlanta,Enterprise,119076.55
+27,Male,Bachelor,Product Manager,4.6,Atlanta,Startup,38748.18
+40,Female,Bachelor,Product Manager,24.1,Boston,Small,81041.91
+26,Female,Master,Data Scientist,10.1,New York,Enterprise,96984.16
+24,Male,Master,Technical Lead,16.3,Austin,Startup,80561.11
+22,Female,Bachelor,Engineering Manager,0.5,New York,Medium,59768.34
+59,Female,Bachelor,QA Engineer,3.2,Atlanta,Large,30348.81
+36,Male,Master,Senior Software Engineer,19.6,Austin,Startup,85609.36
+55,Female,PhD,Product Manager,24.2,Chicago,Startup,73557.71
+56,Other,Master,Business Analyst,8.0,Denver,Startup,37228.54
+46,Male,Bachelor,DevOps Engineer,0.9,Austin,Large,51348.22
+45,Male,Bachelor,Backend Developer,9.0,Atlanta,Small,35018.36
+33,Male,Master,Machine Learning Engineer,0.4,Atlanta,Large,59753.98
+39,Female,Master,Cloud Architect,4.8,Denver,Startup,48814.97
+36,Other,Bachelor,Frontend Developer,18.8,New York,Medium,62589.61
+65,Male,Bachelor,Machine Learning Engineer,23.4,Los Angeles,Startup,92412.42
+37,Female,Master,Senior Software Engineer,2.2,Denver,Medium,47961.33
+48,Female,Bachelor,Product Manager,13.9,Chicago,Enterprise,73712.63
+29,Female,Bachelor,Technical Lead,6.3,Atlanta,Medium,52904.99
+46,Male,Bachelor,Technical Lead,3.5,San Francisco,Startup,57402.46
+38,,,DevOps Engineer,5.5,,Large,52705.33
+50,Male,Bachelor,Data Scientist,14.4,New York,Startup,65847.13
+29,Female,Master,QA Engineer,1.6,Denver,Startup,26418.63
+36,Male,Bachelor,Frontend Developer,10.9,Atlanta,Enterprise,48685.69
+48,Other,Bachelor,Product Manager,3.4,Atlanta,Small,41135.03
+28,Male,Bachelor,Technical Lead,6.8,Denver,Startup,53683.89
+24,Male,Bachelor,Frontend Developer,4.8,Los Angeles,Enterprise,50993.86
+50,Female,Bachelor,Senior Software Engineer,22.1,Denver,Large,85715.12
+65,Female,Bachelor,Cloud Architect,17.7,Austin,Enterprise,98865.4
+45,Male,Master,DevOps Engineer,21.7,Seattle,Enterprise,122629.81
+24,Male,High School,Software Engineer,9.6,Los Angeles,Medium,36189.45
+41,Other,High School,DevOps Engineer,7.8,Seattle,Small,34142.77
+36,Male,High School,Frontend Developer,9.5,New York,Small,36016.97
+46,Male,Bachelor,Full Stack Developer,0.5,Boston,Large,49212.3
+51,Female,Master,Technical Lead,18.1,Chicago,Enterprise,118321.31
+35,Male,High School,Software Engineer,8.7,Remote,Large,38643.41
+28,Male,PhD,Cloud Architect,7.8,Denver,Large,85144.71
+38,Male,Bachelor,Backend Developer,15.0,Chicago,Small,45163.71
+65,Male,Master,Business Analyst,10.9,Remote,Small,41965.37
+41,Male,Bachelor,UX Designer,24.5,New York,Small,75999.79
+57,Male,Master,DevOps Engineer,8.9,New York,Startup,67939.0
+30,Male,Bachelor,Senior Software Engineer,15.3,Boston,Enterprise,103805.81
+59,Male,Bachelor,Senior Software Engineer,7.8,Los Angeles,Large,75262.62
+43,Female,Master,Cloud Architect,24.8,Chicago,Enterprise,126390.58
+23,Male,Master,Full Stack Developer,11.1,Chicago,Large,62672.75
+45,Male,Bachelor,QA Engineer,15.9,Denver,Large,53700.8
+29,Female,Bachelor,Data Scientist,3.2,New York,Large,59789.96
+32,Female,Bachelor,DevOps Engineer,18.3,Remote,Large,66678.25
+34,Male,Master,Technical Lead,6.7,San Francisco,Medium,100717.14
+38,Other,Bachelor,UX Designer,11.2,Boston,Medium,47462.6
+29,Male,Bachelor,Backend Developer,22.1,Los Angeles,Startup,51704.1
+42,Male,Master,Full Stack Developer,24.3,Atlanta,Small,65625.5
+39,Female,Master,Product Manager,10.6,San Francisco,Large,99196.35
+51,Female,Master,Technical Lead,20.9,Austin,Enterprise,126824.8
+39,Male,Master,Senior Software Engineer,1.3,Seattle,Medium,65476.75
+52,Male,Master,Business Analyst,21.2,Boston,Small,67713.96
+59,Female,Bachelor,Technical Lead,15.7,Remote,Startup,56680.95
+53,Male,Bachelor,Cloud Architect,12.2,San Francisco,Small,79241.11
+32,,Master,Machine Learning Engineer,22.2,Remote,Large,93175.16
+46,Male,Bachelor,Engineering Manager,21.1,Denver,Small,77189.05
+54,,,Senior Software Engineer,7.4,,Large,84697.25
+59,Female,High School,DevOps Engineer,19.8,New York,Medium,58344.34
+62,Female,High School,Backend Developer,2.5,Los Angeles,Medium,27742.43
+29,Female,PhD,Business Analyst,20.6,Remote,Large,64254.69
+32,Female,Master,Machine Learning Engineer,16.9,Chicago,Enterprise,106092.71
+43,Male,Bachelor,Data Analyst,2.2,San Francisco,Medium,37838.91
+45,Male,Master,Software Engineer,17.1,Chicago,Enterprise,91009.03
+62,Male,Master,UX Designer,14.5,Remote,Large,63262.11
+38,Female,Bachelor,Senior Software Engineer,14.9,San Francisco,Large,105189.53
+33,Female,High School,Cloud Architect,7.3,New York,Medium,52239.6
+53,,,DevOps Engineer,6.7,Seattle,Enterprise,77737.91
+36,Male,Master,Machine Learning Engineer,19.1,Seattle,Large,124534.44
+37,Male,Bachelor,Backend Developer,6.4,Denver,Medium,43416.16
+43,Female,Master,Backend Developer,11.2,Austin,Large,61539.78
+49,Male,Master,Machine Learning Engineer,17.4,Seattle,Small,88049.38
+41,Female,Bachelor,Data Scientist,2.0,Austin,Small,36049.17
+54,Other,Master,Machine Learning Engineer,14.9,San Francisco,Medium,105603.32
+31,Male,Bachelor,Data Analyst,14.7,Seattle,Large,56562.76
+61,Male,Bachelor,UX Designer,17.1,Remote,Medium,42229.17
+53,Male,Master,Business Analyst,9.2,New York,Startup,49973.58
+54,Male,Master,Cloud Architect,11.2,Remote,Medium,65504.08
+23,Male,Master,Data Analyst,8.2,Remote,Medium,36977.12
+54,Male,Bachelor,Full Stack Developer,20.2,Austin,Small,55802.16
+54,Female,Bachelor,Cloud Architect,3.3,Atlanta,Small,40243.83
+62,Male,High School,Cloud Architect,24.1,Atlanta,Large,73187.74
+34,Male,Bachelor,Business Analyst,15.9,Los Angeles,Medium,51171.74
+51,Other,High School,Machine Learning Engineer,22.2,Seattle,Medium,70007.15
+54,Female,Master,DevOps Engineer,10.7,New York,Large,76267.35
+34,Male,Bachelor,Senior Software Engineer,8.3,New York,Enterprise,100016.38
+47,Female,Master,DevOps Engineer,22.5,Chicago,Large,76290.95
+43,Male,Bachelor,Frontend Developer,2.5,Remote,Small,26123.57
+60,Female,Master,Full Stack Developer,2.9,New York,Small,46196.47
+23,Female,Bachelor,Data Analyst,7.5,San Francisco,Medium,41228.51
+59,Female,High School,Engineering Manager,24.0,Boston,Small,76118.42
+60,Male,High School,QA Engineer,15.8,Remote,Large,37521.3
+47,Female,Bachelor,Data Analyst,13.9,Austin,Medium,35125.76
+36,Male,Master,Senior Software Engineer,17.6,Remote,Large,91584.06
+55,Male,Bachelor,Software Engineer,10.4,New York,Large,60998.64
+63,Male,Master,Engineering Manager,19.0,Denver,Medium,105631.96
+65,Male,PhD,Frontend Developer,9.8,San Francisco,Enterprise,87451.48
+61,Male,Master,UX Designer,20.7,San Francisco,Small,67859.63
+32,Female,Bachelor,Engineering Manager,6.7,Seattle,Startup,65628.06
+24,Other,PhD,DevOps Engineer,6.9,Atlanta,Startup,46272.03
+27,Male,High School,Data Scientist,13.1,Austin,Startup,37607.64
+30,Male,Bachelor,Cloud Architect,10.8,Seattle,Small,72377.46
+27,Male,Master,Business Analyst,16.2,Los Angeles,Enterprise,73387.84
+30,Male,Master,Machine Learning Engineer,9.1,Boston,Large,91994.77
+60,Male,Bachelor,Senior Software Engineer,5.8,Chicago,Medium,49611.09
+52,Other,Bachelor,Cloud Architect,11.7,San Francisco,Enterprise,113203.36
+53,Male,Bachelor,Full Stack Developer,14.0,Austin,Startup,47063.26
+62,Male,Bachelor,Machine Learning Engineer,3.6,Atlanta,Small,47739.92
+33,Male,Bachelor,Data Analyst,13.9,Austin,Small,41791.4
+29,Female,PhD,Data Analyst,8.0,Chicago,Medium,43723.37
+29,Female,PhD,Software Engineer,9.8,Chicago,Large,64683.74
+49,Other,Master,QA Engineer,7.0,Seattle,Enterprise,57456.39
+41,Female,Bachelor,Frontend Developer,23.3,Remote,Enterprise,62201.1
+28,,Master,Machine Learning Engineer,17.1,Los Angeles,Enterprise,126869.47
+32,Male,PhD,DevOps Engineer,6.6,Los Angeles,Large,76770.56
+41,Female,Master,Cloud Architect,16.1,New York,Large,115320.76
+37,Male,Bachelor,Frontend Developer,21.2,Los Angeles,Large,69931.59
+25,Female,Bachelor,Senior Software Engineer,10.0,Austin,Medium,56987.52
+27,Male,High School,Data Scientist,20.7,Los Angeles,Small,48741.51
+43,Male,Master,Software Engineer,3.9,Atlanta,Startup,39606.4
+47,Female,Master,Data Analyst,20.6,Los Angeles,Large,67304.03
+24,Female,Master,Technical Lead,13.5,San Francisco,Small,96139.84
+62,Female,Bachelor,Frontend Developer,5.6,New York,Large,45527.83
+63,Male,Bachelor,UX Designer,10.2,Austin,Startup,36668.5
+35,Female,Bachelor,QA Engineer,24.7,Chicago,Large,56408.44
+32,Male,Bachelor,Frontend Developer,19.6,Seattle,Small,54320.3
+39,Male,Bachelor,DevOps Engineer,14.4,Boston,Medium,67456.81
+33,Male,Master,UX Designer,2.9,Seattle,Startup,42074.14
+44,Male,Bachelor,Full Stack Developer,10.4,Remote,Small,38478.74
+33,Male,Master,Cloud Architect,6.6,Boston,Enterprise,108018.43
+34,Male,Bachelor,Data Scientist,1.8,Atlanta,Enterprise,52001.57
+46,Male,Bachelor,UX Designer,13.6,Denver,Enterprise,55599.91
+40,Male,Bachelor,Business Analyst,22.2,New York,Medium,73917.23
+57,Male,Master,Cloud Architect,16.9,Chicago,Large,93239.2
+29,Male,High School,Full Stack Developer,6.2,Seattle,Large,41633.27
+50,Male,Master,Senior Software Engineer,14.3,,Large,100022.06
+53,Female,Bachelor,UX Designer,23.6,New York,Medium,77966.04
+65,Male,Master,DevOps Engineer,18.1,Los Angeles,Enterprise,117008.8
+39,Male,Master,Technical Lead,17.2,New York,Large,131661.7
+27,Male,Bachelor,Business Analyst,24.2,New York,Medium,72718.97
+39,Female,Master,Business Analyst,20.0,Remote,Medium,51613.92
+40,Female,Bachelor,Data Analyst,3.4,San Francisco,Small,35716.22
+43,Female,Master,UX Designer,8.7,Atlanta,Large,49151.88
+58,Female,Bachelor,QA Engineer,24.1,Los Angeles,Enterprise,68640.05
+53,Male,Bachelor,Product Manager,12.2,Los Angeles,Startup,53989.89
+62,Female,Master,Full Stack Developer,2.8,Los Angeles,Medium,43020.7
+24,Female,Master,QA Engineer,11.5,Remote,Small,37195.7
+49,Male,Bachelor,Engineering Manager,17.4,Seattle,Startup,88898.48
+31,Male,Master,Cloud Architect,24.9,Austin,Medium,105422.0
+56,Male,Bachelor,Machine Learning Engineer,8.1,Los Angeles,Small,63941.21
+50,Other,Bachelor,DevOps Engineer,12.9,Seattle,Large,69639.85
+36,Female,Master,Product Manager,22.0,San Francisco,Small,97839.04
+54,Female,Bachelor,Senior Software Engineer,8.9,Los Angeles,Medium,70327.5
+28,Male,Bachelor,Business Analyst,2.7,Atlanta,Large,35365.97
+33,Male,Master,DevOps Engineer,23.7,Chicago,Enterprise,116615.89
+51,Male,Bachelor,Full Stack Developer,12.2,Denver,Small,42868.84
+42,Male,Master,Data Analyst,12.6,Los Angeles,Startup,45026.76
+52,Female,Bachelor,Data Scientist,15.5,Austin,Large,69389.25
+45,Female,High School,Machine Learning Engineer,0.1,Chicago,Large,37278.31
+41,Male,Bachelor,Technical Lead,23.3,Atlanta,Enterprise,131313.14
+58,Female,Master,Machine Learning Engineer,9.0,Remote,Small,54225.34
+25,Male,Master,DevOps Engineer,9.9,Denver,Startup,54078.28
+49,Other,High School,Cloud Architect,4.4,Remote,Enterprise,39028.31
+65,Male,High School,Senior Software Engineer,9.5,Austin,Small,45463.66
+41,Male,PhD,Business Analyst,20.1,Denver,Startup,60279.5
+45,Male,High School,Software Engineer,20.0,Austin,Startup,41058.17
+53,Male,Master,Frontend Developer,23.4,Remote,Medium,52129.91
+62,Male,Bachelor,Software Engineer,10.1,Atlanta,Startup,39603.86
+57,Female,Master,DevOps Engineer,17.7,Denver,Small,62668.57
+55,Female,Bachelor,UX Designer,12.7,Boston,Enterprise,67699.6
+57,Female,Master,QA Engineer,20.1,Seattle,Enterprise,87928.42
+23,Male,Master,Frontend Developer,17.8,Atlanta,Medium,54585.84
+36,Female,Bachelor,Full Stack Developer,9.2,Denver,Small,36049.91
+55,Male,High School,Machine Learning Engineer,8.4,Austin,Startup,39789.56
+57,Male,Master,Senior Software Engineer,6.3,Austin,Medium,69467.7
+27,Female,Master,Frontend Developer,14.4,San Francisco,Large,75937.5
+60,Female,High School,Full Stack Developer,24.1,Atlanta,Small,37474.42
+63,Male,High School,Machine Learning Engineer,5.0,Austin,Medium,46389.71
+33,Male,Master,Data Analyst,2.4,New York,Enterprise,58682.65
+24,Other,Bachelor,Data Scientist,3.0,Seattle,Medium,45719.57
+39,Male,Master,Cloud Architect,19.6,Remote,Large,92255.63
+61,Male,Bachelor,Software Engineer,8.8,Chicago,Small,41561.92
+42,Female,Master,Engineering Manager,5.6,San Francisco,Medium,77645.73
+36,Male,PhD,Cloud Architect,8.8,Austin,Startup,69437.88
+54,Male,PhD,Business Analyst,16.1,New York,Small,68868.87
+56,Male,Bachelor,Backend Developer,13.7,San Francisco,Medium,63987.99
+47,Female,Master,Full Stack Developer,18.6,New York,Medium,78622.92
+29,Female,Bachelor,Data Scientist,8.5,San Francisco,Small,56602.74
+57,Female,Master,Engineering Manager,11.3,Austin,Enterprise,109481.48
+51,Other,Bachelor,Business Analyst,2.5,New York,Startup,32066.53
+44,Female,,Machine Learning Engineer,1.8,,Small,29246.26
+63,Male,PhD,Full Stack Developer,11.6,Atlanta,Startup,47700.32
+65,Male,High School,Data Analyst,7.5,Chicago,Startup,23263.56
+35,Female,Master,Senior Software Engineer,15.3,Remote,Small,60543.41
+35,Female,Master,Frontend Developer,1.1,Chicago,Medium,34273.67
+23,Female,Master,Backend Developer,3.0,Remote,Enterprise,42233.52
+58,,,Backend Developer,21.6,,Startup,53374.38
+26,Male,Bachelor,Software Engineer,14.2,Seattle,Startup,53957.86
+59,Male,Master,Machine Learning Engineer,17.8,Boston,Medium,110971.5
+62,Male,Bachelor,Frontend Developer,21.0,Los Angeles,Small,56633.41
+35,Male,Bachelor,Cloud Architect,11.6,Austin,Enterprise,94080.64
+60,Male,Bachelor,Software Engineer,19.0,Denver,Startup,46846.48
+46,Female,Bachelor,DevOps Engineer,13.1,Atlanta,Startup,46191.5
+41,Female,Master,Frontend Developer,5.6,Denver,Small,37321.26
+23,Male,Bachelor,Engineering Manager,8.4,Chicago,Medium,68449.19
+60,Male,Master,Technical Lead,12.3,Remote,Large,88046.41
+27,Male,Bachelor,Cloud Architect,7.9,Boston,Medium,65792.58
+38,Male,Bachelor,Engineering Manager,8.4,Denver,Startup,53810.98
+46,Female,High School,Technical Lead,8.4,Boston,Startup,42522.98
+49,Female,Bachelor,Business Analyst,3.1,Seattle,Enterprise,44749.9
+23,Female,Bachelor,Machine Learning Engineer,2.1,Seattle,Medium,53228.24
+56,Female,Master,Product Manager,1.2,Remote,Large,43975.92
+58,Female,Bachelor,Software Engineer,2.8,Los Angeles,Enterprise,49325.47
+26,Male,Bachelor,Software Engineer,8.6,Denver,Large,54066.23
+22,Male,Bachelor,Product Manager,14.8,Atlanta,Enterprise,76088.68
+61,Male,Bachelor,UX Designer,4.7,Boston,Medium,44204.84
+33,,,Full Stack Developer,22.2,Boston,Startup,72973.24
+57,Male,Bachelor,Machine Learning Engineer,20.2,Seattle,Large,126425.17
+44,Male,High School,Backend Developer,13.0,Austin,Medium,39827.72
+52,Female,High School,Product Manager,18.1,Remote,Large,50157.94
+32,Other,PhD,Technical Lead,9.2,Boston,Medium,85900.5
+31,Female,Bachelor,Backend Developer,0.9,Seattle,Enterprise,45544.04
+24,Male,Master,Full Stack Developer,22.6,Seattle,Medium,85092.04
+35,Male,High School,Software Engineer,3.2,New York,Enterprise,46881.31
+37,Male,PhD,Engineering Manager,23.7,Boston,Startup,129857.96
+31,Male,Master,Technical Lead,14.3,New York,Enterprise,133883.54
+50,Male,Master,Machine Learning Engineer,7.6,Atlanta,Small,59841.65
+31,Male,High School,Senior Software Engineer,12.4,Atlanta,Startup,42369.41
+33,Other,Bachelor,Cloud Architect,12.5,Seattle,Medium,71170.2
+51,Male,Bachelor,Frontend Developer,0.6,Austin,Medium,31656.53
+62,Female,Bachelor,Engineering Manager,8.9,Austin,Small,61466.19
+22,Female,Bachelor,Senior Software Engineer,18.5,New York,Medium,87241.61
+26,Male,High School,Business Analyst,12.8,Seattle,Startup,34913.04
+41,Female,Master,Full Stack Developer,6.1,New York,Startup,44130.39
+29,Male,Bachelor,Technical Lead,8.4,Remote,Enterprise,77811.32
+64,Male,Bachelor,Technical Lead,21.6,New York,Large,134011.01
+33,Female,High School,Technical Lead,13.1,Los Angeles,Medium,53990.73
+22,Male,PhD,UX Designer,13.2,Boston,Small,62498.39
+41,Other,Bachelor,Technical Lead,24.0,Atlanta,Startup,68103.09
+49,Male,Master,Senior Software Engineer,8.0,San Francisco,Startup,81629.55
+64,Female,Bachelor,UX Designer,12.0,Seattle,Startup,39538.17
+58,Male,High School,Business Analyst,20.3,Austin,Large,47223.38
+58,Male,Bachelor,DevOps Engineer,19.0,Denver,Large,73154.17
+33,Male,Bachelor,Data Scientist,6.6,Boston,Medium,52164.51
+58,Female,Master,Business Analyst,3.8,San Francisco,Small,45799.22
+65,Female,Master,Data Analyst,17.5,Los Angeles,Large,65435.32
+49,Female,Bachelor,Backend Developer,6.4,Denver,Enterprise,47650.47
+36,Male,PhD,QA Engineer,23.1,Austin,Large,78643.64
+27,Female,Bachelor,UX Designer,3.2,Los Angeles,Startup,31951.67
+65,Female,PhD,Frontend Developer,8.0,Austin,Small,40917.92
+41,Female,PhD,Senior Software Engineer,1.4,Austin,Medium,60320.23
+35,Male,Bachelor,Senior Software Engineer,17.6,Seattle,Large,98062.88
+23,Female,Bachelor,Machine Learning Engineer,22.3,Denver,Startup,67655.63
+30,Female,,Software Engineer,15.9,,Enterprise,63971.49
+58,Male,Master,Technical Lead,23.4,New York,Enterprise,184933.94
+41,Female,Bachelor,Full Stack Developer,3.2,New York,Medium,44420.41
+47,Female,PhD,Senior Software Engineer,2.2,Boston,Medium,62032.98
+50,Male,Master,Technical Lead,21.0,Austin,Large,122401.95
+22,Male,Bachelor,Product Manager,21.4,Boston,Medium,86583.56
+56,Male,Bachelor,Software Engineer,20.8,Denver,Startup,52187.62
+27,Female,Master,Product Manager,20.0,Austin,Startup,73101.51
+58,Female,Bachelor,Frontend Developer,9.1,Austin,Startup,29317.84
+26,Male,Master,Full Stack Developer,5.4,San Francisco,Large,66806.1
+54,Female,Bachelor,Engineering Manager,23.2,Atlanta,Large,99144.15
+35,Female,Bachelor,Frontend Developer,7.7,New York,Medium,38386.63
+33,Male,High School,Technical Lead,10.0,Denver,Large,55036.93
+63,Female,Master,Data Analyst,17.5,Los Angeles,Startup,48559.51
+41,Other,Bachelor,UX Designer,7.3,Los Angeles,Small,37123.87
+45,Female,Master,QA Engineer,20.5,Remote,Startup,44489.73
+64,Female,Bachelor,Software Engineer,1.8,Chicago,Small,33466.8
+55,Other,Master,Full Stack Developer,19.8,Denver,Medium,64404.83
+46,Female,Master,UX Designer,15.0,Chicago,Enterprise,70405.85
+50,Male,High School,Senior Software Engineer,14.3,San Francisco,Large,80462.91
+60,Female,Master,QA Engineer,11.5,Los Angeles,Large,47449.25
+52,Female,High School,DevOps Engineer,6.9,Denver,Startup,26803.37
+64,Female,Bachelor,Senior Software Engineer,11.6,Austin,Startup,54970.44
+44,Male,Bachelor,Backend Developer,11.3,Atlanta,Small,40310.5
+65,Female,Master,Data Scientist,14.6,Seattle,Large,86564.98
+59,Male,PhD,Backend Developer,7.0,Atlanta,Medium,45743.44
+41,Other,Master,Business Analyst,1.9,Remote,Startup,27123.09
+44,Male,Bachelor,Software Engineer,3.6,Los Angeles,Large,54404.93
+37,Male,Master,Full Stack Developer,17.5,Boston,Enterprise,101738.33
+63,Male,High School,Data Scientist,0.6,Boston,Small,32117.11
+29,Male,PhD,Frontend Developer,21.4,Seattle,Startup,65580.58
+42,Female,Bachelor,Technical Lead,17.4,Los Angeles,Startup,75331.78
+22,Other,PhD,Software Engineer,19.2,Denver,Medium,71680.62
+29,Female,Master,Engineering Manager,20.9,Austin,Startup,93345.73
+50,Male,Master,Engineering Manager,3.1,Remote,Large,71519.99
+53,Male,Master,Business Analyst,20.6,Boston,Large,82027.45
+59,Female,Bachelor,Software Engineer,12.6,Seattle,Large,61293.06
+26,Other,Master,Frontend Developer,22.1,Atlanta,Enterprise,72934.54
+43,Male,High School,UX Designer,22.2,Austin,Enterprise,63888.38
+55,Male,Master,Product Manager,0.6,Boston,Startup,45309.21
+22,Male,Master,Machine Learning Engineer,9.6,Atlanta,Enterprise,97024.35
+47,Female,Master,Backend Developer,13.2,Denver,Enterprise,68640.48
+64,Female,Bachelor,UX Designer,17.0,Atlanta,Medium,45560.76
+31,Male,High School,Business Analyst,7.2,Austin,Enterprise,41952.05
+51,Male,Bachelor,Full Stack Developer,6.3,Atlanta,Small,34960.05
+39,Female,Master,Backend Developer,9.5,Denver,Small,44516.3
+38,Male,Bachelor,Engineering Manager,12.5,Remote,Small,65172.09
+47,Male,Bachelor,Software Engineer,23.8,Austin,Startup,60927.23
+29,Female,Master,UX Designer,19.1,Remote,Large,58145.46
+61,Male,Master,Product Manager,10.7,Seattle,Medium,75677.88
+33,Male,Bachelor,Data Scientist,1.4,Los Angeles,Startup,37626.08
+48,Female,Bachelor,UX Designer,4.2,Atlanta,Large,34653.07
+29,Female,Master,Technical Lead,11.4,San Francisco,Medium,97058.85
+46,Female,Bachelor,Data Analyst,20.3,Remote,Medium,40321.04
+25,Female,Master,Data Scientist,9.5,Denver,Medium,57858.51
+54,Female,High School,Cloud Architect,13.5,Boston,Small,53308.84
+22,Female,Master,Business Analyst,22.3,Remote,Small,45277.71
+40,Male,Bachelor,Frontend Developer,22.8,Boston,Small,63913.29
+52,Female,Bachelor,Cloud Architect,5.4,Atlanta,Medium,48045.86
+37,Other,Master,Data Scientist,1.1,Seattle,Medium,46519.92
+35,Male,Master,Software Engineer,7.6,New York,Small,61283.9
+26,Male,Bachelor,QA Engineer,17.4,Austin,Medium,48749.34
+62,Male,Master,Data Analyst,23.8,Boston,Small,64788.44
+47,Male,Bachelor,QA Engineer,1.9,Boston,Small,30552.16
+49,Male,PhD,DevOps Engineer,0.7,Austin,Small,44842.33
+23,Female,Master,Technical Lead,22.1,New York,Large,145483.6
+27,Other,Bachelor,Software Engineer,18.7,Atlanta,Medium,52705.87
+30,Male,Master,Business Analyst,24.8,Denver,Startup,53767.44
+54,Male,Bachelor,Senior Software Engineer,9.9,Los Angeles,Small,64615.43
+62,Male,Bachelor,QA Engineer,10.4,Boston,Startup,36419.75
+46,Female,PhD,Backend Developer,4.3,New York,Large,57510.89
+34,Male,Master,Business Analyst,2.9,New York,Medium,50572.38
+30,Male,Bachelor,Data Scientist,14.5,Seattle,Small,59193.03
+34,Male,Bachelor,Frontend Developer,9.1,Boston,Small,37134.82
+52,Male,Bachelor,UX Designer,2.0,Remote,Small,28414.38
+62,Male,PhD,QA Engineer,22.2,Atlanta,Startup,52548.9
+32,Female,Bachelor,Frontend Developer,5.0,Denver,Large,37359.55
+25,Female,Bachelor,Software Engineer,18.7,New York,Medium,69250.63
+55,Female,Bachelor,QA Engineer,7.1,Seattle,Large,44249.49
+59,Male,Bachelor,Cloud Architect,20.3,Seattle,Small,82120.07
+25,Female,Bachelor,Data Analyst,3.0,Austin,Large,37409.06
+59,Female,Bachelor,Product Manager,18.9,Boston,Startup,58870.04
+40,Male,Bachelor,Product Manager,2.5,New York,Enterprise,73547.24
+27,Female,Bachelor,Data Analyst,11.2,Denver,Enterprise,50047.47
+55,Male,PhD,Product Manager,18.4,Remote,Medium,75622.51
+39,Female,Bachelor,Technical Lead,4.3,San Francisco,Medium,65168.18
+34,Male,Master,Full Stack Developer,7.1,San Francisco,Large,77132.97
+62,Other,Master,QA Engineer,21.6,Remote,Medium,47235.07
+44,Male,Master,Backend Developer,22.1,New York,Startup,70313.83
+40,Female,Master,DevOps Engineer,1.1,Boston,Small,45966.32
+32,Female,Bachelor,Engineering Manager,4.2,Denver,Small,50861.16
+22,Female,Bachelor,Business Analyst,2.9,Austin,Large,33568.79
+45,Male,Bachelor,Full Stack Developer,4.5,Boston,Small,44155.47
+28,Male,Bachelor,Backend Developer,24.3,Los Angeles,Large,76496.88
+46,Female,Master,Product Manager,13.8,Boston,Medium,74474.24
+42,Male,Master,Cloud Architect,11.7,Boston,Medium,89464.8
+36,Male,Master,Data Scientist,24.6,Atlanta,Startup,73148.99
+22,Female,High School,Backend Developer,13.9,New York,Small,41777.84
+33,Female,PhD,Software Engineer,16.5,Austin,Startup,54682.7
+28,Male,Bachelor,Technical Lead,8.3,Atlanta,Enterprise,83934.81
+36,Male,Bachelor,Data Analyst,9.6,New York,Startup,42703.63
+42,Male,Bachelor,Data Analyst,14.9,Chicago,Large,51038.75
+40,Female,Master,Machine Learning Engineer,1.7,Austin,Large,67005.96
+50,Female,Bachelor,Product Manager,6.4,New York,Startup,51724.96
+46,Female,PhD,Backend Developer,4.9,San Francisco,Medium,52430.84
+54,Other,PhD,Business Analyst,0.4,Atlanta,Enterprise,46684.22
+53,Male,Master,Cloud Architect,13.4,Chicago,Startup,62991.14
+56,,,Backend Developer,14.0,,Medium,36501.04
+65,Male,Master,Data Scientist,9.6,Los Angeles,Startup,56543.68
+59,Male,Master,Software Engineer,6.7,Denver,Small,50354.24
+47,Other,Bachelor,UX Designer,16.3,Los Angeles,Large,59628.4
+32,Female,Bachelor,Backend Developer,3.4,San Francisco,Small,38456.4
+56,Male,Bachelor,Senior Software Engineer,13.0,San Francisco,Small,86711.19
+29,Male,High School,Data Scientist,19.2,Remote,Enterprise,58832.77
+35,Female,Bachelor,Backend Developer,4.1,Remote,Medium,28570.61
+31,Female,PhD,DevOps Engineer,18.8,Los Angeles,Large,96078.72
+23,Male,Bachelor,Data Scientist,19.0,Atlanta,Small,61905.63
+30,Other,Bachelor,Data Scientist,1.5,Boston,Large,49829.46
+24,Female,PhD,Full Stack Developer,0.5,New York,Medium,53459.06
+42,Male,Bachelor,DevOps Engineer,24.3,Denver,Startup,66914.78
+47,Female,Master,UX Designer,4.8,Chicago,Small,34600.51
+29,Male,Bachelor,Technical Lead,20.6,Denver,Medium,89604.25
+23,Other,Master,QA Engineer,14.0,San Francisco,Large,66141.69
+27,Other,Bachelor,Software Engineer,6.6,Remote,Medium,35406.46
+49,Female,Master,Frontend Developer,3.2,Boston,Startup,42477.96
+50,Female,High School,Cloud Architect,12.4,Seattle,Medium,56762.85
+47,Male,Master,Data Scientist,10.2,Austin,Large,78515.52
+46,Other,Bachelor,Data Scientist,17.5,Seattle,Small,60379.61
+33,Female,Master,Cloud Architect,22.6,Seattle,Small,102309.54
+26,Female,Bachelor,Engineering Manager,20.1,Atlanta,Enterprise,113524.88
+55,Other,Bachelor,Cloud Architect,6.9,Atlanta,Large,63844.11
+58,Other,Master,DevOps Engineer,22.0,Remote,Enterprise,97808.32
+36,Female,Bachelor,Business Analyst,20.8,Seattle,Enterprise,69418.27
+65,Male,Master,Data Scientist,23.2,Chicago,Startup,68531.49
+57,Other,PhD,Data Scientist,11.5,San Francisco,Large,91788.79
+36,Female,Master,DevOps Engineer,19.2,Seattle,Small,71018.6
+64,Other,High School,Business Analyst,14.8,Boston,Large,43917.97
+44,Female,Master,DevOps Engineer,7.8,Austin,Startup,46344.98
+27,Male,Master,Frontend Developer,24.9,New York,Large,108336.97
+65,Male,Master,Full Stack Developer,1.0,Remote,Large,45078.57
+64,Female,High School,Backend Developer,4.1,Remote,Enterprise,29590.9
+42,Female,Bachelor,Technical Lead,22.3,Los Angeles,Large,118441.93
+44,Male,Bachelor,Data Scientist,1.5,Boston,Enterprise,65550.58
+64,Female,Bachelor,Product Manager,22.2,Atlanta,Enterprise,84396.36
+37,Male,Bachelor,Software Engineer,17.9,San Francisco,Medium,70234.22
+36,Female,Bachelor,Frontend Developer,0.9,Chicago,Startup,23839.35
+46,Male,Master,Business Analyst,10.7,Boston,Enterprise,70684.77
+57,Male,PhD,Product Manager,18.9,Denver,Large,102650.12
+32,Male,Master,DevOps Engineer,14.6,New York,Enterprise,114472.29
+36,Male,Bachelor,Engineering Manager,23.4,Austin,Enterprise,139175.75
+25,Male,Bachelor,Data Scientist,21.7,Los Angeles,Enterprise,105535.6
+42,Male,PhD,Engineering Manager,8.3,Boston,Small,84986.98
+34,Male,PhD,Full Stack Developer,2.1,Los Angeles,Small,45520.61
+43,Other,PhD,Engineering Manager,23.6,New York,Small,129137.78
+40,Female,Master,DevOps Engineer,12.9,Seattle,Small,64551.59
+55,Male,Bachelor,Cloud Architect,1.9,Los Angeles,Medium,56431.81
+35,Other,Master,Full Stack Developer,20.4,Remote,Enterprise,70168.61
+25,Male,Bachelor,Engineering Manager,21.7,Atlanta,Medium,91856.14
+48,Female,Bachelor,QA Engineer,16.0,Seattle,Large,55539.73
+50,Female,,QA Engineer,11.2,,Startup,40852.23
+49,Male,High School,Technical Lead,16.6,Austin,Medium,67098.48
+56,Male,High School,Data Scientist,17.7,Remote,Small,38509.08
+29,Male,Bachelor,Data Scientist,22.3,New York,Small,79671.57
+37,Male,Bachelor,Product Manager,23.9,Seattle,Large,100423.3
+63,Female,Master,Full Stack Developer,12.9,Remote,Enterprise,65803.85
+57,Male,Bachelor,Machine Learning Engineer,20.0,Atlanta,Startup,66986.87
+51,Male,Bachelor,Cloud Architect,24.1,Seattle,Medium,105130.16
+39,Male,Bachelor,Data Scientist,3.8,San Francisco,Enterprise,82359.32
+23,Male,High School,Technical Lead,0.5,San Francisco,Enterprise,63112.66
+34,Female,High School,Business Analyst,21.7,Seattle,Medium,46549.11
+25,Male,Master,Engineering Manager,4.9,Seattle,Medium,89979.22
+47,Female,Bachelor,Business Analyst,1.1,San Francisco,Medium,39054.4
+46,Male,Master,DevOps Engineer,4.0,Boston,Medium,59013.23
+51,Male,PhD,Product Manager,9.6,Los Angeles,Small,71149.4
+32,Female,Master,Engineering Manager,5.5,Austin,Enterprise,86545.02
+28,Male,High School,Cloud Architect,7.6,Remote,Enterprise,50033.23
+52,Female,Bachelor,Full Stack Developer,24.4,Remote,Small,47480.85
+65,Female,Master,Engineering Manager,17.6,New York,Enterprise,171034.87
+31,Male,Bachelor,UX Designer,17.8,Austin,Medium,54323.79
+60,Male,Master,Full Stack Developer,2.4,Chicago,Startup,34148.23
+34,Male,Master,Cloud Architect,18.3,San Francisco,Enterprise,145165.14
+52,Male,PhD,Senior Software Engineer,18.5,Chicago,Startup,86472.64
+28,Male,PhD,Frontend Developer,16.5,Atlanta,Startup,50203.45
+63,Male,Master,DevOps Engineer,5.7,Austin,Small,54171.22
+63,Male,Bachelor,Data Scientist,10.6,Denver,Large,65163.67
+57,Female,PhD,Data Analyst,21.2,New York,Enterprise,90022.65
+41,Female,Bachelor,DevOps Engineer,16.8,Seattle,Small,58820.91
+25,Female,High School,Full Stack Developer,18.3,Atlanta,Small,36293.96
+28,Male,,UX Designer,14.7,Los Angeles,Startup,53239.42
+22,Male,Master,Backend Developer,11.2,Denver,Enterprise,72239.03
+65,Female,Master,Senior Software Engineer,19.0,Austin,Small,79465.58
+63,Female,Master,Data Analyst,1.7,Austin,Medium,31613.06
+34,Female,Bachelor,Full Stack Developer,16.8,Chicago,Small,45333.85
+43,Male,PhD,Frontend Developer,24.9,Boston,Medium,81228.54
+42,Female,Master,Backend Developer,19.5,Chicago,Large,66291.26
+43,Female,Master,UX Designer,7.3,Remote,Medium,39141.96
+49,Male,Bachelor,UX Designer,6.9,Chicago,Medium,41222.17
+30,Male,Bachelor,Backend Developer,16.7,Boston,Startup,47276.21
+47,Female,Master,QA Engineer,22.4,Los Angeles,Small,55557.15
+30,Male,High School,Engineering Manager,14.4,Atlanta,Large,65806.6
+36,Male,Bachelor,Business Analyst,13.2,San Francisco,Small,51461.54
+31,Female,Master,Full Stack Developer,4.0,Austin,Medium,43131.67
+45,Other,Bachelor,Full Stack Developer,17.9,Seattle,Medium,58704.87
+63,Male,Bachelor,Machine Learning Engineer,17.6,Chicago,Small,77470.27
+29,Male,Bachelor,Data Analyst,24.2,Denver,Large,67133.95
+45,Male,Bachelor,Data Analyst,7.5,Los Angeles,Large,48766.92
+37,Female,Master,Full Stack Developer,18.9,New York,Startup,64010.13
+47,Male,Bachelor,Frontend Developer,10.9,Austin,Medium,42698.31
+48,Other,High School,Data Analyst,14.0,Boston,Medium,34802.24
+58,Male,Master,Backend Developer,20.4,Remote,Startup,49946.9
+25,,,Data Scientist,5.5,Boston,Small,58917.61
+45,Female,Master,Technical Lead,8.6,Chicago,Medium,65579.65
+40,Female,Bachelor,Product Manager,19.3,Atlanta,Small,55986.21
+57,Male,Bachelor,DevOps Engineer,14.3,Remote,Large,61374.72
+60,Male,Master,Data Scientist,2.3,Denver,Enterprise,65016.02
+31,Other,Bachelor,Engineering Manager,10.8,Boston,Startup,69857.74
+46,Male,Master,QA Engineer,14.7,Denver,Medium,53947.99
+39,Female,Bachelor,Business Analyst,22.7,New York,Startup,51992.18
+40,Male,Bachelor,DevOps Engineer,4.7,Denver,Large,53653.46
+57,Female,Master,Product Manager,20.1,Austin,Large,89389.0
+31,Female,Master,Machine Learning Engineer,3.3,Los Angeles,Large,67217.2
+54,Male,Master,Frontend Developer,6.1,Remote,Large,43105.97
+26,Female,Bachelor,Data Analyst,6.1,Austin,Enterprise,46079.39
+56,Male,High School,Engineering Manager,21.9,Seattle,Small,75029.62
+65,Male,Master,Data Scientist,5.0,Boston,Small,59293.73
+55,Female,Master,Technical Lead,19.7,Boston,Enterprise,142379.87
+54,Male,Bachelor,Data Analyst,11.5,Seattle,Small,41477.09
+42,Female,High School,Business Analyst,25.0,Denver,Large,49951.73
+38,Male,High School,Cloud Architect,21.0,Austin,Small,60657.97
+43,Male,PhD,Software Engineer,18.5,Remote,Startup,55520.22
+58,Male,Master,Cloud Architect,21.8,Remote,Small,86715.45
+36,Male,PhD,Data Scientist,15.9,Seattle,Startup,77959.51
+56,Male,Bachelor,Engineering Manager,21.1,Boston,Medium,111436.13
+49,Female,PhD,Cloud Architect,6.5,Seattle,Startup,61689.3
+28,,,UX Designer,2.4,,Startup,35737.52
+53,Female,Bachelor,UX Designer,15.4,New York,Large,69061.7
+32,Male,Master,Cloud Architect,10.9,New York,Large,111410.14
+31,Male,Bachelor,Technical Lead,10.7,San Francisco,Large,101953.54
+30,Male,Bachelor,Backend Developer,13.2,Los Angeles,Startup,46880.29
+35,Male,Bachelor,Senior Software Engineer,9.0,Atlanta,Enterprise,79905.92
+34,Female,Bachelor,Technical Lead,15.7,Chicago,Large,81576.57
+46,Male,Master,Business Analyst,0.8,San Francisco,Large,49044.66
+23,Male,Master,UX Designer,24.2,Remote,Startup,56122.79
+56,Other,Master,Machine Learning Engineer,23.1,Denver,Medium,88615.36
+28,Male,Master,Data Analyst,23.4,Boston,Medium,72234.98
+42,Male,Master,Cloud Architect,9.1,Denver,Small,62797.75
+39,Male,High School,Machine Learning Engineer,13.3,Seattle,Medium,66238.08
+24,Male,Bachelor,Backend Developer,23.9,Boston,Large,79883.98
+63,Female,PhD,UX Designer,22.6,Chicago,Enterprise,94628.25
+60,Male,High School,Business Analyst,19.8,Chicago,Small,35060.39
+62,Male,Master,QA Engineer,10.2,Austin,Enterprise,64980.09
+32,Male,Bachelor,Product Manager,14.1,Denver,Enterprise,90266.84
+60,Male,Master,Product Manager,19.8,Atlanta,Large,85780.5
+45,Male,Master,Cloud Architect,6.8,Chicago,Startup,57399.87
+40,Female,Bachelor,Business Analyst,15.7,Los Angeles,Startup,47388.06
+25,Female,Bachelor,Software Engineer,20.7,Austin,Startup,52708.89
+47,Female,Master,Data Analyst,17.7,Atlanta,Medium,48216.4
+59,Male,Bachelor,Product Manager,12.0,Boston,Startup,60525.38
+63,Female,Bachelor,DevOps Engineer,14.6,Denver,Large,64653.6
+53,Female,Master,Cloud Architect,24.7,Denver,Medium,87531.23
+60,Male,Bachelor,Frontend Developer,15.0,Atlanta,Startup,40613.09
+57,Female,Master,Product Manager,19.6,Atlanta,Enterprise,84427.65
+61,Male,Bachelor,DevOps Engineer,18.2,Chicago,Large,74912.82
+58,Male,Bachelor,UX Designer,17.5,Boston,Large,75095.36
+54,Female,Master,Cloud Architect,17.9,Austin,Small,76671.52
+57,Male,Bachelor,Backend Developer,11.4,Los Angeles,Large,56005.62
+24,Female,Bachelor,QA Engineer,11.9,Remote,Enterprise,46441.18
+30,Male,Bachelor,Cloud Architect,11.7,Remote,Large,66189.84
+29,Female,Bachelor,Technical Lead,0.8,San Francisco,Small,51105.02
+54,Other,Bachelor,QA Engineer,6.0,Los Angeles,Large,40961.75
+27,Female,Bachelor,Product Manager,3.9,Boston,Large,56094.05
+62,Male,Bachelor,Frontend Developer,22.2,Boston,Small,54518.9
+60,Male,,Backend Developer,6.9,,Large,50079.96
+25,Male,Master,Product Manager,3.5,Denver,Medium,53993.25
+34,Male,Master,Full Stack Developer,3.0,San Francisco,Large,62873.21
+23,Male,Bachelor,Business Analyst,17.5,Austin,Startup,44480.68
+26,Female,Master,Technical Lead,0.2,San Francisco,Startup,59101.8
+65,Female,Master,Data Analyst,11.8,Denver,Medium,46201.9
+48,Other,Master,Product Manager,3.0,Seattle,Large,62184.29
+53,Male,Master,Senior Software Engineer,21.2,San Francisco,Enterprise,168766.62
+42,Male,Bachelor,Frontend Developer,24.0,Austin,Large,72399.09
+29,Male,Master,Frontend Developer,24.0,Seattle,Startup,68429.56
+59,Other,High School,Backend Developer,11.0,Atlanta,Small,26812.73
+29,Female,Bachelor,Data Analyst,16.1,Los Angeles,Medium,44459.38
+24,Female,Master,Senior Software Engineer,15.0,Chicago,Small,67717.13
+65,Other,High School,Software Engineer,8.8,Austin,Enterprise,45332.36
+24,Female,Bachelor,UX Designer,11.1,Atlanta,Large,49874.8
+43,Male,Master,Cloud Architect,1.6,Remote,Enterprise,63561.93
+27,Male,Master,Data Analyst,19.9,Remote,Small,48728.22
+23,Female,Master,DevOps Engineer,6.0,Boston,Large,65702.37
+44,Male,Master,QA Engineer,11.5,Austin,Enterprise,64525.83
+65,Male,Bachelor,UX Designer,12.0,New York,Startup,53286.91
+23,Other,High School,Frontend Developer,14.0,Chicago,Startup,28259.65
+59,Other,Master,DevOps Engineer,20.4,New York,Medium,86725.14
+38,Female,Bachelor,DevOps Engineer,17.3,Los Angeles,Startup,54431.21
+56,Female,Master,Data Scientist,16.6,Boston,Startup,70416.19
+55,Female,Bachelor,Cloud Architect,13.2,Chicago,Small,57974.24
+44,Male,Bachelor,Full Stack Developer,2.4,Seattle,Startup,33575.85
+51,Male,Bachelor,Product Manager,10.1,San Francisco,Startup,59887.69
+29,Female,Master,Software Engineer,23.9,Chicago,Small,67480.57
+43,Female,Bachelor,Product Manager,24.9,Denver,Startup,65948.79
+65,Male,Bachelor,Software Engineer,18.3,Seattle,Startup,59308.95
+57,Other,Bachelor,Data Analyst,5.7,San Francisco,Medium,46212.91
+26,Male,High School,UX Designer,2.5,Los Angeles,Startup,25299.59
+34,Male,High School,Engineering Manager,10.4,Remote,Startup,42133.32
+50,Female,Bachelor,Engineering Manager,21.4,San Francisco,Medium,111785.19
+52,Male,Bachelor,Business Analyst,18.0,Denver,Small,43808.18
+37,Male,Bachelor,Business Analyst,22.1,Boston,Startup,55706.75
+63,Male,Bachelor,UX Designer,15.4,San Francisco,Enterprise,83925.34
+51,Female,Master,Backend Developer,3.3,Chicago,Small,36795.02
+37,Male,Master,Cloud Architect,2.9,Chicago,Small,56408.35
+33,Female,Bachelor,Cloud Architect,1.2,Boston,Startup,44239.59
+38,Female,Bachelor,Technical Lead,14.2,Chicago,Medium,66518.55
+37,Male,Bachelor,Senior Software Engineer,6.1,Los Angeles,Small,54152.56
+33,Other,Master,Full Stack Developer,18.4,Denver,Medium,64904.08
+29,Male,Bachelor,DevOps Engineer,17.2,Austin,Enterprise,86211.18
+41,Other,Bachelor,Software Engineer,8.0,Austin,Medium,47133.21
+24,Female,Master,Machine Learning Engineer,4.4,Remote,Large,62290.33
+37,Other,Bachelor,Engineering Manager,2.6,Atlanta,Medium,50788.03
+51,Male,Master,Product Manager,18.4,Los Angeles,Small,76755.98
+44,Male,Bachelor,Cloud Architect,11.3,Atlanta,Medium,62466.95
+49,Male,Master,UX Designer,8.1,Austin,Medium,50837.53
+61,Male,High School,DevOps Engineer,21.4,San Francisco,Large,84256.39
+26,Female,Master,Cloud Architect,14.8,San Francisco,Large,109498.69
+41,Male,Master,Engineering Manager,13.0,San Francisco,Startup,100073.29
+61,Female,Bachelor,Software Engineer,18.6,Chicago,Small,50654.39
+65,Male,Bachelor,QA Engineer,20.4,Chicago,Startup,44652.87
+22,Male,,Technical Lead,17.2,New York,Large,113497.75
+51,Female,Master,Product Manager,11.0,San Francisco,Medium,74470.46
+42,Male,Master,Business Analyst,9.5,San Francisco,Large,72962.36
+41,Female,Bachelor,UX Designer,19.3,Seattle,Enterprise,70945.27
+27,Female,Master,Engineering Manager,12.9,Boston,Medium,103058.84
+43,Female,High School,Business Analyst,17.6,Austin,Startup,30975.24
+39,Male,High School,Data Analyst,22.3,Chicago,Medium,36657.67
+29,Female,PhD,Software Engineer,22.9,Denver,Enterprise,97846.48
+60,Other,Master,Business Analyst,6.9,Chicago,Large,47062.68
+53,Female,Bachelor,Engineering Manager,4.7,Denver,Small,50266.86
+54,Male,Master,Frontend Developer,6.5,New York,Small,48544.79
+37,Female,PhD,Engineering Manager,18.8,Denver,Small,98722.05
+33,Female,Master,Product Manager,9.3,Chicago,Large,66510.57
+59,Female,Master,Senior Software Engineer,4.3,Remote,Small,43558.17
+55,Male,Master,Engineering Manager,2.5,Chicago,Enterprise,85045.59
+35,,Bachelor,DevOps Engineer,8.2,Los Angeles,Large,69252.3
+57,Female,Master,Cloud Architect,3.4,Remote,Small,48027.63
+54,Male,Bachelor,Senior Software Engineer,3.9,San Francisco,Startup,52250.8
+44,Female,Master,UX Designer,17.1,Austin,Large,71464.97
+23,Male,Bachelor,Senior Software Engineer,0.5,Denver,Large,54039.04
+62,Female,Master,Data Scientist,2.9,Chicago,Medium,47558.15
+42,Male,Bachelor,Engineering Manager,21.1,Chicago,Small,84730.83
+23,Male,High School,DevOps Engineer,21.1,Denver,Startup,41257.21
+48,Other,Bachelor,Software Engineer,8.2,Atlanta,Enterprise,54353.94
+30,Female,PhD,Cloud Architect,2.2,Austin,Large,65508.24
+22,Female,PhD,DevOps Engineer,17.6,Seattle,Enterprise,104960.42
+32,Male,Bachelor,Data Scientist,9.0,Boston,Enterprise,73118.1
+24,Female,PhD,Machine Learning Engineer,1.1,San Francisco,Enterprise,98751.42
+44,Female,Master,Senior Software Engineer,3.9,Remote,Medium,50433.03
+47,Female,Master,Backend Developer,3.4,Chicago,Enterprise,51142.86
+25,Male,High School,DevOps Engineer,14.7,New York,Small,53310.91
+39,Female,PhD,Business Analyst,22.5,Austin,Small,60135.68
+27,Female,Master,Data Analyst,19.8,Denver,Startup,44964.28
+56,Other,Master,Data Analyst,13.7,Chicago,Startup,37982.49
+43,Male,Master,Data Analyst,10.6,Remote,Enterprise,53083.6
+64,Female,Master,Cloud Architect,15.5,New York,Enterprise,120597.11
+36,Female,Master,Software Engineer,11.1,Boston,Medium,62692.6
+43,Male,Bachelor,Engineering Manager,6.2,Boston,Enterprise,103217.93
+58,Male,Bachelor,Engineering Manager,17.0,Remote,Enterprise,98980.52
+63,Male,Bachelor,Frontend Developer,21.8,Austin,Enterprise,80889.66
+33,Male,High School,Cloud Architect,9.3,New York,Large,67685.05
+63,Male,Master,QA Engineer,21.0,Denver,Large,68956.5
+59,Female,Master,UX Designer,10.8,New York,Medium,54586.33
+39,Female,Master,UX Designer,10.0,Los Angeles,Medium,46685.82
+56,Female,Bachelor,Frontend Developer,0.7,Denver,Small,25505.19
+51,Other,Bachelor,Cloud Architect,17.4,San Francisco,Medium,95937.26
+45,Male,High School,Full Stack Developer,20.2,Seattle,Small,45098.55
+63,Male,High School,UX Designer,16.6,San Francisco,Enterprise,71985.1
+51,Female,High School,DevOps Engineer,3.8,Seattle,Medium,36486.55
+35,Male,Master,Senior Software Engineer,2.6,San Francisco,Medium,71686.16
+27,Male,High School,DevOps Engineer,14.3,New York,Medium,56826.89
+24,Male,Master,Backend Developer,10.0,Austin,Small,53861.1
+37,Male,Bachelor,Engineering Manager,10.7,Remote,Small,56952.92
+28,Female,Master,Product Manager,24.2,Chicago,Startup,73116.93
+35,Male,Master,Business Analyst,18.1,Seattle,Small,60061.61
+30,Male,PhD,Frontend Developer,10.3,Chicago,Small,48928.2
+36,Male,Master,Engineering Manager,0.5,Los Angeles,Large,82838.01
+42,Female,PhD,QA Engineer,0.9,Los Angeles,Medium,35986.47
+56,Male,Master,QA Engineer,17.1,Chicago,Small,51532.6
+23,Female,Master,Business Analyst,20.9,Los Angeles,Medium,70627.78
+48,Male,Bachelor,Data Scientist,17.7,Denver,Medium,65975.9
+23,Male,Bachelor,Technical Lead,10.1,Chicago,Large,82220.24
+56,Female,Bachelor,Cloud Architect,0.8,Los Angeles,Medium,46116.6
+39,Male,Master,Engineering Manager,24.2,Seattle,Small,123095.05
+35,Male,Bachelor,Engineering Manager,24.7,Austin,Medium,108620.42
+41,Male,Master,Product Manager,13.7,Los Angeles,Startup,69665.16
+39,Other,PhD,Cloud Architect,1.8,Chicago,Startup,50550.4
+31,Male,Bachelor,Software Engineer,13.5,Seattle,Large,70891.93
+46,Female,Bachelor,QA Engineer,22.3,Chicago,Small,47227.68
+23,Male,PhD,UX Designer,17.0,Boston,Large,94176.06
+46,Male,Bachelor,DevOps Engineer,18.0,New York,Startup,73337.93
+54,Male,Master,Cloud Architect,2.1,New York,Small,62163.95
+57,Other,Bachelor,Data Scientist,2.7,New York,Medium,47555.98
+52,Male,Master,Cloud Architect,3.2,San Francisco,Small,66251.43
+35,Male,Bachelor,Engineering Manager,22.6,Denver,Enterprise,136115.11
+22,Male,Master,Technical Lead,13.1,Chicago,Small,72606.8
+37,Male,Master,Business Analyst,19.8,Denver,Medium,63383.61
+24,Male,Bachelor,Data Analyst,2.9,Chicago,Enterprise,38426.54
+56,Female,Bachelor,Machine Learning Engineer,23.2,Boston,Large,115402.99
+62,Male,Bachelor,Software Engineer,20.5,Los Angeles,Small,63117.3
+27,Male,PhD,Technical Lead,5.6,San Francisco,Large,119553.87
+46,Female,Master,Full Stack Developer,21.9,Austin,Small,65924.5
+34,Male,Bachelor,UX Designer,6.6,Chicago,Startup,36271.99
+55,Male,Bachelor,Technical Lead,5.1,Seattle,Startup,61880.76
+29,Male,Bachelor,QA Engineer,6.6,Los Angeles,Medium,39210.79
+42,Female,Master,Full Stack Developer,22.7,Remote,Startup,48372.2
+55,Male,Master,Engineering Manager,22.9,Remote,Enterprise,128221.22
+25,Male,Bachelor,Full Stack Developer,8.2,Austin,Enterprise,53983.92
+46,Male,Master,DevOps Engineer,17.6,Seattle,Small,73854.25
+36,Female,Master,Business Analyst,16.9,New York,Large,76093.3
+25,Male,PhD,Technical Lead,20.2,San Francisco,Enterprise,181913.62
+33,Female,PhD,Software Engineer,7.4,Denver,Small,46524.75
+53,Female,Master,Technical Lead,12.8,Atlanta,Large,87745.43
+53,Female,Master,Engineering Manager,16.7,Atlanta,Startup,73676.7
+49,Male,Bachelor,Machine Learning Engineer,0.7,San Francisco,Small,53642.71
+34,Male,Master,Data Scientist,9.4,Los Angeles,Large,76861.71
+52,Male,Bachelor,QA Engineer,17.4,Boston,Medium,52157.82
+35,Male,Bachelor,DevOps Engineer,6.3,Los Angeles,Medium,52304.32
+41,Male,Bachelor,UX Designer,23.9,Remote,Enterprise,76928.31
+39,Female,Master,Business Analyst,0.8,Denver,Large,36849.89
+50,Male,Bachelor,Business Analyst,24.0,Remote,Medium,57125.9
+27,Male,Bachelor,Full Stack Developer,5.4,Chicago,Enterprise,56324.05
+53,Female,Bachelor,Full Stack Developer,1.2,Remote,Small,25215.09
+50,Female,High School,Data Scientist,7.3,Atlanta,Small,27714.98
+64,Male,Bachelor,Senior Software Engineer,19.7,Atlanta,Large,88645.7
+23,Female,Master,Data Analyst,18.8,Denver,Large,63128.34
+44,Male,Master,Senior Software Engineer,5.2,Remote,Large,63817.46
+40,Female,Bachelor,Backend Developer,4.9,San Francisco,Large,54169.54
+52,Female,Master,UX Designer,16.1,San Francisco,Medium,75530.11
+26,Female,Master,Cloud Architect,11.5,Austin,Medium,70941.05
+40,Female,Bachelor,Technical Lead,19.8,Boston,Enterprise,116688.75
+55,Male,Master,Cloud Architect,0.6,Denver,Medium,55490.05
+31,Male,PhD,Full Stack Developer,15.3,Remote,Small,54681.02
+46,Female,Bachelor,Cloud Architect,18.3,Denver,Enterprise,91018.84
+23,Male,Bachelor,Machine Learning Engineer,24.8,Los Angeles,Medium,101711.06
+32,Female,PhD,Business Analyst,17.0,New York,Large,82331.86
+52,Male,Master,Technical Lead,5.8,Seattle,Medium,73590.04
+36,Male,Bachelor,Data Analyst,2.7,Los Angeles,Startup,30117.91
+30,Male,Master,Business Analyst,16.0,Los Angeles,Enterprise,78314.76
+44,Male,,Frontend Developer,13.1,Remote,Medium,35125.61
+40,Female,Master,Full Stack Developer,22.5,New York,Medium,83449.22
+30,Female,Bachelor,Business Analyst,18.2,San Francisco,Small,53283.81
+56,Female,Bachelor,Data Analyst,12.7,San Francisco,Large,62978.8
+42,Female,Master,Technical Lead,10.1,Los Angeles,Large,89379.27
+30,Female,Bachelor,Full Stack Developer,10.1,Boston,Small,42011.96
+49,Female,Bachelor,Engineering Manager,5.7,San Francisco,Small,71157.92
+28,Male,Master,Data Scientist,0.4,Chicago,Startup,36973.25
+37,Female,Master,Backend Developer,14.4,Los Angeles,Enterprise,72181.21
+37,Male,High School,Engineering Manager,5.3,Seattle,Large,64720.81
+54,Male,Master,Senior Software Engineer,5.2,New York,Small,67410.31
+25,Female,Bachelor,Frontend Developer,3.1,Austin,Small,26953.58
+25,Male,Bachelor,Product Manager,4.7,Atlanta,Enterprise,64150.35
+60,Male,Bachelor,Data Analyst,0.8,Denver,Small,26759.93
+61,Male,Bachelor,Software Engineer,16.9,Los Angeles,Startup,54122.54
+38,Male,Master,Data Scientist,10.0,San Francisco,Enterprise,104736.44
+58,Other,Bachelor,Engineering Manager,14.0,Denver,Startup,65665.72
+60,Male,Master,QA Engineer,15.9,Seattle,Medium,63529.37
+50,Male,High School,Machine Learning Engineer,24.3,Remote,Large,69594.71
+57,Male,PhD,Machine Learning Engineer,1.7,Atlanta,Small,54919.69
+59,Male,Master,Software Engineer,10.4,Boston,Enterprise,83047.32
+60,Other,Master,Machine Learning Engineer,6.1,Austin,Startup,54978.5
+58,Male,Bachelor,Technical Lead,11.9,Remote,Large,75456.78
+56,Female,Bachelor,Machine Learning Engineer,23.0,Seattle,Large,110342.17
+28,Female,Bachelor,Product Manager,18.1,San Francisco,Small,77439.54
+48,Other,PhD,Machine Learning Engineer,16.5,Chicago,Large,106256.57
+49,Female,Bachelor,Business Analyst,11.0,New York,Small,40995.83
+43,Female,Master,Cloud Architect,16.8,Remote,Medium,67521.56
+35,Male,Master,Data Scientist,0.8,Remote,Small,36326.19
+28,Male,Bachelor,Frontend Developer,14.7,Austin,Startup,46019.52
+58,Male,Master,Technical Lead,13.8,New York,Large,120363.88
+43,Female,Master,Senior Software Engineer,8.7,Seattle,Large,84925.37
+26,Male,Master,Machine Learning Engineer,5.0,Denver,Large,72974.83
+23,Male,Bachelor,UX Designer,20.2,Denver,Small,49836.87
+48,Male,Bachelor,UX Designer,1.3,New York,Enterprise,54329.15
+42,Male,Bachelor,Backend Developer,1.7,Boston,Small,37258.19
+59,Male,Master,UX Designer,11.0,Los Angeles,Startup,49885.3
+36,Other,Master,Data Analyst,6.3,Boston,Small,36845.1
+42,Male,Bachelor,Machine Learning Engineer,18.6,Boston,Large,123981.54
+31,Female,PhD,QA Engineer,15.9,Remote,Medium,47597.54
+44,Female,High School,Engineering Manager,19.3,Remote,Startup,47688.64
+60,Male,Master,Business Analyst,8.1,Atlanta,Medium,46070.78
+26,Male,PhD,DevOps Engineer,18.5,San Francisco,Startup,90359.78
+22,Male,Master,Machine Learning Engineer,21.6,Seattle,Startup,107238.12
+34,Male,Master,QA Engineer,8.6,Seattle,Large,54742.07
+42,Female,Bachelor,Backend Developer,8.5,Atlanta,Small,35576.41
+47,Male,Bachelor,Engineering Manager,22.5,Remote,Large,104279.07
+42,Male,Master,DevOps Engineer,1.2,Austin,Large,59645.01
+39,Female,Bachelor,Software Engineer,8.8,Austin,Large,57566.37
+58,Other,Bachelor,Product Manager,3.0,San Francisco,Medium,50862.42
+53,Female,Master,Business Analyst,0.7,New York,Startup,36572.11
+57,Female,Bachelor,Machine Learning Engineer,2.8,Remote,Enterprise,52572.1
+38,Female,PhD,Cloud Architect,10.8,Denver,Small,63905.54
+56,Male,Master,Data Scientist,17.2,Denver,Large,82494.11
+32,Female,Master,Technical Lead,7.2,Remote,Startup,52367.27
+42,Male,Master,Data Scientist,21.2,Chicago,Small,73759.74
+47,Female,Master,Engineering Manager,10.9,New York,Enterprise,128531.1
+25,Female,Master,Data Scientist,24.2,Denver,Enterprise,104973.28
+55,Male,Master,Full Stack Developer,23.9,Los Angeles,Large,97409.75
+39,Female,Bachelor,Data Analyst,19.3,Boston,Enterprise,70521.97
+61,Other,Master,Software Engineer,23.3,Remote,Enterprise,88283.41
+56,Male,Master,Data Analyst,17.7,Chicago,Small,54002.23
+62,Female,Bachelor,Technical Lead,22.4,Los Angeles,Small,84526.58
+50,Male,High School,Software Engineer,5.9,Boston,Large,41790.55
+50,Female,Master,DevOps Engineer,8.6,Boston,Startup,55155.01
+59,Male,High School,Backend Developer,18.8,San Francisco,Large,58339.25
+63,Female,PhD,Backend Developer,10.6,New York,Medium,62292.34
+42,Other,PhD,Software Engineer,20.9,Remote,Enterprise,90782.25
+63,Female,Bachelor,UX Designer,21.9,Chicago,Startup,45924.7
+34,Female,Master,Product Manager,7.5,Atlanta,Small,44473.32
+62,Male,High School,UX Designer,20.6,San Francisco,Medium,51846.69
+38,Other,Master,Machine Learning Engineer,3.9,Austin,Medium,60826.27
+30,Male,Bachelor,DevOps Engineer,8.4,Los Angeles,Enterprise,77753.0
+62,Female,Master,Full Stack Developer,12.9,Atlanta,Small,48170.62
+22,Male,Bachelor,QA Engineer,5.7,Los Angeles,Startup,32327.28
+23,Male,Bachelor,DevOps Engineer,14.5,Remote,Small,54221.48
+50,Female,Bachelor,QA Engineer,14.5,Chicago,Enterprise,52633.73
+54,Male,Bachelor,Product Manager,5.2,Chicago,Medium,48285.13
+31,Male,Master,Software Engineer,19.9,Boston,Enterprise,94198.65
+61,Male,High School,Software Engineer,15.8,Atlanta,Large,45755.81
+42,Male,Bachelor,Technical Lead,7.9,Chicago,Medium,67231.07
+49,Male,Master,Machine Learning Engineer,5.8,Denver,Enterprise,93832.28
+32,Male,Master,Frontend Developer,22.0,Los Angeles,Startup,57642.27
+55,Male,Master,Cloud Architect,20.9,Boston,Startup,96077.59
+29,Male,PhD,Frontend Developer,5.7,Remote,Startup,36763.3
+43,Female,Bachelor,Frontend Developer,0.9,Chicago,Large,32626.89
+29,Male,Bachelor,Data Scientist,20.1,Seattle,Small,63678.22
+36,Other,Master,Senior Software Engineer,15.4,Remote,Startup,60247.19
+38,Female,Master,Cloud Architect,2.5,Atlanta,Large,60053.52
+44,Male,PhD,Backend Developer,14.7,Denver,Startup,50630.68
+45,Female,High School,DevOps Engineer,11.3,New York,Large,54743.18
+40,Female,Bachelor,DevOps Engineer,19.4,Austin,Startup,52899.85
+26,Other,Bachelor,Frontend Developer,5.2,Seattle,Small,29822.62
+53,Female,Master,Machine Learning Engineer,11.3,Boston,Enterprise,114088.72
+65,Male,Master,UX Designer,3.9,Los Angeles,Startup,39146.81
+22,Female,Bachelor,Business Analyst,23.9,Atlanta,Enterprise,71398.26
+44,Female,Bachelor,Machine Learning Engineer,19.5,Atlanta,Startup,65159.95
+58,Female,Master,Senior Software Engineer,18.4,New York,Small,92350.41
+29,Male,Master,Data Analyst,17.3,Seattle,Enterprise,81112.43
+34,,High School,Cloud Architect,10.6,,Large,58154.67
+29,Other,Master,Software Engineer,23.1,Austin,Startup,66660.86
+44,Male,Master,Frontend Developer,1.8,San Francisco,Startup,41180.6
+64,Male,Master,Backend Developer,20.1,San Francisco,Large,103098.82
+22,Male,Master,QA Engineer,5.4,Atlanta,Small,32981.11
+45,Female,Bachelor,UX Designer,8.1,Seattle,Medium,41925.0
+56,Female,Bachelor,Full Stack Developer,13.0,New York,Startup,49242.76
+45,Female,Master,Engineering Manager,19.6,Atlanta,Large,109368.96
+38,Male,Bachelor,UX Designer,21.0,San Francisco,Medium,70821.34
+26,Female,Master,Full Stack Developer,14.6,Atlanta,Startup,41988.75
+41,Male,Master,Cloud Architect,10.1,San Francisco,Enterprise,126931.92
+42,Male,Master,Technical Lead,23.7,Seattle,Large,142221.01
+61,Female,Bachelor,Product Manager,6.2,Seattle,Enterprise,68516.2
+52,Other,Bachelor,Senior Software Engineer,20.1,New York,Small,83426.99
+57,Other,Master,UX Designer,15.3,Boston,Medium,66478.85
+32,Other,High School,Senior Software Engineer,9.4,Boston,Large,60735.67
+36,Male,Master,Full Stack Developer,0.0,Atlanta,Startup,28966.51
+40,Male,Master,Machine Learning Engineer,11.2,Atlanta,Startup,61842.12
+28,Female,Bachelor,Engineering Manager,6.9,Atlanta,Medium,61037.62
+49,Other,Master,QA Engineer,2.6,New York,Enterprise,54744.96
+64,Male,Bachelor,QA Engineer,1.9,Remote,Enterprise,35176.69
+26,Male,Bachelor,Engineering Manager,8.7,Atlanta,Large,72918.48
+26,Male,PhD,DevOps Engineer,15.4,Boston,Large,99340.83
+51,Female,PhD,Software Engineer,20.9,Boston,Enterprise,107624.41
+53,Male,Bachelor,Cloud Architect,4.6,Los Angeles,Large,69091.91
+29,Male,PhD,Frontend Developer,10.6,Seattle,Enterprise,85911.74
+31,Male,Bachelor,DevOps Engineer,9.8,Remote,Medium,46576.29
+59,Male,Bachelor,UX Designer,12.8,San Francisco,Large,67550.98
+53,Female,Bachelor,Product Manager,20.2,Boston,Enterprise,99547.18
+49,Male,PhD,Cloud Architect,13.8,Austin,Large,112084.47
+38,Female,Bachelor,Full Stack Developer,21.2,Austin,Startup,46803.31
+52,Female,Master,DevOps Engineer,13.0,Boston,Startup,64919.87
+29,Female,Master,DevOps Engineer,15.1,Austin,Small,61211.19
+61,Male,Master,Cloud Architect,10.9,Chicago,Enterprise,94093.88
+46,Other,Bachelor,Cloud Architect,20.6,Remote,Small,56897.4
+30,Female,Bachelor,Backend Developer,23.1,Seattle,Enterprise,86302.18
+23,Other,Bachelor,DevOps Engineer,16.0,Boston,Large,76164.95
+36,Other,Master,Senior Software Engineer,20.5,Boston,Enterprise,132099.37
+24,,,Data Analyst,1.5,,Startup,36017.12
+57,Male,Master,Backend Developer,22.7,Remote,Large,70395.06
+25,Male,Master,Cloud Architect,4.7,Atlanta,Startup,48974.68
+35,Female,Bachelor,Machine Learning Engineer,6.4,Atlanta,Large,59348.65
+62,Male,Master,Backend Developer,1.3,Denver,Enterprise,47882.79
+62,Male,Master,Product Manager,24.1,Los Angeles,Enterprise,120027.24
+46,Male,Bachelor,Frontend Developer,21.3,Chicago,Startup,53221.57
+31,Male,Bachelor,Data Analyst,22.8,New York,Medium,62358.05
+42,Male,Master,Full Stack Developer,21.2,New York,Enterprise,115869.03
+57,Male,Master,QA Engineer,12.0,Denver,Medium,43433.61
+33,Male,Bachelor,Cloud Architect,23.1,Seattle,Large,104213.96
+48,Male,Master,Technical Lead,24.2,New York,Medium,139299.04
+61,Male,High School,Senior Software Engineer,12.6,Atlanta,Startup,41805.46
+23,Male,High School,UX Designer,4.4,Austin,Small,27910.96
+34,Female,Master,Backend Developer,16.5,Los Angeles,Small,55863.74
+53,Female,Master,Product Manager,24.4,Remote,Startup,63890.25
+52,Male,Master,QA Engineer,21.8,Atlanta,Small,49091.01
+37,Male,Bachelor,Product Manager,21.5,San Francisco,Startup,88926.18
+53,Female,High School,Business Analyst,23.3,Remote,Enterprise,48556.17
+53,Female,Bachelor,Business Analyst,22.3,New York,Medium,60696.3
+55,Female,High School,DevOps Engineer,19.4,San Francisco,Small,55304.72
+32,Female,High School,DevOps Engineer,18.0,Remote,Enterprise,53844.45
+31,Male,Bachelor,Cloud Architect,6.6,Boston,Small,58496.17
+36,Male,Bachelor,Engineering Manager,15.5,Chicago,Large,101582.14
+38,Male,Bachelor,Business Analyst,13.0,Atlanta,Startup,38033.69
+61,,,Full Stack Developer,21.5,San Francisco,Startup,71613.74
+39,Female,High School,Frontend Developer,12.3,Denver,Enterprise,39256.0
+30,Female,Bachelor,Full Stack Developer,3.2,Chicago,Large,42655.38
+46,Male,Master,Technical Lead,0.1,Remote,Medium,53292.77
+61,Female,Bachelor,QA Engineer,16.9,Seattle,Large,57303.88
+35,Male,Master,Data Analyst,13.7,Denver,Large,52652.93
+46,Male,High School,UX Designer,8.3,Atlanta,Medium,30409.27
+43,Male,Bachelor,Engineering Manager,4.2,Boston,Medium,72979.37
+51,,Bachelor,Software Engineer,11.7,,Large,60935.22
+41,Male,Bachelor,Software Engineer,2.5,Austin,Small,36840.68
+42,Female,Master,Data Analyst,8.4,San Francisco,Small,45341.1
+65,Male,PhD,Senior Software Engineer,9.5,Chicago,Large,89263.9
+53,Female,High School,Technical Lead,11.6,San Francisco,Small,55285.04
+42,Female,Bachelor,Technical Lead,11.7,Chicago,Medium,65687.1
+56,Male,Master,UX Designer,6.4,Denver,Medium,48665.28
+53,Female,Bachelor,Product Manager,21.3,San Francisco,Small,78447.18
+51,Female,Master,Software Engineer,8.9,Denver,Medium,52636.88
+60,Female,Bachelor,Product Manager,5.7,Boston,Startup,42657.64
+33,Female,PhD,Product Manager,4.4,Boston,Medium,64974.09
+62,Female,Bachelor,Technical Lead,8.1,Chicago,Large,68644.49
+39,Male,Bachelor,Product Manager,1.7,Remote,Enterprise,51180.04
+42,Female,Master,Software Engineer,0.8,Boston,Small,39566.63
+34,Male,Master,QA Engineer,15.1,Los Angeles,Small,52772.7
+42,Male,Bachelor,Backend Developer,15.5,San Francisco,Medium,57822.45
+29,Male,Master,Data Scientist,13.2,Los Angeles,Medium,69134.43
+61,Female,Master,Frontend Developer,19.1,San Francisco,Enterprise,95790.31
+28,Female,Bachelor,Product Manager,1.0,New York,Enterprise,56186.4
+44,Male,Master,UX Designer,23.4,Denver,Large,78511.74
+65,Female,Bachelor,Frontend Developer,2.4,Chicago,Startup,25428.61
+53,Other,Master,Frontend Developer,16.9,Atlanta,Large,55246.19
+32,Male,PhD,Machine Learning Engineer,3.3,Atlanta,Small,55187.6
+43,Male,Bachelor,Cloud Architect,22.0,Seattle,Medium,99706.79
+43,Female,Bachelor,DevOps Engineer,12.8,Remote,Large,58226.7
+64,Male,High School,UX Designer,2.1,Chicago,Medium,24382.23
+46,Female,High School,Business Analyst,15.4,,Medium,37051.43
+43,Male,PhD,Cloud Architect,0.2,Austin,Large,66694.86
+49,Male,Bachelor,Backend Developer,19.4,Remote,Large,50891.9
+50,Female,Bachelor,Software Engineer,16.3,Remote,Enterprise,62678.44
+34,Female,Master,Machine Learning Engineer,5.3,Austin,Startup,56602.48
+39,Female,Master,Full Stack Developer,9.4,Denver,Enterprise,66126.03
+23,Female,Bachelor,DevOps Engineer,0.2,Remote,Startup,26123.91
+50,Female,Master,Engineering Manager,17.3,New York,Large,126644.15
+42,Female,Master,Cloud Architect,8.1,Remote,Startup,48810.74
+36,Male,PhD,UX Designer,14.3,Seattle,Small,66720.24
+48,Female,Master,Cloud Architect,23.9,Los Angeles,Enterprise,135691.15
+52,Male,Master,Machine Learning Engineer,7.5,Atlanta,Enterprise,88500.79
+36,Female,High School,Data Scientist,24.8,Denver,Enterprise,72720.21
+44,Male,High School,Software Engineer,15.8,Chicago,Medium,41256.77
+45,Female,Master,QA Engineer,6.1,Boston,Medium,41913.98
+65,Male,PhD,Senior Software Engineer,10.9,New York,Large,126999.7
+34,Female,Master,Frontend Developer,18.5,Denver,Large,62362.69
+43,Female,PhD,Technical Lead,11.2,Los Angeles,Medium,84066.83
+64,Male,Bachelor,Data Analyst,1.7,Seattle,Enterprise,43210.25
+58,Female,Master,Data Scientist,4.2,Los Angeles,Medium,49878.83
+54,Male,Master,Business Analyst,19.8,Chicago,Startup,53043.11
+24,,Master,Full Stack Developer,16.2,,Enterprise,75589.71
+40,Female,Bachelor,Technical Lead,14.2,Boston,Medium,82389.85
+44,Male,Bachelor,QA Engineer,4.2,Austin,Large,38036.72
+50,Other,Master,Frontend Developer,20.9,San Francisco,Medium,67149.71
+51,Male,Bachelor,Cloud Architect,24.0,Seattle,Small,93716.37
+60,Male,PhD,Data Scientist,1.0,Boston,Medium,57984.76
+65,Other,Bachelor,DevOps Engineer,2.0,Chicago,Enterprise,51017.08
+46,Male,Master,Machine Learning Engineer,22.1,Denver,Medium,98927.1
+58,Other,Master,Data Analyst,20.4,Atlanta,Large,56482.6
+29,Other,Master,Software Engineer,15.4,Boston,Startup,59668.24
+63,Male,Bachelor,Backend Developer,23.6,Denver,Small,59298.24
+37,Female,PhD,Machine Learning Engineer,16.2,Denver,Enterprise,116477.66
+29,,Master,Product Manager,5.4,San Francisco,Large,85933.35
+22,Male,Bachelor,Cloud Architect,18.2,New York,Small,87029.75
+65,Male,Master,UX Designer,16.1,Seattle,Medium,63201.05
+26,Male,Bachelor,Business Analyst,24.6,Seattle,Small,64044.85
+24,Male,Bachelor,Product Manager,5.3,San Francisco,Startup,56353.63
+22,Male,Bachelor,Data Analyst,14.9,Austin,Small,43730.97
+25,Other,Master,Product Manager,19.5,Austin,Small,70979.74
+61,Female,Bachelor,Business Analyst,8.5,Chicago,Medium,37770.68
+56,Female,Master,Data Analyst,9.5,New York,Medium,53385.02
+53,Female,Bachelor,UX Designer,22.2,Denver,Enterprise,76890.49
+63,Female,Bachelor,Frontend Developer,10.1,Remote,Medium,36294.13
+55,Male,PhD,DevOps Engineer,15.6,Remote,Small,63507.56
+64,Female,Master,Full Stack Developer,22.2,Austin,Startup,55399.7
+46,Other,PhD,Engineering Manager,5.2,San Francisco,Medium,95550.82
+31,Male,Bachelor,Backend Developer,24.5,New York,Enterprise,102651.47
+42,Female,Bachelor,UX Designer,17.5,Los Angeles,Enterprise,72947.95
+60,Female,Master,Software Engineer,12.4,Atlanta,Small,50570.64
+48,Other,Master,Machine Learning Engineer,10.8,New York,Medium,89057.28
+48,Female,Bachelor,DevOps Engineer,23.9,Chicago,Medium,76559.5
+23,Male,Bachelor,Senior Software Engineer,5.1,Denver,Enterprise,64952.08
+62,Male,Master,Engineering Manager,7.8,Denver,Medium,80872.85
+34,Male,Bachelor,Machine Learning Engineer,7.7,Seattle,Small,61412.19
+30,Female,Master,DevOps Engineer,7.2,Boston,Startup,46393.2
+57,Male,Bachelor,UX Designer,11.7,Boston,Small,47377.62
+43,Female,Bachelor,Business Analyst,24.7,Seattle,Medium,58014.29
+63,Male,PhD,UX Designer,22.2,Chicago,Small,66365.98
+47,Male,Bachelor,Engineering Manager,8.2,Denver,Large,80317.39
+33,Male,Bachelor,Senior Software Engineer,10.6,Boston,Large,90479.67
+38,Female,Master,DevOps Engineer,16.7,Boston,Medium,72244.35
+35,Male,Bachelor,Cloud Architect,0.4,Atlanta,Medium,45911.39
+35,Male,Bachelor,Backend Developer,20.5,Boston,Startup,56314.9
+55,Male,Master,Full Stack Developer,22.0,Denver,Small,68026.07
+41,Male,Bachelor,Software Engineer,21.4,Chicago,Startup,54024.02
+32,Male,Bachelor,UX Designer,9.4,Los Angeles,Medium,44502.44
+37,Female,Bachelor,Backend Developer,11.5,Austin,Medium,41721.89
+52,Female,Master,DevOps Engineer,0.3,New York,Enterprise,62658.81
+27,Male,Master,Data Analyst,10.0,San Francisco,Startup,51003.48
+40,Female,Master,Machine Learning Engineer,11.5,Remote,Medium,70538.28
+58,Other,High School,Backend Developer,22.7,New York,Large,57929.73
+25,Female,Master,Senior Software Engineer,22.3,Atlanta,Enterprise,116020.89
+25,Female,PhD,Software Engineer,24.2,Boston,Small,75739.49
+41,Female,Bachelor,DevOps Engineer,22.1,Chicago,Enterprise,87532.81
+31,Other,Master,Data Scientist,0.2,Los Angeles,Small,42007.07
+45,Female,Master,UX Designer,16.0,Remote,Large,52473.28
+56,Male,Master,Full Stack Developer,1.7,Seattle,Small,41836.09
+47,Female,PhD,Data Analyst,6.8,Los Angeles,Startup,39666.95
+58,Female,Bachelor,Engineering Manager,14.5,Austin,Small,61538.03
+59,Male,Bachelor,Frontend Developer,17.5,Boston,Small,55840.35
+42,Male,Bachelor,Cloud Architect,16.4,San Francisco,Enterprise,129589.96
+61,Female,Bachelor,Data Analyst,1.2,Remote,Large,28942.67
+60,Female,Bachelor,Senior Software Engineer,2.6,Boston,Small,46843.87
+42,Male,Master,Data Analyst,3.2,Remote,Startup,25392.64
+31,Female,High School,Software Engineer,2.3,San Francisco,Enterprise,45758.46
+59,Male,Bachelor,Software Engineer,4.5,Austin,Large,49663.81
+25,Male,Master,Frontend Developer,17.2,Seattle,Large,76497.94
+41,,Bachelor,Engineering Manager,20.8,,Medium,93297.48
+38,Male,PhD,Product Manager,10.2,Chicago,Startup,62508.35
+28,Male,Master,Technical Lead,17.3,Los Angeles,Enterprise,149439.49
+25,Other,Bachelor,Frontend Developer,5.0,New York,Enterprise,53782.07
+50,Male,Bachelor,Cloud Architect,24.3,Seattle,Startup,84675.95
+35,Male,Bachelor,Senior Software Engineer,8.7,Seattle,Large,80350.05
+24,Other,Master,Software Engineer,21.1,Atlanta,Small,59595.61
+45,Female,Bachelor,DevOps Engineer,23.6,Remote,Startup,55350.73
+58,Female,Master,Backend Developer,21.6,Remote,Enterprise,67350.83
+37,Female,Master,Product Manager,1.7,Atlanta,Startup,36740.98
+25,Male,Bachelor,Technical Lead,16.3,Los Angeles,Large,110640.01
+45,Female,Master,Frontend Developer,3.0,Remote,Medium,31346.25
+55,Female,High School,Full Stack Developer,0.1,Denver,Medium,24106.53
+51,Female,PhD,Data Analyst,1.3,Chicago,Small,31238.64
+39,Female,Bachelor,Machine Learning Engineer,22.9,New York,Small,98177.77
+40,Female,Master,Cloud Architect,22.7,New York,Large,126687.48
+52,Male,Bachelor,Engineering Manager,5.6,San Francisco,Small,72156.53
+40,Male,Master,DevOps Engineer,13.7,San Francisco,Medium,89189.32
+40,Female,Bachelor,UX Designer,23.9,Chicago,Large,60193.52
+43,Female,Bachelor,Technical Lead,12.4,Boston,Large,87986.08
+45,Female,Master,Full Stack Developer,9.8,Boston,Large,65579.63
+33,Male,Bachelor,Frontend Developer,12.1,,Startup,47006.5
+51,Female,Master,Full Stack Developer,19.8,Seattle,Small,66560.06
+59,Female,Master,Full Stack Developer,11.9,Atlanta,Enterprise,66130.13
+52,Female,Bachelor,Full Stack Developer,19.6,Austin,Medium,60637.48
+57,Female,Bachelor,Senior Software Engineer,10.8,San Francisco,Small,66751.16
+40,Other,High School,UX Designer,6.3,Austin,Medium,28336.99
+57,Female,Master,QA Engineer,8.2,Remote,Small,35730.35
+51,Female,Bachelor,QA Engineer,1.9,New York,Enterprise,44863.17
+54,Female,Bachelor,Senior Software Engineer,12.4,Seattle,Medium,76035.98
+39,Other,Bachelor,Machine Learning Engineer,3.7,Boston,Enterprise,78200.85
+49,Female,Bachelor,Technical Lead,20.3,Chicago,Medium,75647.98
+32,Female,PhD,Backend Developer,10.5,San Francisco,Startup,57723.04
+54,Female,Bachelor,Product Manager,19.1,New York,Startup,69912.72
+38,Female,Master,Frontend Developer,23.9,Los Angeles,Medium,68839.97
+27,Male,Master,Frontend Developer,21.2,Chicago,Medium,60840.77
+25,Male,Master,Data Scientist,23.8,Austin,Enterprise,111381.71
+41,Other,Bachelor,Engineering Manager,14.2,Denver,Large,85021.67
+48,Female,Master,Cloud Architect,4.1,Austin,Medium,58547.79
+36,Female,Master,Software Engineer,23.4,San Francisco,Small,88847.06
+27,Other,High School,Data Scientist,21.7,Chicago,Small,48719.23
+35,Female,Bachelor,Engineering Manager,21.6,Denver,Small,86686.26
+32,Female,Bachelor,QA Engineer,17.3,Remote,Startup,34777.3
+60,Female,Bachelor,Backend Developer,15.6,Los Angeles,Enterprise,63921.19
+30,Female,Bachelor,Data Analyst,0.4,Austin,Startup,22881.09
+47,Male,Master,QA Engineer,18.7,Los Angeles,Small,56307.63
+37,Male,High School,Machine Learning Engineer,2.3,Chicago,Medium,37474.05
+26,Male,Bachelor,Cloud Architect,6.5,New York,Small,66357.63
+31,Male,Master,Data Scientist,13.8,Chicago,Medium,71190.2
+24,Female,Bachelor,Frontend Developer,11.3,Boston,Enterprise,61006.29
+34,Male,Master,Data Scientist,0.4,Denver,Large,54382.47
+64,Male,Bachelor,Product Manager,20.6,New York,Medium,87619.28
+51,Male,PhD,Cloud Architect,22.0,Austin,Startup,99881.58
+27,Male,Bachelor,Machine Learning Engineer,17.0,Remote,Small,62061.38
+38,Female,Master,Machine Learning Engineer,13.5,Los Angeles,Small,72629.82
+40,Female,Master,Full Stack Developer,24.0,Chicago,Small,63705.89
+63,Female,Bachelor,Full Stack Developer,3.0,Atlanta,Medium,34526.46
+56,Male,High School,Backend Developer,18.4,San Francisco,Enterprise,71003.23
+47,Male,Master,Senior Software Engineer,3.2,Austin,Medium,62038.2
+26,Male,Bachelor,Full Stack Developer,9.5,San Francisco,Startup,51489.21
+50,Female,Master,Data Analyst,14.6,New York,Small,53150.07
+58,Male,PhD,UX Designer,18.4,Boston,Medium,74182.8
+41,Female,Bachelor,Machine Learning Engineer,0.1,Austin,Small,38680.97
+42,Male,Bachelor,Machine Learning Engineer,6.5,Boston,Startup,57966.1
+31,Female,Bachelor,DevOps Engineer,13.5,Boston,Large,72426.18
+26,Male,Bachelor,Technical Lead,13.3,Remote,Large,77739.4
+57,Male,Master,Technical Lead,15.9,New York,Large,137001.0
+27,Female,Master,Full Stack Developer,7.6,Chicago,Small,40840.68
+47,Male,Bachelor,Business Analyst,13.5,Atlanta,Medium,44749.41
+25,Male,High School,Data Scientist,4.7,Denver,Small,30649.96
+60,Female,Bachelor,Data Analyst,4.7,Boston,Enterprise,49922.36
+60,Female,Bachelor,Software Engineer,14.4,New York,Medium,63690.0
+56,Female,Master,Data Scientist,17.1,Remote,Startup,58616.13
+22,Male,High School,Engineering Manager,3.0,Austin,Large,54187.99
+45,Male,Master,Senior Software Engineer,3.1,Seattle,Medium,66912.69
+57,Male,Master,Senior Software Engineer,14.1,Seattle,Medium,89879.31
+27,Male,Master,Backend Developer,6.8,Atlanta,Large,46708.65
+62,Female,Bachelor,Backend Developer,9.8,Remote,Startup,29330.42
+65,Female,Master,Senior Software Engineer,10.0,New York,Small,72484.38
+52,Male,Master,UX Designer,4.5,Remote,Small,35307.36
+41,Female,Master,Frontend Developer,0.0,Denver,Medium,30647.43
+45,Male,Bachelor,Software Engineer,21.3,Denver,Large,75239.71
+46,Female,Bachelor,Technical Lead,17.9,Chicago,Enterprise,107010.54
+57,Male,Master,Product Manager,17.3,Seattle,Startup,76220.17
+42,Male,Bachelor,Backend Developer,13.7,Seattle,Small,55715.28
+51,Female,Bachelor,Technical Lead,17.5,Denver,Startup,61310.95
+45,Female,PhD,UX Designer,23.4,Remote,Startup,53246.73
+65,Female,High School,Senior Software Engineer,16.6,Atlanta,Startup,41047.29
+63,Male,Bachelor,UX Designer,6.6,Atlanta,Large,45535.83
+51,Male,Bachelor,Technical Lead,14.3,Boston,Large,90461.2
+43,Male,Master,Data Analyst,11.1,Austin,Large,52093.71
+49,Male,Bachelor,Product Manager,13.9,Seattle,Medium,71636.78
+28,Female,Master,Business Analyst,12.9,Denver,Large,59130.93
+56,Male,High School,Software Engineer,21.5,Remote,Medium,44438.7
+49,Male,High School,Data Analyst,16.3,New York,Small,36391.06
+35,Female,Master,Full Stack Developer,4.7,Austin,Small,37129.48
+31,Male,Bachelor,UX Designer,1.6,Atlanta,Small,31053.25
+37,Female,PhD,Backend Developer,10.6,San Francisco,Small,58479.36
+37,Female,High School,Backend Developer,0.4,San Francisco,Small,24618.67
+52,Male,Bachelor,Engineering Manager,8.0,Remote,Large,77023.76
+63,Other,Bachelor,Full Stack Developer,9.2,Los Angeles,Enterprise,62866.65
+46,Female,Bachelor,Technical Lead,9.4,Los Angeles,Large,83466.7
+34,Male,PhD,Software Engineer,24.5,Seattle,Enterprise,123352.65
+27,Male,Master,Technical Lead,7.6,New York,Large,97573.38
+65,Male,High School,Technical Lead,6.6,Boston,Small,48397.94
+30,Female,Master,Product Manager,3.2,Remote,Startup,37362.76
+57,Female,Master,Business Analyst,12.8,San Francisco,Enterprise,81894.94
+64,Female,Bachelor,Software Engineer,3.8,San Francisco,Startup,44018.8
+41,Other,Bachelor,Engineering Manager,15.4,New York,Small,80197.35
+39,Female,PhD,Data Analyst,3.9,Seattle,Enterprise,58040.73
+64,Female,PhD,Senior Software Engineer,14.4,Los Angeles,Startup,72876.32
+42,Male,PhD,Software Engineer,20.7,Chicago,Large,95906.4
+25,Female,Master,Engineering Manager,1.1,Seattle,Small,58593.28
+54,Male,Master,Machine Learning Engineer,10.5,Seattle,Large,97890.1
+48,Female,Bachelor,Senior Software Engineer,11.5,Atlanta,Large,64732.67
+28,Male,Bachelor,Software Engineer,19.8,Boston,Small,60223.1
+27,Male,High School,Data Analyst,11.7,Boston,Enterprise,46181.02
+36,Male,Master,Full Stack Developer,14.2,San Francisco,Medium,74932.08
+39,Male,Master,Cloud Architect,19.8,Boston,Medium,112070.74
+53,Female,Master,DevOps Engineer,14.0,San Francisco,Small,76725.15
+32,Male,PhD,DevOps Engineer,9.0,Seattle,Medium,81620.67
+41,Female,Master,Technical Lead,2.1,New York,Startup,60802.68
+45,Male,PhD,Senior Software Engineer,18.2,Chicago,Enterprise,131090.19
+36,Female,Bachelor,Data Analyst,21.8,New York,Large,74172.92
+28,Male,Master,Software Engineer,24.3,Seattle,Large,101676.48
+42,Male,Master,Backend Developer,23.2,Denver,Small,58180.2
+63,Female,Bachelor,Technical Lead,19.9,Remote,Large,84635.78
+47,Male,PhD,Data Scientist,16.1,Los Angeles,Startup,68712.91
+65,Male,Master,Technical Lead,19.5,Remote,Startup,86146.55
+35,Male,Bachelor,Backend Developer,10.8,Chicago,Small,43551.66
+58,Male,High School,UX Designer,14.9,Boston,Large,55260.91
+42,Female,Master,Cloud Architect,8.7,Remote,Medium,58584.59
+39,Male,Master,DevOps Engineer,8.2,Boston,Medium,69478.18
+26,Female,PhD,Data Scientist,18.9,Seattle,Enterprise,113561.34
+24,Female,Bachelor,QA Engineer,11.3,Chicago,Small,35149.27
+44,Male,High School,Engineering Manager,5.3,Atlanta,Enterprise,55355.25
+47,Other,Bachelor,UX Designer,5.0,Los Angeles,Medium,33389.48
+58,Female,High School,Frontend Developer,21.5,Los Angeles,Medium,40338.8
+45,Female,High School,Senior Software Engineer,16.9,Denver,Medium,48788.81
+40,,,Technical Lead,13.7,,Enterprise,115689.57
+46,Female,Bachelor,DevOps Engineer,10.0,San Francisco,Small,63285.06
+42,Female,Bachelor,Full Stack Developer,10.8,Los Angeles,Startup,38084.54
+33,Male,High School,Business Analyst,1.4,Austin,Startup,22387.26
+62,Male,Bachelor,Engineering Manager,11.4,San Francisco,Medium,104099.05
+54,Male,Master,DevOps Engineer,19.9,Los Angeles,Small,72543.87
+25,Male,Master,Product Manager,9.7,Seattle,Small,65198.14
+63,Male,Master,DevOps Engineer,9.6,Chicago,Large,68423.94
+28,Male,Bachelor,Business Analyst,0.4,Chicago,Large,36059.91
+43,Male,Bachelor,Business Analyst,11.4,Austin,Enterprise,55493.68
+54,Female,Bachelor,Frontend Developer,0.6,Seattle,Large,36882.31
+38,Female,Bachelor,Technical Lead,14.3,Austin,Enterprise,93414.18
+45,Other,Master,Senior Software Engineer,12.7,Boston,Startup,72639.68
+55,Male,Bachelor,Business Analyst,21.0,New York,Medium,67683.3
+49,Female,Master,DevOps Engineer,14.5,,Small,62009.41
+64,Female,Bachelor,Cloud Architect,8.1,Seattle,Startup,53597.86
+62,Male,Master,Senior Software Engineer,12.9,New York,Startup,92862.63
+60,Male,PhD,Software Engineer,17.5,New York,Enterprise,118340.06
+43,Other,Master,DevOps Engineer,2.3,Chicago,Medium,42165.22
+38,Female,Master,Frontend Developer,15.5,Chicago,Enterprise,68221.12
+55,Male,PhD,Machine Learning Engineer,22.9,Atlanta,Startup,90723.97
+27,Male,Master,Backend Developer,7.5,Boston,Small,45291.76
+27,Male,Bachelor,Backend Developer,15.7,Seattle,Large,75387.5
+55,Female,Bachelor,Technical Lead,20.5,Denver,Enterprise,104779.52
+22,Female,Master,UX Designer,12.8,Seattle,Startup,48326.01
+31,Male,Master,Backend Developer,17.9,Boston,Large,82866.38
+42,Male,Bachelor,Technical Lead,7.8,Chicago,Large,80326.68
+26,Female,Bachelor,Business Analyst,7.7,Chicago,Startup,27874.24
+23,Female,PhD,Engineering Manager,16.7,Los Angeles,Medium,112304.68
+43,Male,Bachelor,Frontend Developer,17.6,Remote,Startup,42828.23
+23,Female,Bachelor,Full Stack Developer,23.4,Chicago,Small,53643.08
+31,Male,High School,QA Engineer,5.6,Austin,Large,29120.49
+55,Male,Master,Product Manager,11.7,Los Angeles,Small,65190.55
+37,Female,High School,Machine Learning Engineer,6.3,San Francisco,Enterprise,69696.55
+60,Male,Master,Business Analyst,2.0,Remote,Large,40787.41
+43,Female,High School,Frontend Developer,10.1,Remote,Medium,25498.46
+33,Female,Master,DevOps Engineer,9.4,Austin,Startup,52090.98
+45,Female,Master,Senior Software Engineer,6.8,Remote,Enterprise,66500.72
+61,Male,Bachelor,Machine Learning Engineer,7.4,Denver,Small,51134.06
+59,Male,Bachelor,Frontend Developer,9.0,Chicago,Enterprise,51328.28
+31,Male,Bachelor,QA Engineer,24.7,Chicago,Medium,59666.32
+56,Female,Bachelor,UX Designer,19.6,Los Angeles,Startup,48506.27
+53,Female,Master,Data Analyst,1.8,Boston,Enterprise,48164.57
+28,Female,Bachelor,Senior Software Engineer,21.8,Austin,Small,75081.63
+42,Female,Master,Product Manager,15.8,Chicago,Enterprise,95357.97
+41,Other,Bachelor,Data Scientist,22.3,New York,Startup,69030.58
+47,Female,Bachelor,Product Manager,8.5,,Enterprise,63389.89
+25,Male,Bachelor,Technical Lead,11.6,Chicago,Small,61880.21
+43,Male,Master,Machine Learning Engineer,22.4,Seattle,Startup,110692.22
+36,Female,,Technical Lead,6.8,,Medium,68808.71
+61,Male,Master,Business Analyst,22.9,Boston,Medium,72057.93
+42,Male,Bachelor,Software Engineer,20.7,New York,Large,94498.94
+36,Female,High School,Frontend Developer,24.5,Remote,Enterprise,47743.72
+43,Female,Master,Business Analyst,8.1,Atlanta,Small,36213.2
+49,Male,Master,UX Designer,5.9,San Francisco,Enterprise,76528.25
+35,Female,High School,Full Stack Developer,8.3,Atlanta,Startup,23331.36
+48,Female,Master,Machine Learning Engineer,23.9,Chicago,Large,121519.63
+62,Male,Bachelor,Engineering Manager,8.3,Los Angeles,Small,72323.73
+61,Male,Master,Engineering Manager,14.1,Denver,Enterprise,131095.31
+49,Male,Master,Software Engineer,10.1,,Small,56943.81
+47,Female,Master,Senior Software Engineer,9.9,Los Angeles,Startup,64142.5
+23,Female,Master,Software Engineer,4.8,Chicago,Large,51261.65
+46,Female,Bachelor,UX Designer,13.4,Los Angeles,Small,46553.6
+24,Female,Master,Backend Developer,21.2,Seattle,Startup,63695.05
+29,Male,Bachelor,Backend Developer,1.2,New York,Medium,41663.31
+65,Male,High School,DevOps Engineer,22.2,Denver,Small,45340.53
+54,Female,Bachelor,Technical Lead,16.6,Chicago,Large,93941.22
+63,Male,PhD,QA Engineer,15.4,Remote,Small,47087.19
+56,Male,Master,Business Analyst,15.6,Boston,Small,55756.31
+27,Male,Bachelor,Machine Learning Engineer,7.4,Remote,Startup,47797.77
+60,Male,Master,Full Stack Developer,10.4,New York,Enterprise,81336.85
+44,Male,Master,UX Designer,20.0,Denver,Enterprise,89239.43
+46,Male,Bachelor,Backend Developer,7.7,New York,Small,42942.55
+64,Male,Bachelor,Data Analyst,11.8,Austin,Large,49218.79
+40,Male,Master,Data Scientist,0.5,Remote,Large,47312.42
+26,Female,Bachelor,Cloud Architect,18.3,New York,Startup,81034.1
+32,Female,Bachelor,QA Engineer,10.4,New York,Small,41254.29
+33,Male,Master,Frontend Developer,13.1,Los Angeles,Small,53257.24
+31,Female,PhD,UX Designer,2.9,Chicago,Enterprise,52481.21
+29,Male,Master,Data Scientist,24.8,Los Angeles,Startup,82330.37
+45,Female,Master,Cloud Architect,7.6,Austin,Medium,66193.62
+49,Female,Bachelor,Data Scientist,15.9,Atlanta,Large,62708.79
+62,Female,Bachelor,Data Scientist,14.5,Atlanta,Large,55984.37
+57,Female,Master,Backend Developer,19.6,Los Angeles,Small,56599.61
+58,Male,Bachelor,Cloud Architect,7.3,San Francisco,Startup,65753.54
+42,Male,Master,DevOps Engineer,18.9,Remote,Medium,69100.63
+29,Female,Bachelor,Software Engineer,9.6,Los Angeles,Large,55935.29
+30,Male,Bachelor,Engineering Manager,10.3,Seattle,Startup,71290.53
+36,Male,Bachelor,Product Manager,16.8,Seattle,Medium,74050.89
+61,Female,PhD,Frontend Developer,19.6,Boston,Small,61613.84
+39,Female,Bachelor,Business Analyst,16.7,Austin,Enterprise,61360.53
+63,Female,High School,Data Scientist,22.5,Austin,Large,60962.42
+41,Male,Bachelor,Cloud Architect,7.1,Los Angeles,Large,75357.44
+27,Female,Master,UX Designer,22.5,Denver,Medium,62749.67
+33,Male,Bachelor,Senior Software Engineer,3.3,New York,Enterprise,79388.28
+23,Male,Bachelor,Data Analyst,16.5,Chicago,Startup,36746.23
+28,Female,Bachelor,Senior Software Engineer,13.7,New York,Small,82366.74
+37,Male,Master,Engineering Manager,12.4,New York,Startup,90544.87
+24,Male,High School,Frontend Developer,7.8,Austin,Medium,29940.63
+24,Female,Bachelor,Machine Learning Engineer,12.6,Austin,Large,80985.73
+48,Male,Bachelor,Technical Lead,4.0,Seattle,Large,76527.21
+64,Male,Master,Data Scientist,9.2,Austin,Startup,55464.94
+61,Male,Master,UX Designer,2.5,Los Angeles,Small,38575.79
+59,Male,Bachelor,Data Scientist,14.3,Seattle,Medium,70430.49
+54,Male,PhD,DevOps Engineer,2.4,Remote,Small,42854.49
+49,Female,PhD,Frontend Developer,4.0,New York,Medium,48833.91
+22,Female,Bachelor,Technical Lead,2.1,Remote,Small,40067.73
+29,Male,Master,Data Scientist,9.5,New York,Startup,68343.84
+58,Female,Master,Business Analyst,21.0,New York,Enterprise,94007.28
+53,Male,Master,Senior Software Engineer,22.7,Boston,Medium,114722.27
+64,Male,Bachelor,Data Scientist,1.8,New York,Startup,46193.52
+58,Female,Bachelor,Business Analyst,15.9,Denver,Large,53969.13
+25,Male,Bachelor,Business Analyst,17.1,Remote,Large,55959.02
+51,Other,Master,Software Engineer,13.3,New York,Small,58216.97
+27,Male,Bachelor,Business Analyst,16.7,San Francisco,Large,77543.76
+40,Female,Bachelor,Technical Lead,5.8,San Francisco,Enterprise,96683.39
+53,Male,Bachelor,Senior Software Engineer,12.2,San Francisco,Medium,84117.66
+30,Male,Bachelor,Full Stack Developer,9.8,Los Angeles,Small,46397.56
+33,Male,Master,Machine Learning Engineer,2.2,Seattle,Medium,71560.21
+32,Female,Bachelor,DevOps Engineer,15.6,Remote,Medium,49623.6
+37,Female,Bachelor,Senior Software Engineer,12.4,New York,Startup,68008.8
+22,,PhD,UX Designer,6.9,Atlanta,Large,52698.85
+42,Male,Bachelor,Machine Learning Engineer,11.8,Seattle,Medium,75701.54
+51,Male,Master,Business Analyst,19.4,Atlanta,Enterprise,74506.47
+34,Male,Bachelor,Data Scientist,20.0,Chicago,Enterprise,91445.71
+55,Female,Bachelor,Software Engineer,16.2,Denver,Large,58596.23
+25,Female,Master,Frontend Developer,11.7,,Large,50801.16
+49,Male,Master,Machine Learning Engineer,14.4,Austin,Small,80379.5
+59,Female,Bachelor,Frontend Developer,9.6,Seattle,Small,40777.33
+52,Male,PhD,UX Designer,3.2,Atlanta,Small,39197.11
+48,Female,PhD,UX Designer,9.6,Boston,Large,63448.31
+26,Female,PhD,Machine Learning Engineer,13.3,New York,Medium,107449.42
+46,Male,Bachelor,Software Engineer,15.0,Los Angeles,Startup,50171.51
+24,Male,Bachelor,Business Analyst,23.4,Remote,Small,42896.82
+54,Other,Master,Full Stack Developer,19.4,New York,Startup,65163.25
+25,Female,Master,Backend Developer,3.8,Remote,Enterprise,47441.62
+46,Female,Bachelor,Cloud Architect,4.4,Boston,Large,67238.44
+41,Female,Master,Technical Lead,2.5,New York,Enterprise,92660.29
+55,Male,High School,Data Analyst,18.5,Denver,Small,32200.81
+47,Female,Bachelor,UX Designer,17.7,Austin,Medium,50959.88
+26,Female,Bachelor,Business Analyst,24.7,San Francisco,Small,64007.8
+56,Female,Master,Technical Lead,13.1,Boston,Startup,73103.8
+49,Male,Bachelor,Data Analyst,20.7,Austin,Small,47527.0
+50,Male,Master,Technical Lead,14.4,New York,Medium,109812.99
+30,Male,Master,UX Designer,21.9,Atlanta,Medium,60198.91
+59,Male,Master,Full Stack Developer,18.0,Austin,Large,76086.18
+27,Male,PhD,Machine Learning Engineer,16.1,Los Angeles,Large,125351.04
+40,Male,Master,Technical Lead,14.1,Austin,Medium,92581.98
+65,Male,PhD,Data Scientist,18.1,Chicago,Medium,81686.64
+32,Male,High School,Senior Software Engineer,10.5,Denver,Startup,39311.84
+23,Female,Bachelor,DevOps Engineer,2.4,Boston,Small,43346.85
+65,Male,Bachelor,UX Designer,1.0,San Francisco,Large,46924.15
+65,Male,Bachelor,QA Engineer,12.0,New York,Startup,44583.88
+30,Male,Master,Technical Lead,15.0,Boston,Small,91039.31
+42,Male,High School,Product Manager,2.0,Seattle,Large,43195.02
+45,Female,Bachelor,Engineering Manager,7.2,Boston,Startup,62202.04
+55,Male,Master,Data Scientist,8.1,Los Angeles,Enterprise,78083.54
+43,Female,Master,QA Engineer,14.1,Boston,Enterprise,69243.33
+24,Other,Bachelor,Business Analyst,7.0,Seattle,Large,49090.37
+33,Female,Master,DevOps Engineer,2.4,Austin,Startup,43353.49
+49,Female,Bachelor,Software Engineer,4.1,Chicago,Small,33513.43
+51,Female,Bachelor,Backend Developer,4.3,Austin,Small,32163.4
+47,Female,Master,Technical Lead,21.1,Austin,Startup,94753.56
+42,Male,Master,Frontend Developer,7.1,Seattle,Enterprise,69400.36
+49,Male,Bachelor,Full Stack Developer,17.9,Remote,Startup,42301.42
+47,Female,Master,Engineering Manager,14.2,San Francisco,Enterprise,142634.4
+54,Male,Bachelor,Software Engineer,24.4,Seattle,Enterprise,108339.28
+42,Male,Bachelor,Full Stack Developer,6.8,Austin,Small,37947.38
+56,Female,High School,DevOps Engineer,4.0,Boston,Large,42969.79
+55,Female,Master,Frontend Developer,1.3,San Francisco,Medium,43765.41
+62,Male,Master,Data Scientist,6.0,New York,Startup,59842.3
+39,Female,Bachelor,Data Scientist,17.1,Atlanta,Enterprise,72718.78
+32,Male,Bachelor,DevOps Engineer,2.1,New York,Startup,42945.98
+44,Female,Master,Frontend Developer,6.1,Los Angeles,Large,53152.49
+43,Male,Bachelor,Data Scientist,21.4,Austin,Large,85218.66
+38,Male,Bachelor,Frontend Developer,14.6,Boston,Medium,53079.12
+26,Female,Master,Engineering Manager,1.7,Remote,Medium,53175.93
+65,Male,Bachelor,Technical Lead,1.2,Chicago,Enterprise,67401.88
+32,Female,Master,DevOps Engineer,1.5,Chicago,Medium,40951.58
+51,Male,Bachelor,UX Designer,23.5,San Francisco,Enterprise,100359.02
+36,,,Product Manager,21.2,,Small,67145.76
+48,Female,Bachelor,Business Analyst,21.1,Atlanta,Enterprise,64965.15
+56,Male,Master,Senior Software Engineer,23.1,New York,Medium,120267.08
+54,Male,Bachelor,Data Analyst,12.6,Atlanta,Startup,31020.16
+41,Male,Master,Full Stack Developer,6.2,Denver,Medium,43026.87
+37,Female,Master,Backend Developer,10.0,New York,Large,62139.62
+55,Other,Bachelor,Engineering Manager,18.0,New York,Medium,110914.45
+23,Other,Bachelor,Machine Learning Engineer,21.9,New York,Small,91817.78
+56,Male,Master,Product Manager,10.9,Boston,Enterprise,101861.41
+61,Male,PhD,Senior Software Engineer,13.4,Seattle,Large,118632.72
+49,Male,High School,Data Analyst,23.3,Boston,Enterprise,60825.53
+60,Female,High School,Machine Learning Engineer,2.7,Chicago,Enterprise,46785.05
+27,Male,Master,Frontend Developer,21.6,Boston,Medium,77168.08
+30,Other,Bachelor,Software Engineer,4.0,Atlanta,Startup,30381.91
+41,Male,PhD,Product Manager,12.1,Boston,Large,105650.35
+22,Other,Master,QA Engineer,5.5,Seattle,Small,38567.37
+29,Female,Master,Backend Developer,15.1,San Francisco,Small,60612.14
+44,Female,Bachelor,Product Manager,14.0,Remote,Startup,43093.14
+24,Male,Bachelor,Full Stack Developer,9.5,San Francisco,Startup,48858.7
+25,Male,Master,Frontend Developer,21.6,Denver,Medium,67654.38
+46,Male,PhD,Data Scientist,16.5,Chicago,Small,70442.62
+59,Male,PhD,Technical Lead,18.0,Denver,Large,116315.65
+36,Male,Bachelor,Technical Lead,3.8,Denver,Startup,48747.96
+42,Female,Bachelor,Senior Software Engineer,22.1,Remote,Startup,60038.03
+56,Male,High School,Cloud Architect,4.2,Remote,Startup,30940.46
+35,Female,Master,Backend Developer,5.6,Seattle,Large,59045.31
+57,Female,Bachelor,Data Analyst,3.2,Seattle,Small,31447.28
+33,Male,High School,Data Scientist,11.0,San Francisco,Large,62246.05
+38,Other,Bachelor,Software Engineer,22.2,Seattle,Large,74737.71
+60,Male,Bachelor,Technical Lead,6.3,Seattle,Medium,68786.58
+30,Male,PhD,Business Analyst,9.3,Los Angeles,Startup,49400.89
+56,Male,Bachelor,Software Engineer,21.2,Austin,Small,57543.75
+34,Female,Bachelor,Data Scientist,15.4,San Francisco,Medium,82375.85
+36,Male,Bachelor,Backend Developer,18.8,Remote,Medium,49705.0
+39,Male,Bachelor,Data Scientist,5.4,San Francisco,Enterprise,79312.28
+54,Female,High School,Frontend Developer,17.9,Remote,Startup,26049.06
+27,Male,Bachelor,Data Analyst,5.7,Boston,Small,36471.32
+48,Female,Master,Senior Software Engineer,24.7,Austin,Small,85200.51
+44,Other,Bachelor,Backend Developer,14.0,Los Angeles,Small,49601.39
+48,Other,Bachelor,UX Designer,17.4,Los Angeles,Startup,48982.29

@@ -1,0 +1,17 @@
+Dataset: Salary_Data.csv
+Shape: 6704 rows, 6 columns
+Columns: Age, Gender, Education Level, Job Title, Years of Experience, Salary
+Missing: Age(2), Gender(2), Education Level(3), Job Title(2), Years of Experience(3), Salary(5)
+Duplicates: 4912
+
+Education Levels: Bachelor's, High School, Master's, PhD
+Gender: Male(3674), Female(3014), Other(14)
+Job Titles: 193 unique (high cardinality, many with <5 occurrences)
+Salary: range 350 - 250000, mean 115327, median 115000
+
+Need to:
+- Drop duplicates (4912!)
+- Handle missing values
+- Group rare job titles (< threshold) into 'Other'
+- Standardize education level text
+- Create engineered features: experience_level bucket + age_experience_ratio
